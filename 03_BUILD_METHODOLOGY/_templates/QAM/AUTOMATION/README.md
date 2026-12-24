@@ -1,6 +1,6 @@
 # AUTOMATION/ — approved QA helpers and instrument controls
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/AUTOMATION/README.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §5, §10, §12. **Owner: QA Executor writes helpers within this lane; the Architect declares the lane and its limits at packaging; the QA Lead approves retention at cleanup.** Helpers here are QA-only instruments, never product runtime dependencies. Promotion of a helper into maintained product tests is a separate authorized engineering change.
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/AUTOMATION/README.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §5, §10, §12. **Owner: QA Executor writes helpers within this lane; the Architect declares the lane and its limits at packaging; the QA Lead approves retention at cleanup.** Helpers here are QA-only instruments, never product runtime dependencies. Promotion of a helper into maintained product tests is a separate authorized engineering change.
 
 ## Lane rules
 
@@ -16,4 +16,4 @@
 |---|---|---|---|---|---|
 | none yet | | | | | NOT RECORDED |
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*

@@ -1,6 +1,6 @@
 # QAM_CERTIFICATION — `<<MODULE_ID>>` (QA Lead verdict)
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/QAM_CERTIFICATION.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §14 and §13 ("Include exact certification/approval text when someone is instructed to transcribe it. No reconstructing a missing letter from another seat's summary"). **Owner: QA Lead only.** **Ownership vs transcription:** the verdict is the QA Lead's; an expressly instructed, attributed transcription of the QA Lead's exact text is allowed; a composed, inferred or reconstructed verdict is not. **An empty verdict means no certificate exists.** The Engineer never writes this file; the QA Executor writes it only as such a transcription.
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/QAM_CERTIFICATION.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §14 and §13 ("Include exact certification/approval text when someone is instructed to transcribe it. No reconstructing a missing letter from another seat's summary"). **Owner: QA Lead only.** **Ownership vs transcription:** the verdict is the QA Lead's; an expressly instructed, attributed transcription of the QA Lead's exact text is allowed; a composed, inferred or reconstructed verdict is not. **An empty verdict means no certificate exists.** The Engineer never writes this file; the QA Executor writes it only as such a transcription. Set v0.4 (2026-12-24) adds the known-risk table, the limitation and backlog lines and the final regression disposition in §2.
 >
 > **Sequence (RUL-03; playbook §14):** adjudication → **§1–§3 product verdict** (issued on the adjudicated evidence; it does not depend on cleanup) → required cleanup (`QAM_CLEANUP_REPORT.md`) → cleanup acceptance and durable records committed → **§4 release to Architect closeout** (appended afterwards). Gate Q, cleanup acceptance and Gate D stay separate claims.
 
@@ -32,6 +32,16 @@ Evidence adequacy and rationale for the verdict: NEEDS AUTHORING (QA Lead).
 Follow-up findings carried (if `PASS WITH FOLLOW-UP FINDINGS`): NOT RECORDED.
 Known risk accepted (if `PASS WITH KNOWN RISK`): NOT RECORDED — Director authority reference: NOT RECORDED. No accepted requirement silently becomes optional.
 
+The certificate separates three things.
+
+| # | Known risk that needs the Director's acceptance | Acceptance, in the Director's own words, with anything he excludes (source, date) |
+|---|---|---|
+| 1 | NOT RECORDED | NOT RECORDED |
+
+Standing limitations that are not risks of this build: NOT RECORDED.
+Backlog: NOT RECORDED.
+Final regression disposition (from `REGRESSION/REGRESSION_RESULTS.md` §10): NOT RECORDED. New unresolved regressions affecting required behavior block certification.
+
 ## 3. Separate claims (each stated on its own; none implied by another)
 
 | Claim | Status |
@@ -54,4 +64,4 @@ Known risk accepted (if `PASS WITH KNOWN RISK`): NOT RECORDED — Director autho
 
 After release: the Architect directs bounded Engineer closeout; the Director commits, merges `qa/<<MODULE_BRANCH>>` into `main` and pushes. A documentation-only successor is verified by reviewing the complete diff before the recorded identity is extended. This certificate does not certify a deployed revision.
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*

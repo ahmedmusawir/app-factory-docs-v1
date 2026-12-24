@@ -1,6 +1,6 @@
 # QAM_RECON_REPORT — `<<MODULE_ID>>` (Q1, attempt `<<n>>`)
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/QAM_RECON_REPORT.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §8. **Owner: QA Executor.** Independent Q1 observations, contradictions and readiness. Q1 is not the full QA campaign and produces no verdict. A successful login during recon does not satisfy the later acceptance walk.
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/QAM_RECON_REPORT.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §8. **Owner: QA Executor.** Independent Q1 observations, contradictions and readiness. Q1 is not the full QA campaign and produces no verdict. A successful login during recon does not satisfy the later acceptance walk.
 
 **Executor:** `<<seat / runtime>>` · **Start:** `<<YYYY-MM-DD HH:MM TZ>>` · **End:** `<<…>>` · **Working directory:** `<<…>>` · **Preflight results:** `evidence/preflight/<<attempt>>/`
 
@@ -64,4 +64,4 @@ Engineer claims challenged (claim → what recon observed → consequence for th
 Readiness for Q2 planning approval: NOT RECORDED (`READY — plan drafted` / `READY WITH GAPS` / `BLOCKED`).
 Decision requested from the QA Lead: review `QAM_TEST_PLAN.md` (draft, SHA-256 `<<…>>`) and the Q1 package `HANDOFFS/<<MODULE_ID>>_Q1_REVIEW_<<n>>.zip`; approve, approve with exact amendments, or hold with specific blockers.
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*

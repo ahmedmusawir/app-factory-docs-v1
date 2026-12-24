@@ -1,6 +1,6 @@
 # QAM_TEST_PLAN — `<<MODULE_ID>>`
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/QAM_TEST_PLAN.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §8 (drafting), §9 (approval and exact amendments), §10 (execution order), §11 (retest scope), §12 (browser matrix). **Owner: QA Executor drafts independently in Q1; the QA Lead amends and approves.** The approval itself is recorded in `QAM_APPROVAL.md`, a separate file, so this plan's hash is not self-referential. Plan edits never modify the frozen contract (RUL-04).
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/QAM_TEST_PLAN.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §8 (drafting), §9 (approval and exact amendments), §10 (execution order), §11 (retest scope), §12 (browser matrix). **Owner: QA Executor drafts independently in Q1; the QA Lead amends and approves.** The approval itself is recorded in `QAM_APPROVAL.md`, a separate file, so this plan's hash is not self-referential. Plan edits never modify the frozen contract (RUL-04). Set v0.4 (2026-12-24) adds three plan-level prompts under §2, a regression pointer in §3, §9 (effects envelope) and §10 (Director walkthrough), and replaces the stop-conditions line in §5.
 
 | Field | Value |
 |---|---|
@@ -25,12 +25,20 @@ Every AC has a test or a separately authorized applicability ruling. Items that 
 |---|---|---|---|---|---|---|---|---|
 | T-01 | `<<…>>` | `<<…>>` | `<<value — derived from: spec / source / registry / own build>>` | `<<…>>` | `<<…>>` | `evidence/<<area>>/<<file>>` | — | `<<N / Y: what, when>>` |
 
+Where this plan tests a timer, deadline or grace period with a simulated clock, it includes at least one case with no simulated clock, so a test-clock effect can be told from a real defect on the first pass: `<<Test ID(s) / n/a — no simulated clock used>>`.
+
+This plan groups checks by external dependency: `<<group — its external dependency, or none — Test IDs>>`.
+
+Director touches expected, how many and when: `<<…>>`.
+
 ## 3. Required board and regression scope
 
 | Suite / check | Command (working dir) | Why required | Evidence |
 |---|---|---|---|
 | `<<type check / lint / unit / build>>` | `<<…>>` | `<<…>>` | `evidence/board/` |
 | Regression suite `<<name>>` | `<<…>>` | `<<nearest regressions to the changed behavior>>` | `evidence/regression/` |
+
+The regression row above names the required suite. What this module must protect, how each item is covered and what happened are in `REGRESSION/REGRESSION_PLAN.md`, `REGRESSION/REGRESSION_MATRIX.md` and `REGRESSION/REGRESSION_RESULTS.md`. The plan and the matrix are approved together with this plan.
 
 Fresh-build evidence comes from a QA-controlled build when a claim depends on compilation. Still-valid Q1 instrument evidence may be reused with provenance; setup is repeated when reproducibility, changed inputs or this plan require it.
 
@@ -44,7 +52,7 @@ Reductions and why: `<<…>>`. Sign-in strategy: one in-memory authenticated con
 
 ## 5. Stop conditions for execution
 
-The `STOP-*` table in `QAM_PLAYBOOK` §11 applies. Module-specific triggers: `<<…>>`. An isolated product FAIL is recorded and unaffected checks continue unless a trigger here says otherwise.
+The `STOP-*` table in `QAM_PLAYBOOK` §11 applies. Module-specific triggers, each named as an instance of one of the eight stop types: `<<…>>`. A product FAIL, of any severity, is recorded as a finding and unaffected checks continue.
 
 ## 6. Cannot yet be tested
 
@@ -64,4 +72,24 @@ The `STOP-*` table in `QAM_PLAYBOOK` §11 applies. Module-specific triggers: `<<
 |---|---|---|---|---|
 | none | | | | |
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+## 9. Effects envelope (only if the plan has live effects)
+
+The plan estimates each limit from the count of live scenarios, doubles it, and reserves cleanup separately.
+
+| Limit | Count of live scenarios | Estimate | Ceiling proposed (estimate doubled) | Cleanup reserve (separate) |
+|---|---|---|---|---|
+| `<<limit>>` | `<<n>>` | `<<n>>` | `<<n>>` | `<<n>>` |
+
+Every budget amendment lists every limit in the envelope with used, remaining and needed, including the campaign time window.
+
+## 10. Director walkthrough (mandatory; within Q2, before certification)
+
+Risk-based and bounded by the QA Lead. The checks below need human judgment; repeatable checks stay automated. Expected effort for the Director: `<<minutes>>`, in `<<one session / n sessions>>`, planned for `<<when in Q2>>`.
+
+| # | Check that needs human judgment | Prepared instruction (one plain action) | Expected result | Fixtures and permitted effects | Sanitized evidence to keep |
+|---|---|---|---|---|---|
+| W-01 | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` |
+
+Technical verification alone does not constitute business validation. Automated fixture authentication is not proof of the normal sign-in, email or handoff paths.
+
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*

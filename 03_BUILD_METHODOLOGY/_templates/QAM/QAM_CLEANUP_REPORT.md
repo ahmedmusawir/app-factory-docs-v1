@@ -1,6 +1,6 @@
 # QAM_CLEANUP_REPORT — `<<MODULE_ID>>` (required closure operation)
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/QAM_CLEANUP_REPORT.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §14 (preserved in full by RUL-03) and §12. **Owners: QA Lead records the cleanup point (§0), the retention decisions (§3, Decision column) and the acceptance (§4); the QA Executor executes under that recorded authority and records §1, §2 and the Executed?/Evidence columns.** Cleanup is a closure operation, not another planning or testing campaign. It is **required**; retention is never "keep everything". Only cleanup steps tied to abandoning the QA branch or transferring work back to the engineering branch do not exist here (RUL-02/RUL-03).
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/QAM_CLEANUP_REPORT.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §14 (preserved in full by RUL-03) and §12. **Owners: QA Lead records the cleanup point (§0), the retention decisions (§3, Decision column) and the acceptance (§4); the QA Executor executes under that recorded authority and records §1, §2 and the Executed?/Evidence columns.** Cleanup is a closure operation, not another planning or testing campaign. It is **required**; retention is never "keep everything". Only cleanup steps tied to abandoning the QA branch or transferring work back to the engineering branch do not exist here (RUL-02/RUL-03). Set v0.4 (2026-12-24) adds the provider-objects row and the review-ZIP archive row in §3.
 >
 > **Sequence:** accepted product verdict (`QAM_CERTIFICATION.md` §1–§3, issued first and independent of cleanup) → required cleanup (this file) → cleanup acceptance (§4) and durable records committed by the Director → release to Architect closeout (`QAM_CERTIFICATION.md` §4).
 
@@ -41,6 +41,8 @@ Do not preserve credential values or their hashes as evidence. After deletion, d
 | Failed attempts (preserved when justified) | NOT RECORDED | | | |
 | Useful helpers under `AUTOMATION/` | NOT RECORDED | | | |
 | Disposable generated debris (builds, dependencies, caches, raw traces, browser profiles, disposable mirrors) | NOT RECORDED | | | |
+| Provider objects QA created, one row per object type (`<<object type>>`). Every object carries the run identifier, set at creation; ownership is never inferred from a general tag | NOT RECORDED | | `<<removed; residue listed by ID, with the reason>>` | |
+| Review ZIPs: archival verified, then moved to the Director-controlled private archive outside the repository; receipts (identifiers, checksums, archive date, retrieval reference) stay in the repository | NOT RECORDED | | | |
 | Unrelated processes / active editor recovery files (not automatically deleted) | not touched | | | |
 | Protected recovery/session files (require their own authority) | not touched | | | |
 
@@ -54,4 +56,4 @@ Do not preserve credential values or their hashes as evidence. After deletion, d
 | Durable records committed (Director; commit SHA) | NOT RECORDED | Director |
 | Released to Architect closeout (recorded in `QAM_CERTIFICATION.md` §4) | NOT RECORDED | QA Lead |
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*

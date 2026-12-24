@@ -1,6 +1,6 @@
 # QAM_STATE — `<<MODULE_ID>>`
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/QAM_STATE.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §15 (and §6, §13). **Owner: Architect creates; each seat appends dated entries for its own transitions.** A small index into authoritative records: it references authority and never grants it. Do not duplicate reports here. Immutable exports keep their historical statements; later entries supersede stale "pending" summaries with dated provenance. This file is read by the arriving agent; it is not a dispatcher.
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/QAM_STATE.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §15 (and §6, §13). **Owner: Architect creates; each seat appends dated entries for its own transitions.** A small index into authoritative records: it references authority and never grants it. Do not duplicate reports here. Immutable exports keep their historical statements; later entries supersede stale "pending" summaries with dated provenance. This file is read by the arriving agent; it is not a dispatcher. Set v0.4 (2026-12-24) records the Q4 dispatch as the QA Lead's in the state log.
 
 ## State vocabulary (the only values the Phase field may hold; dispatch in `QAM_ENTRY.md` §5)
 
@@ -48,10 +48,10 @@ The rows below show the expected shape of each transition and are **not prefille
 | | Director | → `RELEASED FOR Q2` | release ref `<<…>>`; records committed `<<…>>` | `QAM_APPROVAL.md` §3 |
 | | QA Executor | → `Q2 COMPLETE — AWAITING ADJUDICATION` | execution HEAD `<<…>>` | `HANDOFFS/<<MODULE_ID>>_Q2_REVIEW_<<n>>.zip`; SHA-256 in the next live entry |
 | | QA Lead | → (conditional) `REPAIR RULED — AWAITING COMMIT` | ruling `<<ID>>` | `FINDINGS.md` §2/§3.2 |
-| | Director | → `RETEST SCOPE APPROVED — NOT RELEASED` → `RELEASED FOR Q4` | repaired candidate `<<…>>`; Q4 scope approval + release | `QAM_APPROVAL.md` §4 |
+| | QA Lead | → `RETEST SCOPE APPROVED — NOT RELEASED` → `RELEASED FOR Q4` | repaired candidate `<<…>>`; Q4 scope approval + dispatch | `QAM_APPROVAL.md` §4 |
 | | QA Lead | → `VERDICT ISSUED — CLEANUP PENDING` | certified candidate `<<…>>` | `QAM_CERTIFICATION.md` §1–§3 |
 | | QA Executor | → `CLEANUP EXECUTED — AWAITING ACCEPTANCE` | — | `QAM_CLEANUP_REPORT.md` |
 | | QA Lead / Director | → `CLEANUP ACCEPTED — RELEASED TO CLOSEOUT` | durable records commit `<<…>>` | `QAM_CERTIFICATION.md` §4 |
 | | Architect / Engineer / Director | → `CLOSED` | closeout commit `<<…>>`; merge of `qa/<<MODULE_BRANCH>>` into `main` `<<…>>` | closeout instruction / Director receipt |
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*

@@ -1,6 +1,6 @@
 # PARENT_ENTRY_ROUTING — text for the parent module's entry files
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/PARENT_ENTRY_ROUTING.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §6 ("At the parent module, both entry conventions must route Engineering to the implementation assignment and QA to QAM"). **Owner: Architect.** This file is not read by the QA Executor; it is the snippet the Architect pastes into the parent module's `CLAUDE.md` and `AGENTS.md` (and `GEMINI.md` where the module ships one) so that both entry conventions route the same way. Delete this file from the instantiated `QAM/` once pasted, or keep it as the record of what was pasted.
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/PARENT_ENTRY_ROUTING.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §6 ("At the parent module, both entry conventions must route Engineering to the implementation assignment and QA to QAM"). **Owner: Architect.** This file is not read by the QA Executor; it is the snippet the Architect pastes into the parent module's `CLAUDE.md` and `AGENTS.md` (and `GEMINI.md` where the module ships one) so that both entry conventions route the same way. Delete this file from the instantiated `QAM/` once pasted, or keep it as the record of what was pasted.
 
 ## Snippet (same wording in every parent entry file)
 
@@ -24,4 +24,4 @@ Where the parent module follows FFM_PLAYBOOK §8.3 (`AGENTS.md` → redirects to
 - [ ] Discovery validated in each supported runtime: `<<runtime: loaded automatically? Y/N; fallback instruction recorded>>`.
 - [ ] No long custom kickoff prompt exists anywhere that contains operating rules missing from `QAM_ENTRY.md`.
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*

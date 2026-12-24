@@ -1,6 +1,6 @@
 # QAM_MANIFEST — `<<MODULE_ID>>` (Engineer's factual completion record)
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/QAM_MANIFEST.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §7 ("As Engineering finishes") and §5. **Owner: Engineer**, written as part of the original engineering assignment and **before the Director commits**. Facts and labeled **CLAIMs** only. This file contains no test plan, no risk order, no expected value other than the Engineer's own measurements, each marked CLAIM. It contains no Q1 finding, no Q2 result, no QA Lead decision and no certification.
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/QAM_MANIFEST.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §7 ("As Engineering finishes") and §5. **Owner: Engineer**, written as part of the original engineering assignment and **before the Director commits**. Facts and labeled **CLAIMs** only. This file contains no test plan, no risk order, no expected value other than the Engineer's own measurements, each marked CLAIM. It contains no Q1 finding, no Q2 result, no QA Lead decision and no certification. Set v0.4 (2026-12-24) adds the build-proof rows in §3.
 
 **Engineer (seat, runtime):** `<<…>>` · **Recorded at:** `<<YYYY-MM-DD HH:MM TZ>>` · **Working directory for every command below:** `<<REPO_ROOT or subdir>>`
 
@@ -39,6 +39,9 @@ Paths outside the authorized scope: `<<none / list with the authorizing ruling>>
 | Claim (what was built) | Self-verification command (working dir) | Engineer result | Evidence link | AC(s) |
 |---|---|---|---|---|
 | `<<…>>` | `<<…>>` | CLAIM: `<<…>>` | `<<path>>` | `<<AC-nnn>>` |
+| Build proof (a): the exact build command the deployment uses | `<<command text>>` | CLAIM: exit code `<<n>>` | `<<path>>` | — |
+| Build proof (b): the strictest builder available | `<<command text>>` | CLAIM: exit code `<<n>>` | `<<path>>` | — |
+| Scan for a framework rule that only one builder enforces (if there is one) | `<<command text>>` | CLAIM: `<<…>>` | `<<path>>` | — |
 
 The Engineer's handoff reports what was built, not what the acceptance criteria ought to become after building it (§3).
 
@@ -86,4 +89,4 @@ The Engineer's handoff reports what was built, not what the acceptance criteria 
 |---|---|---|---|---|
 | | | | | |
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*
