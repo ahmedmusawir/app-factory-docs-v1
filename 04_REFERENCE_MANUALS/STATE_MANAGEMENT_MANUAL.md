@@ -1,6 +1,6 @@
 # STATE MANAGEMENT MANUAL
 
-> **Version:** 1.3 · **Date:** 2026-10-18 · **Status:** Active
+> **Version:** 1.4 · **Date:** 2026-12-24 · **Status:** Active
 > **Tier:** 4 — Reference Manuals · **Pairs with:** STARTER_KIT_HANDBOOK, AUTH_MANUAL, FRONTEND_FIRST_PLAYBOOK, APP_ARCHITECTURE_MANUAL
 
 > **Stark Industries Software Factory**
@@ -1089,6 +1089,12 @@ const unsubscribe = useCartStore.subscribe(
 );
 ```
 
+### Field Note — Clear-Then-Navigate Race (November 2026)
+
+This is a dated field note, not a standing rule. Observed November 2026 (APBM-007A), on one project. The instruction sentence records the practice that project adopted. Verify against current provider documentation (here, the framework's) before relying on it.
+
+**Clear-then-navigate race in React.** Clearing client state before `router.push` can trip a guard effect that calls `router.replace`, which wins. Navigate first, or update the loaded state with the saved result before clearing.
+
 ---
 
 ## Cross-References (Factory Doctrine)
@@ -1109,6 +1115,7 @@ const unsubscribe = useCartStore.subscribe(
 | 1.1 | 2026-07-08 | **Wave 4 metadata patch (audit sync).** Standard header block — this doc was the F-018 worst-case specimen (no version, date, or history anywhere). Cross-References section added — outbound isolation ended (F-035). This history table (D-018). ZERO content changes — the audit verified the doctrine clean (no derived-flag fictions, no `: any`, service-layer-consistent). |
 | 1.2 | 2026-08-05 | **Navbar Saga promotion.** Division of Labor subsection appended to §1 (server props vs. client stores hard rule — identity renders from server, stores react to browser events). Cross-ref to AUTH_MANUAL Navbar Law added. | navbar-saga |
 | 1.3 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-035, FC-040, FC-046, FC-046-heading, FC-047, FC-048, FC-049, FC-055, FC-067, FC-068, RUL-11, RUL-13; QA-P4 repair: RV2-F01 (AC16/FC-066 labels) |
+| 1.4 | 2026-12-24 | Field-learnings sync (SYNC_2026-12-24_cyber-pharma-field-learnings). §9: new sub-section "Field Note — Clear-Then-Navigate Race (November 2026)" — one dated field note from one project, not a standing rule. Addition only; no existing text changed. IDs: IN-2026-12-24-038 |
 
 ---
 

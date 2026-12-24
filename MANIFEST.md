@@ -59,7 +59,7 @@ Identify governing snapshots by canonical document name, header version and Hub 
 | AUTH_MANUAL | 1.5 | 2026-10-18 | Active | Kit auth authority: table-driven roles (user_roles), anti-authService antibody, RBAC patterns | API_AND_SERVICES_MANUAL, DATABASE_MANUAL, FRONTEND_FIRST_PLAYBOOK, RECON_QUESTIONNAIRE, STARTER_KIT_HANDBOOK, STATE_MANAGEMENT_MANUAL |
 | DATABASE_MANUAL | 1.3 | 2026-12-24 | Active | Supabase PostgreSQL doctrine: schema patterns, user_roles pattern, RLS, migrations | API_AND_SERVICES_MANUAL, AUTH_MANUAL, FRONTEND_FIRST_PLAYBOOK, STARTER_KIT_HANDBOOK, TESTING_PLAYBOOK |
 | ECOMMERCE_AND_PAYMENTS_MANUAL | 1.2 | 2026-10-18 | Active | One-time-payments commerce (headless WooCommerce + Stripe); recurring → STRIPE_SUBSCRIPTIONS_PLAYBOOK | API_AND_SERVICES_MANUAL, APP_ARCHITECTURE_MANUAL, STATE_MANAGEMENT_MANUAL, STRIPE_SUBSCRIPTIONS_PLAYBOOK |
-| STATE_MANAGEMENT_MANUAL | 1.3 | 2026-10-18 | Active | Zustand doctrine: three-layer state model, store patterns, persistence, SSR hydration | APP_ARCHITECTURE_MANUAL, AUTH_MANUAL, FRONTEND_FIRST_PLAYBOOK, STARTER_KIT_HANDBOOK |
+| STATE_MANAGEMENT_MANUAL | 1.4 | 2026-12-24 | Active | Zustand doctrine: three-layer state model, store patterns, persistence, SSR hydration | APP_ARCHITECTURE_MANUAL, AUTH_MANUAL, FRONTEND_FIRST_PLAYBOOK, STARTER_KIT_HANDBOOK |
 | STRIPE_SUBSCRIPTIONS_PLAYBOOK | 1.3 | 2026-12-24 | Active | Recurring billing recipe (Next.js + Supabase): money-truth model, RBAC ⊥ subscriptions | API_AND_SERVICES_MANUAL, AUTH_MANUAL, ECOMMERCE_AND_PAYMENTS_MANUAL, TESTING_PLAYBOOK |
 
 ### 05_DESIGN_SYSTEM
