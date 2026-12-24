@@ -1,6 +1,6 @@
 # AUTHENTICATION & SUPABASE INTEGRATION MANUAL
 
-> **Version:** 1.5 · **Date:** 2026-10-18 · **Status:** Active
+> **Version:** 1.6 · **Date:** 2026-12-24 · **Status:** Active
 > **Tier:** 4 — Reference Manuals · **Pairs with:** STARTER_KIT_HANDBOOK, DATABASE_MANUAL, API_AND_SERVICES_MANUAL, FRONTEND_FIRST_PLAYBOOK, RECON_QUESTIONNAIRE, STATE_MANAGEMENT_MANUAL
 
 > **Project:** Stark SaaS Starter Kit
@@ -1165,6 +1165,20 @@ const supabase = await createClient();
 - [ ] XSS protection enabled
 - [ ] CSRF tokens implemented (if needed)
 
+### Field Notes — Emailed Sign-In Links (November to December 2026)
+
+These are dated field notes, not standing rules, from one project that used emailed sign-in links. The kit does not provide magic-link sign-in. The first three notes: observed November 2026 (APBM-007A). The fourth: observed November to December 2026 (ABM007_FINAL). The instruction sentences record the practice that project adopted. Verify each note against current provider documentation before relying on it.
+
+**Supabase `generateLink`** creates users for unknown addresses even when sign-up is disabled. Create identities explicitly with the admin create call.
+
+**Supabase Auth returns 429** to concurrent magic-link requests for the same address. Claim the notification before sending, so only one caller sends. (The 429 was observed twice; concurrency is recorded as its probable cause.)
+
+**Emailed sign-in links.** GET must not redeem; show a confirm page whose button POSTs. (Adopted as a preventive practice; no incident was recorded.) Use exact redirect allowlist entries, never wildcards. Use distinct session-cookie names per app, even locally, so a shared session cannot hide a broken handoff.
+
+**Sign-in secrets in addresses reach logs.** The one-time sign-in secret travels in the link's address. It appeared in the development server's request log and in the development server's trace file. The first was closed with one framework setting. On the hosting platform the address was seen truncated in the request log, and what that log retains was not verified. For any link that carries a secret, name each place it can land. The QA check for such links is in `QA_PLAYBOOK.md` §29.
+
+The kit's `GET /api/auth/confirm` route, described under "API Routes Reference", redeems its token on GET and receives `token_hash` in the address. These notes do not change that route. Whether it should follow the same practice has not been ruled.
+
 ---
 
 ## Advanced Topics
@@ -1372,6 +1386,7 @@ This authentication system provides:
 | 1.3 | 2026-07-08 | **Wave 4 — the F-042 role-doctrine correction.** Role storage doctrine corrected everywhere it lived: the `user_roles` TABLE is the single source of truth (kit `supabase/setup.sql`; server-side resolution via `get-user-role.ts`); the v1.2 "Metadata-driven roles — NOT separate tables" philosophy line was FALSE against the kit's own filesystem (RECON_WAVE0 Q1 ground-truth). Key Principle #5 rewritten; "User Metadata Schema" section → "Where Roles Live" (table home + creation-time-transport nuance + ⛔ never read authz from `user_metadata`, recon Q3.4); §8 metadata-reading `getUserRole` sample replaced with the canonical-path description + read-the-kit-on-disk pointer (no drifting code copies — D-015); legacy `is_qr_*` (QR-era) store/pattern snippets marked with advisories; troubleshooting realigned to the table model; registration flow wording corrected. Kit hardening ticket referenced without documenting the vector. Canonical cross-refs (F-032/F-011); standard header (F-018). Full code-sample resync vs the kit = queued kit-verification touch. |
 | 1.4 | 2026-08-05 | **Navbar Saga promotion.** New § "Server-Resolved Identity for UI (The Navbar Law)" inserted after Server-Side Protection (RBAC): identity renders from server props, never from client stores. Four hard rules. | navbar-saga |
 | 1.5 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-001, FC-021, FC-033, FC-034, FC-035, FC-036, FC-038, FC-039, FC-041, FC-042, FC-043, FC-044, FC-063, FC-066, RUL-11; QA-P4 repair: F01–F05 (AC5/6/9/15/16/18) |
+| 1.6 | 2026-12-24 | Field-learnings sync (SYNC_2026-12-24_cyber-pharma-field-learnings). Security Best Practices: new sub-section "Field Notes — Emailed Sign-In Links (November to December 2026)" — four dated field notes from one project (identity creation by `generateLink`, 429 on concurrent magic-link requests, link redemption / redirect allowlist / cookie names, sign-in secrets reaching request logs), not standing rules; states that the kit's `GET /api/auth/confirm` route is unchanged and unruled. Addition only; no existing text changed. IDs: IN-2026-12-24-035, IN-2026-12-24-036, IN-2026-12-24-037, IN-2026-12-24-082 (product part) |
 
 ---
 
