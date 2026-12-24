@@ -86,6 +86,7 @@
 | 2026-12-24 | ARCHITECT_PLAYBOOK v2.4 | §1 Core Responsibilities: pointers for prototypes, for how a gating Director decision is asked, and for the functionality a contract must name as preserved. No existing text changed (previous version archived) | IN-2026-12-24-019, -084, -088, -104, -111; SA-2 |
 | 2026-12-24 | ENGINEER_PLAYBOOK v1.4 | §17 "Engineering Handoff Evidence and the Commit Kit": production-build journey walk, build proof, commit kit with rehearsal bounded to disposable, isolated clones; pointers; the Engineer's part in regression. No existing text changed (previous version archived) | IN-2026-12-24-011, -013, -056, -067, -071, -086, -089, -111; K-17, SA-2 |
 | 2026-12-24 | SOFTWARE_FACTORY_PLAYBOOK v1.5 | §2.5 one lab per module as the default operating practice, with Director discretion, and a pointer that agreement between AI seats does not establish business-domain correctness; §2 a note that prototypes precede the phase that consumes them and are not modules. No item renumbered (previous version archived) | IN-2026-12-24-026, -084, -106; K-02 |
+| 2026-12-24 | TESTING_PLAYBOOK v2.3 | §3.2 pointers for provider stand-ins, build proof and independently derived expected amounts; who owns the durable tests and who owns the regression plan. No existing text changed (previous version archived) | IN-2026-12-24-016, -051, -067, -111; SA-2 |
 
 ---
 
