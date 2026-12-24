@@ -1,6 +1,6 @@
 # MANIFEST — App Factory Doctrine Index
 
-> **Version:** 1.0 · **Date:** 2026-10-18 · **Status:** Active
+> **Version:** 1.0 · **Date:** 2026-12-24 · **Status:** Active
 > **Tier:** none — repository infrastructure · **Pairs with:** CHANGELOG, _ARCHIVE/README
 
 Master index of 34 live tier documents. QAM templates and the four workflow references/eight workflow files are governed by their owning playbooks and are not separate tier rows.
@@ -44,6 +44,7 @@ Identify governing snapshots by canonical document name, header version and Hub 
 | FFM_PLAYBOOK | 1.3 | 2026-10-18 | Active | Module preparation, artifact ownership, prepared QAM, engineering and post-FFM review; revised workflow references | APP_FACTORY_SKILLS_PLAYBOOK, ARCHITECT_PLAYBOOK, DESIGNER_PLAYBOOK, ENGINEER_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK, RECON_QUESTIONNAIRE, SOFTWARE_FACTORY_PLAYBOOK |
 | FRONTEND_BUILD_PHASE_PLAYBOOK | 1.3.0 | 2026-10-18 | Active | Frontend build execution: six stages, doctrine refresh, pre-write checks, KIP loop | COMPONENT_REGISTRY, FFM_PLAYBOOK, FRONTEND_FIRST_PLAYBOOK, STARTER_KIT_HANDBOOK, TESTING_PLAYBOOK |
 | FRONTEND_FIRST_PLAYBOOK | 1.2.0 | 2026-10-18 | Active | When/why to build UI before backend: Kit Audit, gates, service-layer law, mock strategy | COMPONENT_REGISTRY, FRONTEND_BUILD_PHASE_PLAYBOOK, SOFTWARE_FACTORY_PLAYBOOK, STARTER_KIT_HANDBOOK, TESTING_PLAYBOOK |
+| PROTOTYPING_PLAYBOOK | 1.0 | 2026-12-24 | Active | Prototypes: one question answered with evidence before a module is built — contract, independent expectations, data release gate, dispositions, carry-forward | ARCHITECT_PLAYBOOK, ENGINEER_PLAYBOOK, QA_PLAYBOOK, QAM_PLAYBOOK, SOFTWARE_FACTORY_PLAYBOOK, TESTING_PLAYBOOK |
 | QAM_PLAYBOOK | 1.0 | 2026-10-18 | Active | Mandatory module QAM and accepted _templates/QAM set | ARCHITECT_PLAYBOOK, BIM_PLAYBOOK, BUG_FIX_PLAYBOOK, DEPLOYMENT_PLAYBOOK, ENGINEER_PLAYBOOK, FEAT_PLAYBOOK, FFM_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK, QA_PLAYBOOK, RRM_PLAYBOOK, SOFTWARE_FACTORY_PLAYBOOK, TESTING_PLAYBOOK |
 | QA_PLAYBOOK | 1.2 | 2026-10-18 | Active — field-tested (ADK Harness BIM/FIX verification) | QA doctrine (field-tested): independent verification seat — claim-package handoff, acceptance-spec contract extraction, evidence discipline, Gate Q/Gate D, one-test-at-a-time manual protocol, exploratory seam testing, verdict model, scope protection | BUG_FIX_PLAYBOOK, ENGINEER_PLAYBOOK, FFM_PLAYBOOK, RECON_QUESTIONNAIRE, SOFTWARE_FACTORY_PLAYBOOK, TESTING_PLAYBOOK |
 | RRM_PLAYBOOK | 1.0 | 2026-10-18 | Active | Approved review repairs with QAM; post-FFM and Engine 2 checkpoints | ARCHITECT_PLAYBOOK, BIM_PLAYBOOK, BUG_FIX_PLAYBOOK, DEPLOYMENT_PLAYBOOK, ENGINEER_PLAYBOOK, FEAT_PLAYBOOK, FFM_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK, QAM_PLAYBOOK, QA_PLAYBOOK, SOFTWARE_FACTORY_PLAYBOOK, TESTING_PLAYBOOK |

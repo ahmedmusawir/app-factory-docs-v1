@@ -1,6 +1,6 @@
 # CHANGELOG — App Factory Doctrine
 
-> **Version:** 1.0 · **Date:** 2026-10-18 · **Status:** Active
+> **Version:** 1.0 · **Date:** 2026-12-24 · **Status:** Active
 > **Tier:** none — repository infrastructure · **Pairs with:** MANIFEST, _ARCHIVE/README
 
 > Gate-ledger style change feed (D-007 pattern): one line per campaign wave / doc bump, newest last. Every entry cites finding IDs from the 2026-07 Grand Audit (`_AUDIT/FINDINGS_LOG.md`).
@@ -73,6 +73,7 @@
 | 2026-10-18 | FFM_EXECUTION workflow v1.0 | Revised reference and SVG stick diagram; original retained as superseded history | MC-06; W01–W23; RUL-01–RUL-15; Tony 2026-10-16 correction assignment |
 | 2026-10-18 | FFM_DEPLOYMENT workflow v1.0 | Revised reference and SVG stick diagram; original retained as superseded history | MC-06; W01–W23; RUL-01–RUL-15; Tony 2026-10-16 correction assignment |
 | 2026-10-18 | BIM_WORKFLOW workflow v1.0 | Revised reference and SVG stick diagram; original retained as superseded history | MC-06; W01–W23; RUL-01–RUL-15; Tony 2026-10-16 correction assignment |
+| 2026-12-24 | PROTOTYPING_PLAYBOOK v1.0 | New doc entering Hub: prototypes — one question answered with evidence before a module is built; contract, independent expectations, data release gate, dispositions, carry-forward. Merged from two candidates | IN-2026-12-24-005, -006, -084 … -105; K-01, K-02, K-21 |
 
 ---
 
