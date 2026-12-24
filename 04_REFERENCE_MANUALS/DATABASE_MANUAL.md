@@ -1,6 +1,6 @@
 # DATABASE MANUAL
 
-> **Version:** 1.2 · **Date:** 2026-10-18 · **Status:** Active
+> **Version:** 1.3 · **Date:** 2026-12-24 · **Status:** Active
 > **Tier:** 4 — Reference Manuals · **Pairs with:** STARTER_KIT_HANDBOOK, AUTH_MANUAL, API_AND_SERVICES_MANUAL, FRONTEND_FIRST_PLAYBOOK, TESTING_PLAYBOOK
 
 > **Stark Industries Software Factory**
@@ -935,6 +935,12 @@ RENAME TO new_table_name;
 CREATE INDEX CONCURRENTLY idx_orders_email ON orders(contact_email);
 ```
 
+### Field Note — Default Privileges in `public` (November 2026)
+
+This is a dated field note, not a standing rule. Observed November 2026 (APBM-007A), on one project. The instruction sentence records the practice that project adopted. Verify against current provider documentation before relying on it.
+
+**Supabase default privileges** in `public` grant new objects to `anon` and `authenticated`. Every migration revokes explicitly and asserts the catalogue state.
+
 ---
 
 ## 11. Data Integrity
@@ -1160,6 +1166,7 @@ supabase.from('table').select('*').range(0, 9)
 | 1.0 | (original, date unknown) | Initial manual: schema-first philosophy, design patterns, data types, relationships, RLS, indexing, JSONB, type generation, query patterns, migrations, integrity, performance. Unversioned until the 2026-07 audit. |
 | 1.1 | 2026-07-08 | **Wave 4 — role-doctrine surgery (F-041, security-classed).** §2: new "Roles Table Pattern" — `user_roles` as the single authorization home (labeled PATTERN SQL; kit `setup.sql` = ground truth), `handle_new_user()` creation-time transport explained, ⛔ forbidden box (no role storage OR authz reads from `user_metadata` — recon Q3.4; no role columns on profile mirrors); mirror-table pattern stripped of its `role` column + sync example rewritten to the transport model. §5: the `raw_user_meta_data` RLS policy variant REMOVED (it was shown as a peer option — it is the forbidden pattern); `user_roles` policy stands alone + ⛔ marker (ruling: reconcile BOTH examples). Doc now speaks ONE role doctrine, aligned with AUTH_MANUAL v1.3 (F-042 outcome). "When Schema-First Applies" note + FRONTEND_FIRST pointers added (F-040). GHL/QR fossil examples neutralized (naming table, mapping-table default, comments — recon Q8.5 class). Standard header (F-018); Cross-References section (F-035); this history table (D-018). |
 | 1.2 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-001, FC-003/096, FC-033, FC-034, FC-036, FC-037, FC-038, FC-039, FC-045, RUL-11; QA-P4 repair: F01–F05 (AC5/6/9/15/16/18) |
+| 1.3 | 2026-12-24 | Field-learnings sync (SYNC_2026-12-24_cyber-pharma-field-learnings). §10: new sub-section "Field Note — Default Privileges in `public` (November 2026)" — one dated provider field note from one project, not a standing rule. Addition only; no existing text or SQL example changed. IDs: IN-2026-12-24-034 |
 
 ---
 
