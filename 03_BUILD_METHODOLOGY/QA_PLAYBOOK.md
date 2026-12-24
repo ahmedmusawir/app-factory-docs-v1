@@ -1,6 +1,6 @@
 # QA PLAYBOOK
 
-> **Version:** 1.2 · **Date:** 2026-10-18 · **Status:** Active — field-tested (ADK Harness BIM/FIX verification)
+> **Version:** 1.3 · **Date:** 2026-12-24 · **Status:** Active — field-tested (ADK Harness BIM/FIX verification)
 > **Tier:** 3 — Build Methodology  
 > **Pairs with:** `BUG_FIX_PLAYBOOK.md`, `TESTING_PLAYBOOK.md`, `SOFTWARE_FACTORY_PLAYBOOK.md`, `ENGINEER_PLAYBOOK.md`, `FFM_PLAYBOOK.md`, `RECON_QUESTIONNAIRE.md`  
 > **Owner:** Stark Industries App Factory  
@@ -228,6 +228,8 @@ DevOps:
 
 **The Operator owns the release decision.**
 
+**Decisions are asked once.** When an Operator decision gates part of the work, the seat asks once: the options, in plain words; a recommendation; what each option costs; what proceeds meanwhile. Unrelated work continues. The seat does not re-ask in every message.
+
 ---
 
 # 5. Source-of-Truth Order
@@ -355,6 +357,10 @@ A fact or decision required from the Operator, Architect, Engineer, or stakehold
 - Never say "deployment works" without identifying the deployed revision.
 - Never expose secrets, PHI, PII, credentials, or protected identifiers in QA artifacts.
 - Never infer root cause when the evidence only proves a symptom.
+
+### Evidence layers
+
+Every result names its layer: unit; real database with mocked provider; real provider (sandbox); live browser; deployed. No layer stands in for another. Engineering's tests are claims. A provider stand-in must model the behaviour under test. For example, a payment-provider stand-in must refuse a repeated idempotency key sent with different parameters, as the provider does.
 
 ---
 
@@ -662,6 +668,10 @@ An acceptance criterion fails, a regression is introduced, or a release-blocking
 
 QA cannot issue a verdict because required evidence, access, setup, data, credentials, decisions, or environments are unavailable.
 
+**Technical closure is not business validation.** Agreement between AI seats does not establish business-domain correctness. The Operator's visual approval does not establish calculation correctness. Disagreements are not settled by majority. Technical closure and business validation are separate statuses.
+
+**Prototype results are not verdicts.** A prototype is verified against its contract and closes with the separate disposition set in `PROTOTYPING_PLAYBOOK.md`. A prototype disposition is never a Gate Q verdict, and PARTIAL is not a verdict in this model.
+
 ---
 
 # 12. Gate Q — Pre-Deployment Quality Gate
@@ -767,6 +777,8 @@ A healthy container is not Gate D.
 A green build is not Gate D.
 
 Gate D verifies the actual deployed revision.
+
+A release that includes a database change or a new setting gets a preparation-only deployment bundle and, on top of it, a deployed-verification plan that opens with the decisions only the Operator can make (`DEPLOYMENT_PLAYBOOK.md` §5.5).
 
 ---
 
@@ -971,6 +983,8 @@ Rules:
 
 This protocol is the default for accessibility and evidence quality.
 
+For a module with a QAM, the grouped session is prepared in advance and run as `QAM_PLAYBOOK.md` §10 describes: an instruction sheet from the Q1 plan, one plain action at a time, and a read-only check by the QA Executor after each step.
+
 ---
 
 # 16. Exploratory Probe Catalog
@@ -1164,6 +1178,8 @@ Rules:
 A test suite should become more trustworthy over time.
 
 Not merely larger.
+
+Every module's QAM carries a dedicated regression component — a plan, a coverage matrix and results (`QAM_PLAYBOOK.md` §8). The application owns its durable automated tests. The QAM owns the regression plan, coverage mapping, execution evidence and certification disposition. An empty regression matrix is not evidence of successful regression testing. A new project with no existing suite must still document its baseline and applicable coverage. New unresolved regressions affecting required behavior block certification.
 
 ---
 
@@ -1487,6 +1503,10 @@ For sensitive systems:
 - verify service-role credentials never reach browser code,
 - treat unexpected cross-tenant access as Critical until disproven.
 
+For any link that carries a secret: QA counts occurrences in every log the request passes through, in both run modes, using a sink that stores no secret. The release record names each place it can land. Before real customer data, the hosting platform's logs and anything connected to them are checked.
+
+Where a module or a prototype must analyse a real source file, the release gate in `PROTOTYPING_PLAYBOOK.md` applies: no real source is analysed before its written release, and no value from it leaves the private workspace.
+
 For Cyber Pharma specifically:
 
 - tenant isolation,
@@ -1789,6 +1809,7 @@ That is the reason the QA seat exists.
 | 1.0 | 2026-08-10 | Promoted after hands-on ADK Next.js Harness QA. Adds Engineer Handoff as Claim Package, Acceptance Spec contract extraction, one-test-at-a-time manual protocol, environment-readiness triage, exploratory seam testing, explicit finding classifications, PASS WITH FOLLOW-UP FINDINGS, scope-protection doctrine, browser-state testing, mock/live boundary testing, failure injection, final environment reset verification, field-tested FIX/BIM protocols, and 10 promoted field lessons. |
 | 1.1 | 2026-08-10 | AC* numbering synchronized with the Factory Module Identity & QA Handoff doctrine; legacy gate-ID citations labeled. |
 | 1.2 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-005, FC-025, RUL-03, RUL-12, W14, W15, W16 |
+| 1.3 | 2026-12-24 | Factory DocSet sync `SYNC_2026-12-24_cyber-pharma-field-learnings` (Director approval at Gate 2): field lessons from the first module and prototype runs on a production project. §4 a gating decision is asked once, with a recommendation; §8 evidence layers and faithful stand-ins; §11 technical closure is not business validation, and prototype dispositions are a separate set; §13 pointer to the deployment bundle and deployed-verification plan; §15 pointer to the prepared Director session; §29 secrets carried in link addresses, and the release gate for a real source file; §19 the regression component of every QAM (Director ruling SA-2). IDs: IN-2026-12-24-016, -017, -019, -048, -072, -082, -084, -094, -099, -106, -111 |
 
 ---
 
