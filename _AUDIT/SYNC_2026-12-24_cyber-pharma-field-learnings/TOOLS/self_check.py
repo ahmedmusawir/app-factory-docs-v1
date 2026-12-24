@@ -66,6 +66,10 @@ if part == 'search':
     print('hits at the candidate: %d; recorded at BASE: %d; new or changed lines: %d; BASE lines no longer verbatim: %d' % (tot, len(rows), len(new), len(gone)))
     print('-- BASE lines no longer verbatim (each needs an approved row)'); [print('  %s:%d %s' % (*k, v)) for k, v in sorted(gone.items())]
     print('-- new hits, by file and line'); by = {}; [by.setdefault((p, i), []).append(k) for k, p, i, l in new]; [print('  %s:%d %s' % (*k, ','.join(v))) for k, v in sorted(by.items())]
+    import importlib.util; sys.dont_write_bytecode = True
+    sp = importlib.util.spec_from_file_location('ar', repo + '/' + RUN + 'TOOLS/apply_rows.py'); A = importlib.util.module_from_spec(sp); sp.loader.exec_module(A); F = A.build(repo, repo + '/' + RUN, BASE, '2026-12-24')
+    ap = sum(l in F.get(p, '').split('\n') for k, p, i, l in new); ix = sum(p in ('MANIFEST.md', 'CHANGELOG.md') for k, p, i, l in new); rest = [x for x in new if x[1] not in ('MANIFEST.md', 'CHANGELOG.md') and x[3] not in F.get(x[1], '').split('\n')]
+    print('disposition of the new or changed lines: %d in approved row text (CHANGE), %d in MANIFEST or CHANGELOG index lines, %d other' % (ap, ix, len(rest))); bad += ['undispositioned: %s:%d' % x[1:3] for x in rest]
     left = [r for r in rows if r['disposition'] == 'CHANGE' and (r['query'], r['path'], bl[r['path']][int(r['line']) - 1]) in seen]; bad += ['CHANGE hit still verbatim: %s:%s' % (r['path'], r['line']) for r in left]
 if part == 'names':
     fs = [p for p in ct if p.startswith(TIERS) or p in ('MANIFEST.md', 'CHANGELOG.md')]; B = blobs([ct[p] for p in fs] + [bt[p] for p in fs if p in bt]); live = {Path(p).stem: B[ct[p]].decode() for p in fs if p.count('/') == 1 and p.endswith('.md')}; n = 0

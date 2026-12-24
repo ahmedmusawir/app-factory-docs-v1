@@ -4,13 +4,13 @@
 
 **Active run:** `SYNC_2026-12-24_cyber-pharma-field-learnings` — December 2026, Cyber Pharma Field Learnings. Seat: Claudy (Sync Engineer). Machine: Windows clone at `C:\_MY_PROJECTS\app-factory-docs-v1`.
 
-Last action: AMENDED-v1 APPROVED by the Director (2026-12-24 19:09) and entered in map section O. Phase 4 started on branch `docs/sync-cyber-pharma-field-learnings-2026-12-24`, created from BASE_SHA.
-Pending: finish the local commits of map section N, steps 1 to 6. Read `git log bdeaecf..HEAD` to see which are done; `TOOLS/land.py` takes a first and last step. Then Gate 4.
-Next step: STOP at Gate 4. No push before the Director approves publication. `QA_LEAD/QA_EXECUTOR_INSTRUCTIONS.md` is Cody's, after the push. Route LARGE.
+Last action: Phase 4 complete on the local branch `docs/sync-cyber-pharma-field-learnings-2026-12-24` (2026-12-24). CONTENT_SHA `796c218f43a8fb50e386dfcd2cf77903a52d89f5`. `SYNC_HANDOFF.md` committed after it.
+Pending: GATE 4, the Director's approval to publish the branch. Nothing has been pushed.
+Next step: On approval — fill `SYNC_HANDOFF.md` section 8, commit `chore(sync): gate 4 approval record [2026-12-24]`, then the one push. The Director then launches the QA Executor in a fresh session. Do not run `QA_LEAD/QA_EXECUTOR_INSTRUCTIONS.md` from the Engineer seat. Route LARGE.
 
 - **BASE_SHA (approved):** `bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a` (`main` = `origin/main` on 2026-12-24).
-- **Expected dirty set before the checkpoint commit:** `RECOVERY.md`, `session_2026-12-24.md`, `agent_docs/RESPONSES/response_2026-12-24_*`, `agent_docs/SESSIONS/response_2026-12-24_*` (Operator instruction 2026-12-24: reports are also dropped here), `_AUDIT/SYNC_2026-12-24_cyber-pharma-field-learnings/**`, `_INBOX/**`.
-- **Six deleted root session files (ruling K-19: intentional, do not restore):** `session_2026-07-07`, `-07-08`, `-07-12`, `-08-05`, `-08-10`, `-09-26`. They go in ONE separate housekeeping commit holding only those six deletions, on the run branch, inside the publication workflow (map §N step 1a). Never mixed into another commit.
+- **Expected dirty set now:** only the ten untracked cargo files in `_INBOX/`; they leave at the closing sweep.
+- **Six root session files** (ruling K-19): removed in their own commit, `f23b999`.
 - **Git authority (ruling K-14):** the Sync Engineer prepares the branch, stages, commits and publishes the approved branch after Gate 4. The Director alone opens the pull request and merges. Never push to `main`.
 - **Python:** `%LOCALAPPDATA%\Programs\Python\Python312\python.exe` (3.12.10). Call it by full path; set `PYTHONDONTWRITEBYTECODE=1`.
 - **External reference (read-only, never committed):** `C:\_MY_PROJECTS\FACTORY_SYNC_REFERENCE` — eight ZIPs plus `EXECUTED_MODULES\` (two ZIPs), indexed in `REFERENCE_INDEX.md` Parts A and B.
