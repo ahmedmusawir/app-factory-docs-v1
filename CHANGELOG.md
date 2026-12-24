@@ -75,6 +75,7 @@
 | 2026-10-18 | BIM_WORKFLOW workflow v1.0 | Revised reference and SVG stick diagram; original retained as superseded history | MC-06; W01–W23; RUL-01–RUL-15; Tony 2026-10-16 correction assignment |
 | 2026-12-24 | PROTOTYPING_PLAYBOOK v1.0 | New doc entering Hub: prototypes — one question answered with evidence before a module is built; contract, independent expectations, data release gate, dispositions, carry-forward. Merged from two candidates | IN-2026-12-24-005, -006, -084 … -105; K-01, K-02, K-21 |
 | 2026-12-24 | STRIPE_SUBSCRIPTIONS_PLAYBOOK v1.3 | §11 seven dated provider field notes from one project, not standing rules; §12 "Provider Events and Deadlines", with the QA-plan rule owned by QAM_PLAYBOOK §8. Additions only (previous version archived) | IN-2026-12-24-027 … -033, -050, -052, -079 |
+| 2026-12-24 | DEPLOYMENT_PLAYBOOK v1.1 | New §5.5 release preparation, settings and the deployment record; §3 Hub synchronization row restated: the designated Sync Engineer performs the Hub's Git operations, the Director alone opens the pull request and merges. No OPEN item closed (previous version archived) | IN-2026-12-24-071 … -073, -075, -082, -083; RUL-16 (K-14), RUL-17 (K-20) |
 
 ---
 
