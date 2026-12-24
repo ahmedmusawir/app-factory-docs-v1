@@ -79,6 +79,7 @@
 | 2026-12-24 | RRM_PLAYBOOK v1.1 | §7 single-writer practice and the route to `main`; §8 pointer to the regression component; §9 contents of a bounded repair instruction, optional direct QA Lead routing, customer-feedback hold and work order; §10 pointer to the post-certification rule. Additions, no renumbering (previous version archived) | IN-2026-12-24-012, -023, -044, -055 … -057, -074, -077, -081, -111; K-04, SA-2 |
 | 2026-12-24 | QAM_PLAYBOOK v1.1 | Field lessons from the first module runs and Director rulings of 2026-12-24: mandatory regression component; mandatory human Director walkthrough within Q2; effects envelope and plan design rules; when Q2 is complete; standing authority of the QA Executor; cleanup sequence; the narrow post-certification cosmetic exception; two permitted record-completion procedures around deployment. Header: template set v0.4. Additions, no renumbering; one live clause replaced in §10 (previous version archived) | IN-2026-12-24-007 … -011, -014, -015, -017, -018, -020 … -025, -041 … -055, -058 … -070, -074 … -076, -078 … -081, -083, -087, -091, -093, -101, -110, -111; K-03, K-04, K-05, K-13, K-15, K-18, SA-1, SA-2 |
 | 2026-12-24 | DATABASE_MANUAL v1.3 | §10 one dated field note on default privileges in `public`, not a standing rule. Addition only (previous version archived) | IN-2026-12-24-034 |
+| 2026-12-24 | STATE_MANAGEMENT_MANUAL v1.4 | §9 one dated field note on the clear-then-navigate race, not a standing rule. Addition only (previous version archived) | IN-2026-12-24-038 |
 
 ---
 
