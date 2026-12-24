@@ -1,8 +1,9 @@
 # QAM — reusable QA Module template set
 
-> **TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.**
-> Template set **v0.3**. Governing playbook: **QAM_PLAYBOOK v1.0**. QA behavior was accepted by Fable on 2026-10-14 with three exact amendments; Jarvis verified their application. Source set v0.3-draft is preserved byte-for-byte in this run’s intake snapshot. This installed set uses the approved status/provenance translations enumerated in this run’s `PHASE_2_TEMPLATE_TRANSLATIONS.json`; installation evidence is recorded in the run’s `TEMPLATE_INSTALL_VERIFICATION.md`; it is newly authored from the approved playbook, not the pilot’s missing original templates. Source playbook SHA-256: `97e111e2a495f9a3fe65f50213e6f2ba68c8e5e963f3d23493b1ee99ad35c897`.
+> **TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.**
+> Template set **v0.4**. Governing playbook: **QAM_PLAYBOOK v1.1**. The rest of this paragraph is the record of set v0.3 and of the run that installed it (`SYNC_2026-10-15_doctrine-part2`). QA behavior of set v0.3 was accepted by Fable on 2026-10-14 with three exact amendments; Jarvis verified their application. Source set v0.3-draft is preserved byte-for-byte in this run’s intake snapshot. This installed set uses the approved status/provenance translations enumerated in this run’s `PHASE_2_TEMPLATE_TRANSLATIONS.json`; installation evidence is recorded in the run’s `TEMPLATE_INSTALL_VERIFICATION.md`; it is newly authored from the approved playbook, not the pilot’s missing original templates. Source playbook SHA-256: `97e111e2a495f9a3fe65f50213e6f2ba68c8e5e963f3d23493b1ee99ad35c897`.
 > **Canonical home (Architect decision AD-01 under the Director's C.1 delegation, 2026-10-14): `03_BUILD_METHODOLOGY/_templates/QAM/`** — stable filenames; set version and governing playbook version recorded here; superseded sets archived under `_ARCHIVE/QAM_TEMPLATES_v<version>/`; changes tracked through the QAM_PLAYBOOK MANIFEST row and CHANGELOG; explicit template verification in the sync acceptance scope. **Installation provenance:** see the sync run’s template-install plan and retained acceptance records; source acceptance alone is not installation verification.
+> **Set v0.4 (2026-12-24).** DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings` added or amended fields and checklist lines in thirteen files — `QAM_ENTRY.md`, `QAM_STATE.md`, `QAM_PREFLIGHT.md`, `QAM_RISK_REQUIREMENTS.md` (§2 only), `QAM_TEST_PLAN.md`, `QAM_APPROVAL.md`, `FINDINGS.md`, `QAM_CERTIFICATION.md`, `QAM_CLEANUP_REPORT.md`, `QAM_MANIFEST.md`, `QAM_EXECUTION_REPORT.md`, `QAM_PACKAGING.md` and `HANDOFFS/ENGINEERING_HANDOFF.md` — and added three new files under `REGRESSION/`. The set now has 28 files. Not changed: the standing requirements QAM-SR v1.0 (`QAM_RISK_REQUIREMENTS.md` §1). The additions were approved by the Director at Gate 2 of that sync. They have not been reviewed by the QA Lead; this line is updated when that review happens. Set v0.3 is archived at `_ARCHIVE/QAM_TEMPLATES_v0_3/`.
 
 Acceptance and provenance: [QA Lead decision](../../../_AUDIT/SYNC_2026-10-15_doctrine-part2/INTAKE_SNAPSHOT/factory-intake/INTAKE_ADDENDUM_001_v0_3/QA_LEAD_DECISION_2026-10-14.md), [Architect verification](../../../_AUDIT/SYNC_2026-10-15_doctrine-part2/INTAKE_SNAPSHOT/factory-intake/INTAKE_ADDENDUM_001_v0_3/ARCHITECT_VERIFICATION_2026-10-14.md), [installation translations](../../../_AUDIT/SYNC_2026-10-15_doctrine-part2/PHASE_2_TEMPLATE_TRANSLATIONS.json).
 
@@ -39,6 +40,8 @@ Write permissions per seat are stated once, in `QAM_ENTRY.md` §3; each file's h
 | `QAM_TEST_PLAN.md` | QA Executor drafts; QA Lead amends and approves; Executor applies only the exact amendments | Q1 → approval | §8, §9 |
 | `QAM_APPROVAL.md` | QA Lead (decision); Director (release references); attributed transcription of exact supplied text only when expressly instructed | between the shots; Q4 approvals appended | §9 |
 | `QAM_EXECUTION_REPORT.md` · `AC_EVIDENCE_MATRIX.md` | QA Executor | Q2 (and Q4 retest) | §10 |
+| `REGRESSION/REGRESSION_PLAN.md` · `REGRESSION/REGRESSION_MATRIX.md` | QA Executor drafts; QA Lead amends and approves with the test plan | Q1 → approval; matrix status in Q2 and Q4 | §8 |
+| `REGRESSION/REGRESSION_RESULTS.md` | QA Executor records; QA Lead records the final regression disposition | Q2 (and Q4 retest) | §10, §11, §14 |
 | `FINDINGS.md` | QA Executor records and proposes; QA Lead dispositions; Architect/Director route repair | Q2 onward | §11 |
 | `QAM_CERTIFICATION.md` | QA Lead only (§1–§3 the product verdict after adjudication; §4 cleanup acceptance and release appended afterwards) | after adjudication; §4 after cleanup | §14 |
 | `QAM_CLEANUP_REPORT.md` | QA Executor executes approved cleanup; QA Lead approves retention and accepts the cleanup | after the accepted product verdict | §14 |
@@ -92,7 +95,7 @@ Architect packages module + QAM/ (state READY FOR ENGINEERING)
 → Q2  QA Executor executes the approved plan continuously → one indexed result package; no self-certification
 → Adjudication  QA Lead dispositions findings. Product defect? → Architect ruling → Engineer bounded repair on
       qa/<<MODULE_BRANCH>> (REPAIR RULED — AWAITING COMMIT: nobody retests yet) → Director commits → QA Lead
-      approves the retest scope → Director releases (RELEASED FOR Q4) → Executor re-pins and runs Q4 (conditional)
+      approves the retest scope and dispatches it (RELEASED FOR Q4) → Executor re-pins and runs Q4 (conditional)
 → Product verdict  QA Lead issues the certificate §1–§3 (VERDICT ISSUED — CLEANUP PENDING)
 → Q5 cleanup  required §14 cleanup executed by the Executor under QA Lead authority
 → Cleanup acceptance + durable records committed by the Director → certificate §4 appended
@@ -109,4 +112,4 @@ No repair is transferred back to the engineering branch; the QA branch is not ab
 - A `REPAIR_PROPOSAL.md` file: the conditional repair proposal is a section of `FINDINGS.md` (§11), with the pilot's archive member recorded as evidence in the addendum index, not copied.
 - ABM/APBM or TRM methodology (RUL-07).
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Installed reusable template; instantiate and resolve module-specific fields before launch.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Installed reusable template; instantiate and resolve module-specific fields before launch.*

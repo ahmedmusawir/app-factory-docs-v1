@@ -1,6 +1,6 @@
 # QAM_RISK_REQUIREMENTS — `<<MODULE_ID>>`
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/QAM_RISK_REQUIREMENTS.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §5, §7 ("QA Lead standing requirements are reusable"), §12 and §16. **Owners: §1 QA Lead (standing, reusable across modules; the QA Lead need not review every engineering packet before work begins); §2 Architect (module-specific risks, clearly attributed); §3 QA Executor (its own reading of both, recorded in Q1; an Executor-owned section inside this file, per `QAM_ENTRY.md` §3).** Nothing here is a test plan; the plan is drafted independently by the Executor from this file, the contract, the source, recon and the Engineer's claims.
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/QAM_RISK_REQUIREMENTS.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §5, §7 ("QA Lead standing requirements are reusable"), §12 and §16. **Owners: §1 QA Lead (standing, reusable across modules; the QA Lead need not review every engineering packet before work begins); §2 Architect (module-specific risks, clearly attributed); §3 QA Executor (its own reading of both, recorded in Q1; an Executor-owned section inside this file, per `QAM_ENTRY.md` §3).** Nothing here is a test plan; the plan is drafted independently by the Executor from this file, the contract, the source, recon and the Engineer's claims. Set v0.4 (2026-12-24) adds two prompts at the end of §2 (one-time effects; effect accounting). §1 is unchanged.
 
 ## 1. QA Lead standing requirements (reusable; version QAM-SR v1.0; adopted by: QA Lead (Fable), 2026-10-14)
 
@@ -70,8 +70,12 @@
 | Writes / mutations | `<<…>>` | `<<…>>` | `<<…>>` |
 | Cost-bearing calls | `<<…>>` | `<<…>>` | `<<…>>` |
 
+One-time effects (effects that can be spent only once) in this module: `<<list, each with its ceiling / none>>`. They are spent on the final repaired candidate, after the lower-layer proofs for that candidate pass. Ceilings are cumulative across runs. Extending a ceiling takes a Director ruling naming the exact allowance and when it may be used.
+
+Effect accounting from the first live run — how each is counted in this module: every outbound email, including generic sign-in link requests `<<instrument / n/a>>`; request-level provider mutations `<<instrument / n/a>>`; where a listener is used, its HTTP answers `<<persistent log / n/a>>`. A ceiling that cannot be counted cannot be certified as respected.
+
 ## 3. Executor's reading (Q1) — contradictions and open risk questions (QA Executor-owned section)
 
 NOT RECORDED (filled by the QA Executor in Q1 without altering §1 or §2; contradictions between §1/§2, the contract and the Engineer's claims go to `QAM_RECON_REPORT.md` §4 and, if grading depends on them, to `STOP-CONTRACT`).
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*

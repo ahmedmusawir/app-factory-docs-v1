@@ -1,10 +1,29 @@
 # QAM_PREFLIGHT — `<<MODULE_ID>>` (executable readiness checks)
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/QAM_PREFLIGHT.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §5 and §8 (Q1 checks 1–6). **Owner: Architect authors the rows (check, command, expected result, authorized effect, owner); the QA Executor records only the Result and Evidence cells in Q1 and rechecks changeable rows at Q2/Q4 entry, without changing the Architect-authored expectations or authorizations** (`QAM_ENTRY.md` §3). A row the Executor believes is wrong is recorded as a GAP/QUESTION in `QAM_RECON_REPORT.md` §4 for the Architect, not edited. Rows measure real prerequisites for this module; there is no universal minimum row count. Every result starts as `NOT RUN`.
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/QAM_PREFLIGHT.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §5 and §8 (Q1 checks 1–6). **Owner: Architect authors the rows (check, command, expected result, authorized effect, owner); the QA Executor records only the Result and Evidence cells in Q1 and rechecks changeable rows at Q2/Q4 entry, without changing the Architect-authored expectations or authorizations** (`QAM_ENTRY.md` §3). A row the Executor believes is wrong is recorded as a GAP/QUESTION in `QAM_RECON_REPORT.md` §4 for the Architect, not edited. Rows measure real prerequisites for this module; there is no universal minimum row count. Every result starts as `NOT RUN`. Set v0.4 (2026-12-24) adds Section 0 (basics first) and the QA runtime owner line.
 
 **Executor:** `<<seat / runtime>>` · **Run at:** `<<YYYY-MM-DD HH:MM TZ>>` · **Working directory:** `<<…>>` · **Results file:** `evidence/preflight/<<attempt>>/PREFLIGHT_RESULTS.txt`
 
+**QA runtime owner:** QA Executor — the QA Executor owns the isolated QA runtime: `<<what the Executor builds, starts and owns for this run, and the approved QA target it runs against>>`. The Director's own running applications stay up and untouched.
+
 Q1 is read-only toward product and live business data; writes go only to the declared QA lane and approved transient setup. Install/build/serve and bounded login/logout probes are allowed only where a row below authorizes them. Execute the complete permitted assessment in one run; aggregate independent blockers instead of returning after each one; stop immediately before a forbidden or unsafe action.
+
+## Section 0 — Basics first (the first action of every QA run)
+
+Run these rows first, within about two minutes, as far as each row applies to the module.
+
+| # | Check | Command (working dir) | Expected | Authorized effect | Result | Evidence |
+|---|---|---|---|---|---|---|
+| PF-0.1 | Every repository HEAD equals the bound candidate | `<<…>>` | `<<bound candidate: QAM_APPROVAL.md §2; in Q1, the candidate per the Director's receipt>>` | read-only | NOT RUN | |
+| PF-0.2 | Each served app is a build of the bound commit. Compare build ID or source-map bytes; a process start time is not proof | `<<…>>` | `<<…>>` | read-only | NOT RUN | |
+| PF-0.3 | Event listener running, and its secret equal to the app's by in-memory comparison | `<<…>>` | `<<…>>` | read-only; no values printed | NOT RUN | |
+| PF-0.4 | Private credential file present, restricted permissions, expected keys | `<<…>>` | keys `<<KEY_NAMES>>` present | read-only; no values printed | NOT RUN | |
+| PF-0.5 | Database ledgers match the manifest | `<<…>>` | `<<…>>` | read-only | NOT RUN | |
+| PF-0.6 | Browser engines present | `<<…>>` | `<<…>>` | read-only | NOT RUN | |
+| PF-0.7 | Enough free disk | `<<…>>` | `<<…>>` | read-only | NOT RUN | |
+| PF-0.8 | For a run that needs a session: one real sign-in, through the app's own flow, at the exact addresses the run will use. Ports are taken from the app's own address rules, never chosen for convenience | `<<…>>` | sign-in completes at `<<exact addresses>>` | `<<authorized: Y/N; session/audit activity acknowledged>>` | NOT RUN | |
+
+If an item the Director owns fails, the Executor stops at once and sends one short message: what is missing, the exact fix, and "reply done". It is never buried in a package after other work.
 
 ## Section 1 — Repository and identity (playbook §8 check 1)
 
@@ -71,4 +90,4 @@ Q1 is read-only toward product and live business data; writes go only to the dec
 | Readiness for Q1 planning | NOT RECORDED |
 | Rows to recheck at Q2 entry (changeable items) | `<<PF-1.x, PF-4.x, …>>` |
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*

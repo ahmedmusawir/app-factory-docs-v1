@@ -1,5 +1,5 @@
 {
-  "_label": "TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template QAM/HANDOFFS/FILE_INDEX.template.json v0.3-draft (2026-10-14), from QAM_PLAYBOOK_v1_0.md §13. Copy to FILE_INDEX.json inside each review package; one entry per member except FILE_INDEX.json itself. Placeholders use <<...>>. The ZIP's own SHA-256 is recorded outside the ZIP (external receipt).",
+  "_label": "TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template QAM/HANDOFFS/FILE_INDEX.template.json v0.3-draft (2026-10-14), from QAM_PLAYBOOK_v1_0.md §13. Copy to FILE_INDEX.json inside each review package; one entry per member except FILE_INDEX.json itself. Placeholders use <<...>>. The ZIP's own SHA-256 is recorded outside the ZIP (external receipt).",
   "package": "<<MODULE_ID>>_<<PHASE>>_REVIEW_<<ATTEMPT>>.zip",
   "module_id": "<<MODULE_ID>>",
   "phase": "<<Q1 | Q2 | Q4 | STOP>>",

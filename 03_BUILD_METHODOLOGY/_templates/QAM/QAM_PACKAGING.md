@@ -1,6 +1,6 @@
 # QAM_PACKAGING — automatic review packages for `<<MODULE_ID>>`
 
-> TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC. Template `QAM/QAM_PACKAGING.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §13 (and §12 privacy, §8/§10 returns, §15 state). **Owner: QA Executor builds every package; the Architect sets module-specific exclusions at packaging.** These are instructions, not a tool: no exporter or validator is delivered with this set (RUL-07). The Director should never ask "which files?" or search temporary folders.
+> TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC. Template `QAM/QAM_PACKAGING.md` v0.3-draft (2026-10-14), from `QAM_PLAYBOOK_v1_0.md` §13 (and §12 privacy, §8/§10 returns, §15 state). **Owner: QA Executor builds every package; the Architect sets module-specific exclusions at packaging.** These are instructions, not a tool: no exporter or validator is delivered with this set (RUL-07). The Director should never ask "which files?" or search temporary folders. Set v0.4 (2026-12-24) adds the regression files to the inclusion list in §3.
 
 ## 1. When a package is produced
 
@@ -28,6 +28,7 @@ Return, in the response: the absolute path, member count, SHA-256 of the complet
 | `QAM_TEST_PLAN.md` (draft in Q1; bound plan in Q2) | ✔ | ✔ | as relevant (a stop may precede the plan draft) |
 | `QAM_APPROVAL.md` | — | ✔ | as relevant |
 | `QAM_EXECUTION_REPORT.md`, `AC_EVIDENCE_MATRIX.md`, `FINDINGS.md` | — | ✔ | partial, as safe |
+| `REGRESSION/REGRESSION_PLAN.md`, `REGRESSION/REGRESSION_MATRIX.md` (drafts in Q1; bound in Q2); `REGRESSION/REGRESSION_RESULTS.md` (Q2 / Q4) | ✔ plan and matrix | ✔ | partial, as safe |
 | `evidence/**` approved sanitized evidence + `AUTOMATION/` helper sources | identity evidence | ✔ | partial, as safe |
 | Exact certification / approval text when someone is instructed to transcribe it | — | ✔ when present | — |
 | Repository-required response/session records (indexed by path; included where review needs them) | ✔ | ✔ | ✔ |
@@ -57,4 +58,4 @@ Withhold an unsafe export; supply a safe partial package when possible. A stop i
 - The difference between the archived snapshot and the later live state is expected; it is recorded with provenance (date, seat, "post-export receipt") so that a reader of the archive does not mistake it for an inconsistency.
 - Privacy and evidence-preservation requirements (§4, §5 step 5, playbook §12–§14) apply unchanged to every package, including partial and stop packages.
 
-*TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.*
+*TEMPLATE SET v0.4 — SET v0.3 ACCEPTED BY THE QA LEAD WITH EXACT AMENDMENTS (2026-10-14), AMENDMENTS ARCHITECT-VERIFIED; v0.4 ADDITIONS APPROVED BY THE DIRECTOR AT GATE 2 OF DOCSET SYNC SYNC_2026-12-24, NOT REVIEWED BY THE QA LEAD; INSTALLED BY DOCSET SYNC.*
