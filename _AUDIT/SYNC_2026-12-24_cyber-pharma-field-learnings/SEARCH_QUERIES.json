@@ -1,0 +1,145 @@
+{
+ "_about": "Propagation searches (D19) for SYNC_2026-12-24_cyber-pharma-field-learnings. Case-insensitive regular expressions, one line at a time, over every .md/.json/.txt/.svg file in scope. Re-run with propagation.py logic at the candidate.",
+ "base_sha": "bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a",
+ "live_scope": [
+  "01_CONSTITUTION",
+  "02_PIPELINE_AGENTS",
+  "03_BUILD_METHODOLOGY",
+  "04_REFERENCE_MANUALS",
+  "05_DESIGN_SYSTEM",
+  "MANIFEST.md",
+  "CHANGELOG.md"
+ ],
+ "awareness_scope": [
+  "_SKILLS",
+  "_OTHERS",
+  "10x Lab"
+ ],
+ "queries": [
+  {
+   "id": "S01",
+   "why": "Credential file location \u2014 Row QAM-18 replaces the in-repository rule (D-16, K-13)",
+   "regex": "\\.env\\.qa\\.local|ignored AND untracked|ignored QA credential|QA credential file|credential file"
+  },
+  {
+   "id": "S02",
+   "why": "Repair routing \u2014 ruling K-04 preserves the default chain; find every statement of who issues the repair instruction (QDB-04, QDC-19)",
+   "regex": "bounded repair instruction|repair instruction|Architect ruling/bounded|issue a bounded repair|rule scope; Engineer repairs"
+  },
+  {
+   "id": "S03",
+   "why": "Records-commit order \u2014 Row QAM-23 / decision K-15 (QDC-13)",
+   "regex": "durable records committed|records committed|documentation-only successor"
+  },
+  {
+   "id": "S04",
+   "why": "Review-package location after cleanup \u2014 Row QAM-21 item 5 (D-16)",
+   "regex": "remains canonical|QAM/HANDOFFS/<MODULE>|review ZIP|Never nest previous ZIPs"
+  },
+  {
+   "id": "S05",
+   "why": "Pilot statements overtaken by field runs \u2014 Rows QAM-17B, RRM-03",
+   "regex": "no product repair round|did not exercise a product repair|not a capability proved"
+  },
+  {
+   "id": "S06",
+   "why": "Prototype vocabulary \u2014 new PROTOTYPING_PLAYBOOK; every existing mention is dispositioned (PDC-01, K-02)",
+   "regex": "prototyp|proof[- ]of[- ]concept|PROTO-"
+  },
+  {
+   "id": "S07",
+   "why": "Stop rules \u2014 Rows QAM-15, QAM-16 narrow who may add stops (D-01, D-02, QDB-01, QDC-02)",
+   "regex": "STOP-[A-Z]+|stop conditions? require|plan's stop conditions|whole-run stop"
+  },
+  {
+   "id": "S08",
+   "why": "Runtime mode and build proof \u2014 Rows QAM-13, QAM-05 (D-04, QDC-05, QDC-06)",
+   "regex": "production build|dev(?:elopment)? mode|QA-controlled build|strict(?:est)? builder"
+  },
+  {
+   "id": "S09",
+   "why": "Director human checks \u2014 Row QAM-14 and supplemental DC-001 (D-11, QDB-08, QDC-18)",
+   "regex": "human check|walkthrough|walk-through|One-Walk|Director session|grouped session"
+  },
+  {
+   "id": "S10",
+   "why": "Effects limits \u2014 Row QAM-09 (D-08, D-19, QDB-05)",
+   "regex": "effects? (?:envelope|budget|ledger|capsule)|permitted effects|cumulative ceiling|one-time effect"
+  },
+  {
+   "id": "S11",
+   "why": "QA runtime ownership and target \u2014 Row QAM-07 (QDB-06, K-03)",
+   "regex": "QA runtime|scratch database|Main-dev, scratch|own ports|event listener|webhook listener"
+  },
+  {
+   "id": "S12",
+   "why": "Certificate contents and post-certification change \u2014 Rows QAM-22, QAM-23, RRM-05 (QDB-19, D-17)",
+   "regex": "post-certification|after certification|known risks?\\b.*accept|product change found at cleanup|certificate covers"
+  },
+  {
+   "id": "S13",
+   "why": "Evidence layers \u2014 Row QA-02 (D-10)",
+   "regex": "evidence layer|names its layer|stand-in|boundary claimed"
+  },
+  {
+   "id": "S14",
+   "why": "Deployment preparation and record \u2014 Row DEP-01 (QDC-09, QDC-10, QDC-11)",
+   "regex": "deployment bundle|deploy(?:ment)? record|build-information|setting-gated|named recorder|deployment identity"
+  },
+  {
+   "id": "S15",
+   "why": "Route to main and branch flow \u2014 Rows QAM-06, RRM-01 (QDC-12, D-06)",
+   "regex": "route to `?main|fast-forward|qa/<module|one active writer|tree fingerprint"
+  },
+  {
+   "id": "S16",
+   "why": "Regression strategy \u2014 supplemental DC-002 (proposed DEFERRED); what the Hub says today",
+   "regex": "regression pack|core regression|persistent regression|regression suite compounds|required regression"
+  },
+  {
+   "id": "S17",
+   "why": "Section citations into sections this run extends \u2014 proves no pointer breaks (no renumbering)",
+   "regex": "QAM_PLAYBOOK\\.md`? \u00a7+ ?\\d+|RRM_PLAYBOOK\\.md`? \u00a7+ ?\\d+|DEPLOYMENT_PLAYBOOK\\.md`? \u00a7+ ?\\d+|QA_PLAYBOOK\\.md`? \u00a7+ ?\\d+"
+  },
+  {
+   "id": "S18",
+   "why": "New canonical name and names that must not appear \u2014 AC-N style check",
+   "regex": "PROTOTYPING_PLAYBOOK|APBM_PLAYBOOK|ABM_PLAYBOOK|10x Lab|PROMPT ENGINEERING MANUAL"
+  },
+  {
+   "id": "S19",
+   "why": "Instruction delivery and decision files \u2014 Rows QAM-04, QAM-20 (QDC-04, PDC-10, QDB-14, K-05)",
+   "regex": "kickoff prompt|PASTE TO|transcrib|decision file|REVIEW_START_HERE"
+  },
+  {
+   "id": "S20",
+   "why": "Seat words used in new text \u2014 confirms no rename (drafting rule 4)",
+   "regex": "\\bOperator / Final Approver\\b|\\bCoordinator\\b"
+  },
+  {
+   "id": "S21",
+   "why": "Hub synchronization Git authority \u2014 Row DEP-02 replaces the October assignment (Director ruling K-14)",
+   "regex": "Director-only Git mutations|Doctrine Hub synchronization|Hub's own synchronization|RUL-15|one authorized push|DocSet Sync process"
+  },
+  {
+   "id": "S22",
+   "why": "Template-set acceptance wording \u2014 set v0.4 is Director-approved, not QA-Lead-reviewed (Director ruling K-18)",
+   "regex": "accepted[^|]{0,40}template|accepted _templates|QA LEAD ACCEPTED|Template set:"
+  },
+  {
+   "id": "S23",
+   "why": "Git mutation authority in application modules \u2014 unchanged; Director ruling K-14 part A and K-17 (rehearsal)",
+   "regex": "every Git mutation|Git mutations Director-only|Director-only Git|Git-zero|git-zero|read-only Git inspection"
+  },
+  {
+   "id": "S24",
+   "why": "Who releases a retest \u2014 Q4 dispatch is the QA Lead's (Gate 2 conditional approval, open reading 1)",
+   "regex": "RELEASED FOR Q4|NOT RELEASED|release for Q4|Q4 release|Director's release|Director releases|Director release"
+  },
+  {
+   "id": "S25",
+   "why": "Plan-specific stop conditions \u2014 only the eight stop types stop a run (Gate 2 conditional approval, sensitive row 4)",
+   "regex": "stop conditions|[Mm]odule-specific triggers|trigger here says otherwise"
+  }
+ ]
+}
