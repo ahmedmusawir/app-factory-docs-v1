@@ -1,6 +1,6 @@
 # SOFTWARE FACTORY PLAYBOOK
 
-> **Version:** 1.4 · **Date:** 2026-10-18 · **Status:** Active
+> **Version:** 1.5 · **Date:** 2026-12-24 · **Status:** Active
 > **Tier:** 1 — Constitution · **Pairs with:** APP_FACTORY_BLUEPRINT, DESIGNER_PLAYBOOK, TESTING_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK
 
 > **Stark Industries Software Factory**
@@ -184,6 +184,8 @@ The factory uses one canonical project-phase map: the **APP_FACTORY_BLUEPRINT li
 
 > **Phase 0 — Recon precedes everything:** no Phase 1 planning until the target repo is ground-truthed per `RECON_QUESTIONNAIRE.md` and the Recon Report is consumed (see APP_FACTORY_BLUEPRINT, Phase 0).
 
+> **Prototypes precede the phase that consumes them:** a prototype answers one question with evidence before a build module depends on the answer; it is not a module, and it is verified against its contract without full QAM certification (see `PROTOTYPING_PLAYBOOK.md`).
+
 ---
 
 ## 2.5 Module Identity & QA Handoff  *(Factory-wide — governs BIM, FIX, FEAT, and all future module types)*
@@ -207,9 +209,13 @@ The factory uses one canonical project-phase map: the **APP_FACTORY_BLUEPRINT li
 5. **Authority chain:** QA owns the verdict — Factory vocabulary exactly: **PASS / PASS WITH FOLLOW-UP FINDINGS / PASS WITH KNOWN RISK / FAIL / BLOCKED.** The **Operator holds final adjudication and release authority.** The Architect advises on architectural classification and routing. An in-scope acceptance failure needs no one's permission to be a FAIL. Accepted findings reach Engineering only as approved module content.
 6. **Gate Q is mandatory for all code-bearing modules.** Only documentation-only / non-runtime changes may receive a recorded Operator QA waiver.
 
+Agreement between AI seats does not establish business-domain correctness; technical closure and business validation are separate statuses (full rule: `QA_PLAYBOOK.md` §11).
+
 Every newly authored module includes a complete, module-specific `QAM/` prepared by the Architect from `03_BUILD_METHODOLOGY/_templates/QAM/`. QA Lead owns the reusable playbook and standing requirements. Engineer fills factual engineering records and handoff; QA Executor performs independent Q1 recon and test planning; QA Lead approves the plan; Director releases execution; QA Executor performs Q2 and authorized retest; QA Lead adjudicates and certifies. `QAM_PLAYBOOK.md` owns this packaging and sequence. Existing modules already in flight retain their recorded sequence until an attributable amendment.
 
 The Director commits and pushes the completed engineering candidate on the numbered product branch, then creates `qa/<module-branch>` at that exact commit. Engineer performs approved repairs and QA Executor independently tests on that same QA branch, with separate writable lanes and one active writer during repair or measurement. The QA branch continues to final integration; do not transfer work back or abandon it as the normal workflow. After the QA Lead’s verdict and required cleanup, the Architect issues closeout instructions, Engineer performs bounded closeout, and the Director performs final commits, merge and push. Preserve product, execution, evidence and closeout identities separately.
+
+One lab per module is the default operating practice. A lab is a working conversation or workspace dedicated to one module. The lab normally follows its module through closeout. Preparation and execution of subsequent modules belong in their respective labs unless the Director authorizes another arrangement. Early requirements and handoff information may be recorded without prematurely initiating the next module.
 
 ---
 
@@ -938,6 +944,7 @@ The Stark Software Factory Playbook ensures:
 
 | Version | Date | Changes |
 |---|---|---|
+| 1.5 | 2026-12-24 | Factory DocSet sync (run SYNC_2026-12-24_cyber-pharma-field-learnings): §2.5 gains one lab per module as the default operating practice, with a definition of "lab" and Director discretion, and a one-sentence pointer that agreement between AI seats does not establish business-domain correctness (full rule in QA_PLAYBOOK §11); §2 "Phase Vocabulary" gains a one-sentence note that prototypes precede the phase that consumes them and are not modules (full method in PROTOTYPING_PLAYBOOK). No existing text changed; no item or section renumbered. IDs: IN-2026-12-24-026 (D-20), IN-2026-12-24-084 (PDC-01; Operator ruling K-02), IN-2026-12-24-106 (PDC-23) |
 | 1.4 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-001, FC-002, FC-005, FC-006, FC-007, FC-009, FC-021, FC-033, FC-036, FC-063, FC-066, MC-01, MC-05, MC-06, MC-07, RUL-01, RUL-05, RUL-07, RUL-08, RUL-09, RUL-11, RUL-12, RUL-14, W01, W23 |
 | 1.3 | 2026-08-10 | Added §2.5 "Module Identity & QA Handoff" Factory-wide section (app-suffixed module IDs; mandatory ACCEPTANCE_SPEC contract; QA verdict ownership + Operator final authority; AC* numbering decision). Promoted from the ADK Harness field campaign via R1/R2 QA review and finalization pass. |
 | 1.2 | 2026-07-07 | **Wave 1 (audit sync).** Standard header block adopted, version/date moved to top (F-018). Phase 2 rewritten to defer to DESIGNER_PLAYBOOK — token file primary, Canonical Page Method; obsolete Stitch/Figma design-spec workflow deleted (F-009, F-002). "Phase Vocabulary" note + mapping table added to §2: Blueprint lifecycle (incl. Phase 0 Recon) is the canonical phase map, these 9 phases are the execution breakdown, FFM Sub-Phases nest inside build phases (F-010). Phase 8 now points to TESTING_PLAYBOOK (F-035). §1.5 pairing-table refs stripped of version suffixes — canonical names only (F-011). Full mojibake sweep incl. 16 invisible U+0090 control chars left behind by the v1.1 "encoding fix" (F-012). §13 Phase-2 checklist aligned to Designer deliverables. |
