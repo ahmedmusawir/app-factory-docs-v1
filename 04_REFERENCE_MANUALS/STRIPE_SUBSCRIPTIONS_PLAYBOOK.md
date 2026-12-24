@@ -1,6 +1,6 @@
 # STRIPE SUBSCRIPTIONS PLAYBOOK
 
-> **Version:** 1.2 · **Date:** 2026-10-18 · **Status:** Active
+> **Version:** 1.3 · **Date:** 2026-12-24 · **Status:** Active
 > **Tier:** 4 — Reference Manuals · **Pairs with:** ECOMMERCE_AND_PAYMENTS_MANUAL, API_AND_SERVICES_MANUAL, TESTING_PLAYBOOK, AUTH_MANUAL
 
 > **Author:** Architect (Claude) for Tony Stark
@@ -428,11 +428,33 @@ All hosted by Stripe. All PCI-compliant. Zero UI for you to build or maintain.
 **Fix:** Use a paid Supabase plan ($25/mo Pro, $10/mo per additional project) for anything with webhooks.
 **Lesson:** Webhook-driven systems need always-on infrastructure.
 
+### Field Notes — November 2026 (APBM-007A)
+
+These are dated field notes, not standing rules. Recorded November 2026 (APBM-007A), on one project. Most were observed directly; where a note rests on provider documentation read at the time, or on one person's observation, it says so. The instruction sentences record the practice that project adopted. Verify each note against current provider documentation before relying on it.
+
+**Stripe hosted portal cancel.** Cancelling in the hosted portal sets `cancel_at` (a date), not `cancel_at_period_end`. Mirror both. An undo must clear both: clear the flag, re-read, then clear the date if it is still set.
+
+**Stripe idempotency.** A repeated key returns the original object only when every parameter is identical; otherwise Stripe refuses the request. Store values such as a Checkout `expires_at` before the first create and reuse them on retries. Derive keys from a durable operation ID. Keys last at least 24 hours. (The replay was observed. The refusal on changed parameters and the 24-hour figure were taken from provider documentation, not observed live.)
+
+**A missing local reference is not proof of non-payment.** After a lost provider answer, resume the same operation under its own keys. Release an operation as unpaid only on provider proof (session expired and unpaid).
+
+**Webhooks and status polls advance provisioning concurrently.** A lease owner must be unique per call, never per process. Writes are conditional on still holding the lease. A newly created identity carries a server-set provenance marker (for example, the operation ID in `app_metadata`), so a concurrent run cannot reclassify it as a pre-existing account. Prove it with a real-database concurrent harness.
+
+**Handled-but-unmapped webhook events.** Never record them "ignored" with HTTP 200. Distinguish owned, foreign and unresolved. Pending is retryable; busy is not processed; duplicates respect the recorded outcome; answer 200 only when a durable retry exists. Provide an exact-ID operator recovery command that preserves history.
+
+**Stripe Checkout.** Disable Adaptive Pricing per session for a single-currency quote (the sandbox showed a non-USD currency). Verify the session total against the server quote before showing it. Always pass your own portal configuration ID. (The total check is recorded as a practice; no executed check was found in the project records.)
+
+**Stripe portal** disables deleting the only card on an active subscription. (One browser observation.)
+
 ---
 
 ## 12. Testing Strategy
 
 The Architect includes the API trust-boundary matrix in the acceptance contract; the Engineer supplies engineering results, the QA Executor derives independent checks, and the QA Lead approves and grades them. Cover unauthenticated/wrong-role/wrong-owner calls, forged payment status, tampered totals, duplicate and concurrent requests, invalid signatures, pre-acceptance persistence failure, post-acceptance worker failure, and stale/out-of-order events. Each case records status, absence of unauthorized effects, persisted final state and retry/recovery evidence. TESTING_PLAYBOOK owns the matrix; commerce, subscription and API manuals refer to it.
+
+### Provider Events and Deadlines
+
+QA plans for provider events and deadlines follow `QAM_PLAYBOOK.md` §8: at least one real-time case beside any simulated-clock case, each provider-driven journey run on automatically delivered events at least once with its delivery lane named, and the environment for each provider journey named in the acceptance contract.
 
 ### Pure Function Unit Tests (High Value, Low Effort)
 
@@ -609,6 +631,7 @@ Replace Stripe's built-in emails with branded transactional emails (welcome, ren
 | 1.0 | 2026-04-28 | Initial playbook, distilled from StarkReads Subscription v1: object model, setup + schema recipes, checkout flow, webhook handler, tier upgrades, service-layer swap, success polling, customer portal, gotchas, testing, deployment, roadmap. |
 | 1.1 | 2026-07-08 | **Wave 4 micro (audit sync).** Territory declaration added (recurring only; one-time/WooCommerce → ECOMMERCE_AND_PAYMENTS_MANUAL — completes the pair's two-way declaration). Cross-References section added — island ended: §8 ↔ API_AND_SERVICES, §12 ↔ TESTING_PLAYBOOK (provenance siblings introduced at last), gate helpers ↔ AUTH_MANUAL (F-035). Standard header (F-018); this history table (D-018). Content untouched — the D-016 money-truth model + RBAC ⊥ subscriptions doctrine is promoted gold. |
 | 1.2 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-047, FC-052, FC-053, FC-054, FC-055, FC-059, FC-063, FC-065, FC-065-confirmed, FC-065-timeout, FC-067, FC-068, RUL-11 |
+| 1.3 | 2026-12-24 | Field-learnings sync (SYNC_2026-12-24_cyber-pharma-field-learnings). §11: new sub-section "Field Notes — November 2026 (APBM-007A)" — seven dated provider field notes from one project, not standing rules. §12: new sub-section "Provider Events and Deadlines" — clock, delivery lane and environment, with the QA-plan rule owned by QAM_PLAYBOOK §8. Additions only; no existing text changed. IDs: IN-2026-12-24-027, IN-2026-12-24-028, IN-2026-12-24-029, IN-2026-12-24-030, IN-2026-12-24-031, IN-2026-12-24-032, IN-2026-12-24-033, IN-2026-12-24-050, IN-2026-12-24-052, IN-2026-12-24-079 |
 
 ---
 
