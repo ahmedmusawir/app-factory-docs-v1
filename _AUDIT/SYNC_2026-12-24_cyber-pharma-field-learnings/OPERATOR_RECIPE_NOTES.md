@@ -172,6 +172,15 @@ Return only the completed reply form.
 - **Re-read pointers after a rule is replaced.** One pointer in another playbook still described the replaced rule. Lints and anchor checks passed over it; reading every landing block for the old idea found it.
 - **Gate 3 needs the same clone.** The run folder is not committed until execution starts, so the QA Lead's fresh session must open in this folder, not in a new clone.
 
+## 9e. Phase 4: landing the approved rows (added 2026-12-24)
+
+- **Two programs did the work.** One builds every file from its baseline copy and the approved rows, and stops if any anchor is not where the map says. One makes the commits, with the lints and the archive proof before each.
+- **The whole sequence was rehearsed in a throwaway clone first.** All 19 commits passed there, then ran once on the real branch.
+- **Windows path length.** The first rehearsal clone failed: this repository holds paths of 188 characters. Clone to a short folder, or set `core.longpaths` to true.
+- **The clean-tree guard worked.** It stopped the failed rehearsal at the first unexplained path.
+- **"Governed by" counts as declared.** The MANIFEST dependency map reads it as well as "Pairs with" (`BIM_PLAYBOOK`). A scan that reads only "Pairs with" reports a false difference.
+- **CHANGELOG wording was not in the map.** The map fixed the format and the IDs, not the words. They had to be written at execution and shown at Gate 4.
+
 ## 10. Opportunities to simplify future campaigns
 
 1. A pre-launch checklist the operator runs once: Python present; `_INBOX/` present; every file in `_INBOX/` named for what it is; every document the journals cite is either in the batch or deliberately left out.
@@ -208,3 +217,6 @@ Target: `_SKILLS/factory-docs-update/` (cross-boundary item XB-2026-12-24-04).
 | S-17 | Add a rule for a housekeeping commit the Operator authorizes during a run (what it may contain, where it sits in the commit plan, how it is verified). | Ruling K-19 authorized one; the skill only says such files are never committed. |
 | S-18 | Tell the Engineer to present every reusable prompt in a fenced bash code block. | Operator accessibility requirement. |
 | S-19 | Add an anchor verifier to the shared tools: every quoted anchor and heading in the wording files checked against BASE by script. | Done by hand-written script in this run (152 checks). |
+| S-20 | Put the exact text of every CHANGELOG row and commit subject in the map. | Otherwise new wording appears at Phase 4, after the gate that approves wording. |
+| S-21 | Ship the row applier, the landing program and the MANIFEST scan as shared tools, with a rehearsal in a throwaway clone as a standing step. | Written by hand in this run. They removed hand-editing from 42 files. |
+| S-22 | Say how an approved amendment enters map section O when the line there reads "Amendments: none". | The template gives no rule; this run replaced the line. |
