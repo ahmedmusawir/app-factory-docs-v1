@@ -1,6 +1,6 @@
 # UI/UX BUILDING MANUAL
 
-> **Version:** 1.5 · **Date:** 2026-10-18 · **Status:** Active
+> **Version:** 1.6 · **Date:** 2026-12-24 · **Status:** Active
 > **Tier:** 5 — Design System · **Pairs with:** STARTER_KIT_HANDBOOK, COMPONENT_REGISTRY, THEMING_MANUAL, FRONTEND_BUILD_PHASE_PLAYBOOK, GLOBAL_DESIGN_SYSTEM_HANDBOOK
 
 > **Project:** Stark SaaS Starter Kit
@@ -1797,6 +1797,16 @@ cn('text-destructive', 'text-primary')  // Result: 'text-primary'
 
 ---
 
+### 10.9 Field Notes — Menu Highlight and Password Show/Hide (November 2026)
+
+These are dated field notes, not standing rules. Recorded November 2026 (APBM-007A), on one project, from engineering proof only; the changes behind them were merged under a Director acceptance and were not QA-certified. The instruction sentences record the practice that project adopted. Verify each note against current provider documentation (here, the component library's and the browser's) before relying on it.
+
+**Menu highlight.** A menu component's internal selection state follows the mouse and keyboard and survives navigation. Drive the "current" style from the route. For menu items, hover is an outline only. Keep a visible keyboard focus ring.
+
+**Password show/hide.** Chrome moves the cursor to the start when an input's type is toggled, so restore the selection range. The toggle is `type="button"` with `aria-pressed` and a changing label.
+
+---
+
 **End of Manual**
 
 *Let's build better, faster, together.* 🚀
@@ -1852,6 +1862,7 @@ This manual is a **living document**. Updates happen at three triggers:
 
 | Version | Date | Changes |
 |---|---|---|
+| 1.6 | 2026-12-24 | Field-learnings sync (SYNC_2026-12-24_cyber-pharma-field-learnings). §10: new sub-section "10.9 Field Notes — Menu Highlight and Password Show/Hide (November 2026)" — two dated field notes from one project, not standing rules. Addition only; no existing text changed. IDs: IN-2026-12-24-039, IN-2026-12-24-040 |
 | 1.5 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-003/096, FC-009, FC-041, FC-071, FC-072, FC-073, FC-076, FC-077, FC-078, FC-079, FC-080, FC-082, FC-083, MC-01 |
 | 1.4 | 2026-07-08 | **Wave 5 micro (audit sync).** Cross-references canonical-name only: the PHANTOM `HANDOFF_PACKAGE_PLAYBOOK_v1.1.md` reference killed (that version never existed — the audit's forward-dated collector's item) plus the stale handbook/registry/theming/build-phase versioned refs (F-032/F-011). Three broken-arrow mojibake sequences repaired in the component-approach line (F-012 — review counted 1; scan found 3). Standard header block adopted (F-018). Nothing else — MODEL doc; Rule Zero, Rule Zero-B, teaching examples, and the D-018 Update Discipline appendix untouched. |
 | 1.3 | 2026-06-28 | Renamed `ThemeToggler` → `ThemeToggle` (the real shipped component) throughout; dropped deleted-orphan references; re-pointed deleted-demo teaching examples to live files (Example 1 → public home, Example 2 → illustrative); replaced `next/head` (Pages Router) with the App-Router `export const metadata` API in all page examples + the VS Code snippet. Kit Hardening Gate 10. |

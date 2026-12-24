@@ -71,7 +71,7 @@ Identify governing snapshots by canonical document name, header version and Hub 
 | THEME_LIBRARY | 1.3 | 2026-10-18 | Active | The theme catalog (the menu): Metro Warm family, add-a-theme process, role-token rules | DESIGNER_PLAYBOOK, GLOBAL_DESIGN_SYSTEM_HANDBOOK, THEMING_MANUAL, TOKEN_FILE |
 | THEMING_MANUAL | 1.3 | 2026-10-18 | Active | Token-architecture deep dive: tokens-before-pixels, quick-swap workflow, phase gates | APP_ARCHITECTURE_MANUAL, GLOBAL_DESIGN_SYSTEM_HANDBOOK, THEME_LIBRARY, TOKEN_FILE, UI_UX_BUILDING_MANUAL |
 | TOKEN_FILE | 1.3 | 2026-10-18 | Active | Reference token values (Cyber Pharma / Metro Warm, incl. minted --role-*) — live file = each project's globals.css | DESIGNER_PLAYBOOK, GLOBAL_DESIGN_SYSTEM_HANDBOOK, THEME_LIBRARY, THEMING_MANUAL |
-| UI_UX_BUILDING_MANUAL | 1.5 | 2026-10-18 | Active | The UI/UX operating standard: Rule Zero (mobile-first) + Rule Zero-B (theming), page/component guides | COMPONENT_REGISTRY, FRONTEND_BUILD_PHASE_PLAYBOOK, GLOBAL_DESIGN_SYSTEM_HANDBOOK, STARTER_KIT_HANDBOOK, THEMING_MANUAL |
+| UI_UX_BUILDING_MANUAL | 1.6 | 2026-12-24 | Active | The UI/UX operating standard: Rule Zero (mobile-first) + Rule Zero-B (theming), page/component guides | COMPONENT_REGISTRY, FRONTEND_BUILD_PHASE_PLAYBOOK, GLOBAL_DESIGN_SYSTEM_HANDBOOK, STARTER_KIT_HANDBOOK, THEMING_MANUAL |
 
 ## Dependency Map — Ripple Analysis (Referenced by ←)
 
