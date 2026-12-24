@@ -81,6 +81,7 @@
 | 2026-12-24 | DATABASE_MANUAL v1.3 | §10 one dated field note on default privileges in `public`, not a standing rule. Addition only (previous version archived) | IN-2026-12-24-034 |
 | 2026-12-24 | STATE_MANAGEMENT_MANUAL v1.4 | §9 one dated field note on the clear-then-navigate race, not a standing rule. Addition only (previous version archived) | IN-2026-12-24-038 |
 | 2026-12-24 | UI_UX_BUILDING_MANUAL v1.6 | §10.9 two dated field notes on menu highlight and password show/hide, not standing rules. Addition only (previous version archived) | IN-2026-12-24-039, -040 |
+| 2026-12-24 | AUTH_MANUAL v1.6 | Security Best Practices: four dated field notes on emailed sign-in links, not standing rules; the kit's `GET /api/auth/confirm` route is unchanged and unruled. Addition only (previous version archived) | IN-2026-12-24-035 … -037, -082; K-16 |
 
 ---
 
