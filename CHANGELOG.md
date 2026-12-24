@@ -83,6 +83,7 @@
 | 2026-12-24 | UI_UX_BUILDING_MANUAL v1.6 | §10.9 two dated field notes on menu highlight and password show/hide, not standing rules. Addition only (previous version archived) | IN-2026-12-24-039, -040 |
 | 2026-12-24 | AUTH_MANUAL v1.6 | Security Best Practices: four dated field notes on emailed sign-in links, not standing rules; the kit's `GET /api/auth/confirm` route is unchanged and unruled. Addition only (previous version archived) | IN-2026-12-24-035 … -037, -082; K-16 |
 | 2026-12-24 | QA_PLAYBOOK v1.3 | §4 a gating decision is asked once, with a recommendation; §8 evidence layers and faithful stand-ins; §11 technical closure is not business validation, and prototype dispositions are a separate set; §13 and §15 pointers; §19 the regression component of every QAM; §29 secrets in link addresses and the release gate for a real source file (previous version archived) | IN-2026-12-24-016, -017, -019, -048, -072, -082, -084, -094, -099, -106, -111; SA-2; AMENDED-v1 |
+| 2026-12-24 | ARCHITECT_PLAYBOOK v2.4 | §1 Core Responsibilities: pointers for prototypes, for how a gating Director decision is asked, and for the functionality a contract must name as preserved. No existing text changed (previous version archived) | IN-2026-12-24-019, -084, -088, -104, -111; SA-2 |
 
 ---
 
