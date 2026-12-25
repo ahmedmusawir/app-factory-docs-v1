@@ -103,6 +103,7 @@
 | 2026-12-25 | TESTING_PLAYBOOK v2.3 (amended) | §3.2 one pointer sentence on approved tests inside one-shot execution. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | FEAT_PLAYBOOK v1.2 | Module mechanics reference is now ABM_PLAYBOOK; backend integration work named as ABM or APBM. No FEAT rule changed (previous version archived) | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | BUG_FIX_PLAYBOOK v1.2 | ABM and APBM named in the scope sentence; identity rule wording. No FIX rule changed (previous version archived) | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
+| 2026-12-25 | FFM_PLAYBOOK v1.4 | One workflow link renamed. No FFM rule changed (previous version archived) | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | 10x Lab reset | Emptied except `.gitkeep`: the two graduated playbooks moved to `_ARCHIVE/` as received, and their canonical versions live in `03_BUILD_METHODOLOGY/`. Reserved for new experimental methodologies and research | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 
 ---
