@@ -17,7 +17,7 @@ Identify governing snapshots by canonical document name, header version and Hub 
 
 | Canonical Name | Version | Date | Status | Purpose | Pairs With → |
 |---|---|---|---|---|---|
-| APP_FACTORY_BLUEPRINT | 2.2 | 2026-10-18 | Active | The Stark Protocol — who does what, in what order, with human approval gates; owns the pipeline router | ARCHITECT_PLAYBOOK, DESIGNER_PLAYBOOK, ENGINEER_PLAYBOOK, FFM_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK, RECON_QUESTIONNAIRE, SOFTWARE_FACTORY_PLAYBOOK |
+| APP_FACTORY_BLUEPRINT | 2.3 | 2026-12-25 | Active | The Stark Protocol — who does what, in what order, with human approval gates; owns the pipeline router | ARCHITECT_PLAYBOOK, DESIGNER_PLAYBOOK, ENGINEER_PLAYBOOK, FFM_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK, RECON_QUESTIONNAIRE, SOFTWARE_FACTORY_PLAYBOOK |
 | SOFTWARE_FACTORY_PLAYBOOK | 1.5 | 2026-12-25 | Active | The process spine: 9-phase feature build sequence + Doctrine Pairing Principle + Module Identity & QA Handoff (Factory-wide, §2.5) | APP_FACTORY_BLUEPRINT, DESIGNER_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK, TESTING_PLAYBOOK |
 | STARTER_KIT_HANDBOOK | 1.2 | 2026-10-18 | Active | What the starter kit provides (aspirational — verify on disk per recon doctrine) | AUTH_MANUAL, COMPONENT_REGISTRY, DATABASE_MANUAL, STATE_MANAGEMENT_MANUAL, UI_UX_BUILDING_MANUAL |
 
