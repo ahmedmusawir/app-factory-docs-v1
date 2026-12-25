@@ -84,7 +84,7 @@ Every budget amendment lists every limit in the envelope with used, remaining an
 
 ## 10. Director walkthrough (mandatory; within Q2, before certification)
 
-Risk-based and bounded by the QA Lead. The checks below need human judgment; repeatable checks stay automated. Expected effort for the Director: `<<minutes>>`, in `<<one session / n sessions>>`, planned for `<<when in Q2>>`.
+Risk-based and bounded by the QA Lead. The checks below need human judgment; repeatable checks stay automated. Expected effort for the Director: `<<minutes>>`, in one grouped session, planned for `<<when in Q2>>`.
 
 | # | Check that needs human judgment | Prepared instruction (one plain action) | Expected result | Fixtures and permitted effects | Sanitized evidence to keep |
 |---|---|---|---|---|---|
