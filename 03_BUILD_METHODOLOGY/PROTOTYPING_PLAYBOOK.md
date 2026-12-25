@@ -169,10 +169,10 @@ No real source is analysed until all of these are done, in this order:
 
 1. **Source confirmation**, or a written Director exception bound to the exact file by SHA-256. An exception is recorded as an exception, never as a confirmation nobody gave.
 2. **Private placement**: the file sits in a private scratch folder outside every repository, under its original name. Never copied, moved, renamed or edited.
-3. **A counts-only privacy scan** by a program. Nobody looks at the file. The scan reports counts and line numbers, never values. If a privacy scan is required, authorize that limited read separately.
+3. **A counts-only privacy scan** by a program. Nobody looks at the file. The scan reports counts and line numbers, never values. If a privacy scan is required, authorize that limited read separately. That authorization is written by the Director and bound to the file by SHA-256, and the scan program checks it and the file's hash before it reads, and refuses otherwise.
 4. **The Director reviews** the flagged lines himself.
 5. **A written release** by the Director, in a file that carries the SHA-256.
-6. **The program enforces it.** Every program that reads the source checks the release file and the file's hash first, and refuses with a fixed message otherwise. The refusal is demonstrated on stand-ins.
+6. **The program enforces it.** Every program that reads the source checks the release file and the file's hash first, and refuses with a fixed message otherwise. The refusal is demonstrated on stand-ins. The scan in step 3 is the one exception: it runs before the release exists and checks its own authorization instead.
 
 The Engineer never creates or edits the release file; the Director writes it. A transfer, manual inspection or prior approval for a different file confers no broader permission. If access happened early, stop affected work, record the deviation and assess exposure. Never backdate permission.
 
