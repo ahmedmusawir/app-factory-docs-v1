@@ -6,7 +6,7 @@
 
 | Field | Value |
 |---|---|
-| Module ID / type | `<<MODULE_ID>>` / `<<MODULE_TYPE: RRM · FFM · BIM · FIX · FEAT · other defined type>>` |
+| Module ID / type | `<<MODULE_ID>>` / `<<MODULE_TYPE: ABM · APBM · RRM · FFM · FIX · FEAT · other defined type>>` |
 | Repository | `<<REPO_NAME>>` (`<<REPO_URL_OR_PATH>>`) |
 | Module directory (repo-relative) | `<<MODULE_DIR>>` — this QAM lives at `<<MODULE_DIR>>/QAM/` |
 | Engineering branch | `<<MODULE_BRANCH>>` |
@@ -40,6 +40,8 @@ Protected paths (never written by any QA seat): `<<PROTECTED_PATHS, e.g. src/**,
 Permitted effects on the target: `<<PERMITTED_EFFECTS: read-only · bounded login/logout probes · declared transient setup · named writes>>`. Anything else is `STOP-AUTHORITY`.
 
 Authority rule (playbook §6): being pointed at this folder and asked to start authorizes **Q1 only**, within the declared scope. A folder path by itself never authorizes Q2, product repair, certification, Git mutation or deployment; those require the approval and release recorded in `QAM_APPROVAL.md`, the dispositions in `FINDINGS.md`, and the Director's own actions.
+
+One-shot rule (mandatory; playbook §1, Mandatory rule): Q1 and Q2 are each executed in one shot. Within an authorized shot, continue through every approved step without asking for permission between steps or test groups. A failed acceptance criterion is a finding to record, and every remaining safe, independent check continues. Only the eight stop types interrupt execution. Each shot returns one complete package, not partial reports.
 
 ## 4. Target and prerequisites (summary; executable rows in `QAM_PREFLIGHT.md`)
 

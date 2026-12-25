@@ -8,6 +8,8 @@
 
 Q1 is read-only toward product and live business data; writes go only to the declared QA lane and approved transient setup. Install/build/serve and bounded login/logout probes are allowed only where a row below authorizes them. Execute the complete permitted assessment in one run; aggregate independent blockers instead of returning after each one; stop immediately before a forbidden or unsafe action.
 
+Q1 is where predictable operational problems are found and resolved: authentication and QA identities, test credentials and roles, the environment, the build and runtime, browser and automation tooling, test data, permissions and permitted effects. Do not knowingly carry an unresolved authentication, environment, tooling or access problem into Q2 (playbook §1, Mandatory rule).
+
 ## Section 0 — Basics first (the first action of every QA run)
 
 Run these rows first, within about two minutes, as far as each row applies to the module.

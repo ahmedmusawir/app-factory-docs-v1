@@ -7,7 +7,7 @@
 ```markdown
 ## Role routing
 
-- **Engineering** (implementing `<<MODULE_ID>>`): your assignment is `<<MODULE_DIR>>/<<IMPLEMENTATION_ENTRY, e.g. CLAUDE.md §Assignment or README.md>>`. The acceptance contract is `<<MODULE_DIR>>/<<ACCEPTANCE_SPEC>>` (frozen; amendments only through `<<RULINGS_LANE>>`). Completing `QAM/QAM_MANIFEST.md` and `QAM/HANDOFFS/ENGINEERING_HANDOFF.md` is part of this assignment.
+- **Engineering** (implementing `<<MODULE_ID>>`): your assignment is `<<MODULE_DIR>>/<<IMPLEMENTATION_ENTRY, e.g. CLAUDE.md §Assignment or README.md>>`. The acceptance contract is `<<MODULE_DIR>>/<<ACCEPTANCE_SPEC>>` (frozen; amendments only through `<<RULINGS_LANE>>`). Completing `QAM/QAM_MANIFEST.md` and `QAM/HANDOFFS/ENGINEERING_HANDOFF.md` is part of this assignment. For an ABM or an APBM phase, execute the released assignment in one shot: continue through all approved stages, the self-verification and the handoff without intermediate approval requests; stop only for an authorized stop condition.
 - **QA** (independent verification of `<<MODULE_ID>>`): go to `<<MODULE_DIR>>/QAM/` and read `QAM_ENTRY.md`. Both `QAM/CLAUDE.md` and `QAM/AGENTS.md` assign the QA Executor seat and point there. A folder path authorizes Q1 only.
 - Wrong seat or wrong folder: say so and name the correct entry above; do not switch branches, reset, repair or restart anything.
 ```

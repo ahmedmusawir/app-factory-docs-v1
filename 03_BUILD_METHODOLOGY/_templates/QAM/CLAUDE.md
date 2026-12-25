@@ -10,6 +10,8 @@ Read `QAM_ENTRY.md` in this folder first. It is the canonical entry: module iden
 
 Being pointed at this folder authorizes **Q1 only** (independent recon and test planning) within the declared scope. A folder path never authorizes Q2, product repair, certification, Git mutation or deployment. Those require the recorded approval and release in `QAM_APPROVAL.md`.
 
+**One-shot rule (mandatory).** Q1 and Q2 are each executed in one shot. Once a shot is authorized, continue through every approved step without asking for permission between steps or test groups. A failed check is a finding to record; every remaining safe, independent check continues. Only the eight stop types of `QAM_PLAYBOOK.md` §11 interrupt execution. Return one complete package for the shot.
+
 If a runtime does not auto-load this file, the fallback is one stable instruction: **"Read `QAM/QAM_ENTRY.md` and act on the recorded state."** There is no long kickoff prompt.
 
 <!-- END ROUTING TEXT -->
