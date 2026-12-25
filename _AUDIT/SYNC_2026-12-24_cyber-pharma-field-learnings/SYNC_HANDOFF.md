@@ -284,3 +284,12 @@ CONTENT_SHA in section 0 and REPAIR_CONTENT_SHA above are unchanged as history. 
 - Push confirmed by the Director on 2026-12-25, about 10:27 Asia/Dhaka: "you have my approval to push".
 - This record is committed as `chore(sync): gate 4 approval record [2026-12-24]`, before the push. The one push of `docs/sync-cyber-pharma-field-learnings-2026-12-24` follows this commit. The push time is not written here, because this file is committed first; the QA Executor reads it from the remote.
 - CONTENT_SHA is unchanged: `796c218f43a8fb50e386dfcd2cf77903a52d89f5`. QA_START_SHA is the QA Executor's to record.
+
+## 9. Closing entry
+
+- **Gate Q:** `PASS WITH FOLLOW-UP FINDINGS`, issued by the QA Lead on 2026-12-25 at 15:05 Asia/Dhaka at tip `f913d4659125654d214ce93c553a896fedccc2b8`, content `32481f486efd406113d0e69eeede1d14c8868a81`. 71 of 71 criteria pass. The verdict and its evidence are the QA Lead's: `GATE_Q_REPORT.md`, `QA_MATRIX.md`, `QA_EVIDENCE/`, `QA_LEAD/CYCLE3/`.
+- **Closing sweep:** ordered by the Director on 2026-12-25, records only, on this branch, before the merge. One commit after `f913d46`. It adds the QA Lead's certificate package unchanged (40 files from `SYNC_2026-12-24_GATE_Q_CERTIFICATE_a01.zip`, SHA-256 `863b53f64b3b644f8478f2b06dfb63d81acb21f6299553a98cdb9ad2ebe630a1`; nothing already present was replaced), `RUN_SUMMARY.md`, this entry, additions to `OPERATOR_RECIPE_NOTES.md`, the Engineer's reports, `RECOVERY.md` and the session file.
+- **Unchanged since V3_CONTENT_SHA:** every document, template, MANIFEST, CHANGELOG, archive and the 10x Lab. `git diff --name-only 32481f4 HEAD` lists only run records.
+- **`_INBOX/`:** the ten untracked intake files were removed from the working folder after each was found equal to its committed copy in `INTAKE_SNAPSHOT/`. `.gitkeep` stays.
+- **Not done by the Engineer:** the pull request and the merge. The Director does both.
+- **Carried forward:** QA-F04, QA-F05 and FU-1 to FU-5 as future intake; the parked items listed in `RUN_SUMMARY.md`.

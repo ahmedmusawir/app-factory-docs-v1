@@ -1,0 +1,81 @@
+BASE_SHA      bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a
+CYCLE 2 TIP   a42fe0614636fc36edca09069982bb07231cca38
+CANDIDATE     f913d4659125654d214ce93c553a896fedccc2b8
+[PASS] BASE and the cycle 2 tip are ancestors of the candidate  (AC68, AC71)
+[PASS] Checker version 3 at the cycle 2 tip a42fe06: map revision 3, AMENDED-v1 and AMENDED-v2 landed exactly  (AC1-AC55 as amended, AC68)
+        25 checks passed there
+[PASS] AMENDED-v3 file present, approved, rows unchanged since the approved draft  (AC71)
+[PASS] UPDATE_MAP.md is the frozen map plus the three amendment entries in section O, nothing else  (AC49, AC71)
+        - `AMENDED-v3 — 2026-12-25 13:40 Asia/Dhaka — Director rulings 1 to 8 of 2026-12-25: ABM, APBM and QAM adopted into the mainstream Factory; BIM retired and archived, its 
+[PASS] Director rulings record present, identical to the draft package  (AC71)
+[PASS] Run records that existed at the cycle 2 tip are unchanged (map entry and handoff excepted): 59 files  (AC49, AC50)
+[PASS] Changed paths since the cycle 2 tip equal the approved list (45 paths plus run records)  (AC71, AC4 as amended)
+[PASS] After V3_CONTENT_SHA only run records changed  (AC6, AC71)
+        4 record paths
+[PASS] Every AMENDED-v3 change landed exactly: 25 edited files and 4 built files equal the approved text  (AC56-AC70 wording, AC5 as amended)
+[PASS] The four approved built files are kept in the run folder, byte-identical to the draft  (AC56, AC71)
+[PASS] Ten archive files hold the exact outgoing bytes; the five retired or moved originals are gone from the live tree  (AC56, AC58, AC70)
+[PASS] The 10x Lab holds only an empty .gitkeep  (AC61)
+[PASS] 36 live tier documents and 28 template files  (AC70)
+[PASS] No live file names the retired BIM playbook file, the BIM workflow files or a 10x Lab path  (AC57, AC58)
+[PASS] No second active copy of the ABM or APBM playbook exists  (AC56)
+[READ] 29 live lines still say BIM (29 approved as history in amendment section 8): confirm each is history, provenance or the retirement itself  (AC58, AC59)
+        01_CONSTITUTION/APP_FACTORY_BLUEPRINT.md | **One-shot execution is mandatory.** In Phase 4 the Engineer executes the released ABM, or the released APBM phase, in one shot, and QA runs in two sh
+        01_CONSTITUTION/APP_FACTORY_BLUEPRINT.md | | 2.3 | 2026-12-25 | Director rulings of 2026-12-25 (DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings`, AMENDED-v3): one pointer paragraph be
+        01_CONSTITUTION/SOFTWARE_FACTORY_PLAYBOOK.md | **Module types (Director rulings of 2026-12-25).** ABM (Application Build Module: one bounded application or tool outcome, `ABM_PLAYBOOK.md`), APBM (A
+        01_CONSTITUTION/SOFTWARE_FACTORY_PLAYBOOK.md | | 1.5 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: §2.5: module type
+        02_PIPELINE_AGENTS/ARCHITECT_PLAYBOOK.md | **One-shot execution is written into every module.** An Architect who authors an ABM or an APBM phase states the one-shot execution instruction in the
+        03_BUILD_METHODOLOGY/ABM_PLAYBOOK.md | ## Appendix A — Shared module mechanics carried from the retired BIM playbook
+        03_BUILD_METHODOLOGY/ABM_PLAYBOOK.md | > **Director ruling, 2026-12-25: BIM is retired as an active Factory methodology.** `FEAT_PLAYBOOK.md`, `RRM_PLAYBOOK.md` and `DEPLOYMENT_PLAYBOOK.md`
+        03_BUILD_METHODOLOGY/ABM_PLAYBOOK.md | Backend integration work is authored as an ABM, or as an APBM phase. It covers what the BIM method covered: mock-to-live service swaps, middleware rep
+        03_BUILD_METHODOLOGY/ABM_PLAYBOOK.md | | 1.1 | 2026-12-25 | New doc entering Hub: adopted into the mainstream App Factory by Director ruling of 2026-12-25 (DocSet Sync `SYNC_2026-12-24_cybe
+        03_BUILD_METHODOLOGY/ABM_PLAYBOOK.md | | Backend integration behind an existing frontend seam (the work the retired BIM method carried) | ABM, or an APBM phase; shared mechanics in Appendix
+        03_BUILD_METHODOLOGY/APBM_PLAYBOOK.md | | 1.1 | 2026-12-25 | New doc entering Hub: adopted into the mainstream App Factory by Director ruling of 2026-12-25 (DocSet Sync `SYNC_2026-12-24_cybe
+        03_BUILD_METHODOLOGY/BUG_FIX_PLAYBOOK.md | **FIX-001 (ADK-HARNESS, legacy) — the pointer that lost the argument.** Symptom: chat history evaporated on reload. Mechanism chain: persisted session
+        03_BUILD_METHODOLOGY/BUG_FIX_PLAYBOOK.md | When a FIX repairs a defect in another module's shipped work (e.g., a prior module's test pinning behavior its own gates promised to allow), the repai
+        03_BUILD_METHODOLOGY/BUG_FIX_PLAYBOOK.md | | 1.2 | 2026-12-25 | Director rulings of 2026-12-25 (DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings`, AMENDED-v3): BIM is retired. ABM and 
+        03_BUILD_METHODOLOGY/DEPLOYMENT_PLAYBOOK.md | This document owns deployment, staging-to-production promotion, rollback and the Git / cloud authority rules of the Factory. Before it existed, deploy
+        03_BUILD_METHODOLOGY/DEPLOYMENT_PLAYBOOK.md | | 1.1 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: §3 authority tabl
+        03_BUILD_METHODOLOGY/FEAT_PLAYBOOK.md | Features ride on top of moving systems. Every FEAT manager declares its launch condition in the status line AND in the Operator launch line itself (fi
+        03_BUILD_METHODOLOGY/FEAT_PLAYBOOK.md | | 1.0-DRAFT-R2 | 2026-08-10 | QA AMEND pass: inheritance re-pointed to Factory-level doctrine (never BIM-as-constitution); mode-parity rule scoped to 
+        03_BUILD_METHODOLOGY/FEAT_PLAYBOOK.md | | 1.2 | 2026-12-25 | Director rulings of 2026-12-25 (DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings`, AMENDED-v3): BIM is retired. The modu
+        03_BUILD_METHODOLOGY/FFM_PLAYBOOK.md | | 1.4 | 2026-12-25 | Director rulings of 2026-12-25 (DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings`, AMENDED-v3): the fourth workflow refe
+        03_BUILD_METHODOLOGY/QAM_PLAYBOOK.md | | 1.1 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: §1: new subsectio
+        03_BUILD_METHODOLOGY/QA_PLAYBOOK.md | > **Version:** 1.3 · **Date:** 2026-12-25 · **Status:** Active — field-tested (ADK Harness BIM/FIX verification)
+        03_BUILD_METHODOLOGY/QA_PLAYBOOK.md | | 1.0 | 2026-08-10 | Promoted after hands-on ADK Next.js Harness QA. Adds Engineer Handoff as Claim Package, Acceptance Spec contract extraction, one-
+        03_BUILD_METHODOLOGY/QA_PLAYBOOK.md | | 1.3 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: ABM and APBM name
+        03_BUILD_METHODOLOGY/RRM_PLAYBOOK.md | | 1.1 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: The module mechan
+        03_BUILD_METHODOLOGY/_workflows/ABM_APBM_WORKFLOW.md | This revised workflow supersedes the August diagram `SRC-W04_BIM_WORKFLOW.png` for current instructions when this proposed sync is approved, landed an
+        03_BUILD_METHODOLOGY/_workflows/ABM_APBM_WORKFLOW.md | | 1.1 | 2026-12-25 | Renamed from the BIM workflow reference: ABM and APBM named in place of the retired BIM; steps 2, 4, 6 and 9 and the entry paragr
+        MANIFEST.md | | ABM_PLAYBOOK | 1.1 | 2026-12-25 | Active | Application Build Module doctrine: one bounded outcome, frozen contract, mandatory one-shot engineering e
+        MANIFEST.md | | QA_PLAYBOOK | 1.3 | 2026-12-25 | Active — field-tested (ADK Harness BIM/FIX verification) | QA doctrine (field-tested): independent verification sea
+[PASS] MANIFEST: 36 rows equal their headers; dependency map and appendix equal a fresh scan  (AC70)
+[PASS] Added text: no persona or model name; every document, section and link named resolves  (AC70)
+[PASS] Commits since the cycle 2 tip: AMENDED-v3 named on every content commit, no trailer, no merge  (AC71)
+
+Commits since the cycle 2 tip, oldest first:
+  26f238407 chore(sync): AMENDED-v3 approval record [2026-12-24]
+  98b3b9e62 chore(archive): file moves and archive copies, 10x Lab reset to .gitkeep [Director rulings of 2026-12-25; AMENDED-v3]
+  6b8595f78 docs(ABM_PLAYBOOK): v1.1 - new doc entering Hub, mandatory one-shot engineering execution, Appendix A shared module mechanics [Director rulings of 2026-12-25; AMENDED-v3]
+  c50b2980b docs(APBM_PLAYBOOK): v1.1 - new doc entering Hub, one-shot execution of each approved phase [Director rulings of 2026-12-25; AMENDED-v3]
+  02ae8846b docs(BIM_PLAYBOOK): retired from active doctrine - final v1.1 kept in _ARCHIVE [Director rulings of 2026-12-25; AMENDED-v3]
+  d536342be docs(QAM_PLAYBOOK): v1.1 amended - two shots, each executed in one shot, conditional repair, one continuing QA branch [Director rulings of 2026-12-25; AMENDED-v3]
+  d5a9f9ca3 docs(SOFTWARE_FACTORY_PLAYBOOK): v1.5 amended - module types and mandatory one-shot execution in section 2.5 [Director rulings of 2026-12-25; AMENDED-v3]
+  697913492 docs(APP_FACTORY_BLUEPRINT): v2.3 - one-shot pointer and renamed workflow reference, v2.2 archived [Director rulings of 2026-12-25; AMENDED-v3]
+  10b73489c docs(ARCHITECT_PLAYBOOK): v2.4 amended - one-shot authoring pointer [Director rulings of 2026-12-25; AMENDED-v3]
+  34b1ab15d docs(ENGINEER_PLAYBOOK): v1.4 amended - one-shot execution pointer, no Git mutation in application repositories [Director rulings of 2026-12-25; AMENDED-v3]
+  618396a0e docs(RECON_QUESTIONNAIRE): v0.7 - recon feeds one-shot execution, v0.6 archived [Director rulings of 2026-12-25; AMENDED-v3]
+  26fae17a5 docs(RRM_PLAYBOOK): v1.1 amended - module mechanics reference is ABM_PLAYBOOK, one-shot pointer [Director rulings of 2026-12-25; AMENDED-v3]
+  c5deaede7 docs(DEPLOYMENT_PLAYBOOK): v1.1 amended - authority table names ABM and APBM, rule unchanged [Director rulings of 2026-12-25; AMENDED-v3]
+  a7d8ede02 docs(QA_PLAYBOOK): v1.3 amended - ABM and APBM in place of the retired BIM, two-shot pointer [Director rulings of 2026-12-25; AMENDED-v3]
+  dbe218a0b docs(TESTING_PLAYBOOK): v2.3 amended - one pointer on approved tests inside one-shot execution [Director rulings of 2026-12-25; AMENDED-v3]
+  43cca3ce7 docs(FEAT_PLAYBOOK): v1.2 - module mechanics reference is ABM_PLAYBOOK, v1.1 archived [Director rulings of 2026-12-25; AMENDED-v3]
+  ba74571e1 docs(BUG_FIX_PLAYBOOK): v1.2 - ABM and APBM named in scope and identity wording, v1.1 archived [Director rulings of 2026-12-25; AMENDED-v3]
+  2ea83e9b0 docs(FFM_PLAYBOOK): v1.4 - one workflow link renamed, v1.3 archived [Director rulings of 2026-12-25; AMENDED-v3]
+  f07e826ca docs(QAM-TEMPLATES): set v0.4 amended - one-shot rule at the QA entry points, ABM and APBM in the module-type lists [Director rulings of 2026-12-25; AMENDED-v3]
+  d44c1e737 docs(ABM_APBM_WORKFLOW): v1.1 - workflow reference and diagram renamed for ABM and APBM, one-shot steps marked [Director rulings of 2026-12-25; AMENDED-v3]
+  32481f486 docs(MANIFEST): recompute derived fields [AMENDED-v3]
+  f913d4659 chore(sync): AMENDED-v3 records for V3_CONTENT_SHA 32481f4 [2026-12-24]
+
+RESULT: 0 FAIL
+exit 0
