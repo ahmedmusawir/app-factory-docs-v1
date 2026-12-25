@@ -4,9 +4,9 @@
 
 **Active run:** `SYNC_2026-12-24_cyber-pharma-field-learnings` — December 2026, Cyber Pharma Field Learnings. Seat: Claudy (Sync Engineer). Machine: Windows clone at `C:\_MY_PROJECTS\app-factory-docs-v1`.
 
-Last action: Phase 4 complete on the local branch `docs/sync-cyber-pharma-field-learnings-2026-12-24` (2026-12-24). CONTENT_SHA `796c218f43a8fb50e386dfcd2cf77903a52d89f5`. `SYNC_HANDOFF.md` committed after it.
-Pending: GATE 4, the Director's approval to publish the branch. Nothing has been pushed.
-Next step: On approval — fill `SYNC_HANDOFF.md` section 8, commit `chore(sync): gate 4 approval record [2026-12-24]`, then the one push. The Director then launches the QA Executor in a fresh session. Do not run `QA_LEAD/QA_EXECUTOR_INSTRUCTIONS.md` from the Engineer seat. Route LARGE.
+Last action: Gate 4 approved by the Director on 2026-12-25. Record corrections committed (`9962e44`), then the Gate 4 record commit, then the one push of `docs/sync-cyber-pharma-field-learnings-2026-12-24`. CONTENT_SHA `796c218f43a8fb50e386dfcd2cf77903a52d89f5`. If the branch is not on origin, the push did not happen: check before anything else.
+Pending: independent QA by the QA Executor (Cody), then Gate Q. The Engineer makes no commits while QA runs.
+Next step: The Director launches the QA Executor in a fresh session, with the start message in `QA_LEAD/QA_EXECUTOR_INSTRUCTIONS.md` section 7. Do not run those instructions from the Engineer seat. After QA: bounded repairs if routed, Gate Q, the Director's pull request and merge, then the closing sweep. Route LARGE.
 
 - **BASE_SHA (approved):** `bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a` (`main` = `origin/main` on 2026-12-24).
 - **Expected dirty set now:** only the ten untracked cargo files in `_INBOX/`; they leave at the closing sweep.

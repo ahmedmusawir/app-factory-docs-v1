@@ -241,4 +241,8 @@ Three execution details, none of them a change to approved text:
 
 ## 8. Gate 4 record
 
-- Gate 4: PENDING. Filled in when the Director approves publication, and committed before the push.
+- **Gate 4 APPROVED by the Director on 2026-12-25, about 10:15 Asia/Dhaka**, including the 15 CHANGELOG rows, on one condition: the QA Lead's three record fixes first, in one records-only commit. His words: "DIRECTOR DECISION: Gate 4 APPROVED, including the 15 CHANGELOG rows, on condition that steps 1 to 5 are done first, in one records-only commit."
+- Condition met: records-only commit `9962e44`, `chore(sync): pre-publication record corrections [2026-12-24]`. After it, `git diff --name-only 796c218 HEAD` lists only run records, and the four lints pass.
+- Push confirmed by the Director on 2026-12-25, about 10:27 Asia/Dhaka: "you have my approval to push".
+- This record is committed as `chore(sync): gate 4 approval record [2026-12-24]`, before the push. The one push of `docs/sync-cyber-pharma-field-learnings-2026-12-24` follows this commit. The push time is not written here, because this file is committed first; the QA Executor reads it from the remote.
+- CONTENT_SHA is unchanged: `796c218f43a8fb50e386dfcd2cf77903a52d89f5`. QA_START_SHA is the QA Executor's to record.
