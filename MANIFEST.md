@@ -30,7 +30,7 @@ Identify governing snapshots by canonical document name, header version and Hub 
 | DESIGNER_PLAYBOOK | 2.2 | 2026-10-18 | Active | How to BE the Designer: token-driven HTML + Playwright, Canonical Page Method, deliverables | ARCHITECT_PLAYBOOK, COMPONENT_REGISTRY, ENGINEER_PLAYBOOK, GLOBAL_DESIGN_SYSTEM_HANDBOOK, THEME_LIBRARY, THEMING_MANUAL |
 | ENGINEER_PLAYBOOK | 1.4 | 2026-12-25 | Active | How to BE the Engineer: recon executor (Phase 0), Kit Track + Pipeline Track, Karpathy Protocol home | APP_FACTORY_BLUEPRINT, DESIGNER_PLAYBOOK, FFM_PLAYBOOK, FRONTEND_BUILD_PHASE_PLAYBOOK, FRONTEND_FIRST_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK, RECON_QUESTIONNAIRE, STARTER_KIT_HANDBOOK, TESTING_PLAYBOOK |
 | HANDOFF_PACKAGE_PLAYBOOK | 1.2 | 2026-10-18 | Active | The conversion pipeline's 4-file package doctrine + greenfield variant | APP_FACTORY_BLUEPRINT, DESIGNER_PLAYBOOK, ENGINEER_PLAYBOOK, FRONTEND_FIRST_PLAYBOOK, RECON_QUESTIONNAIRE |
-| RECON_QUESTIONNAIRE | 0.6 | 2026-10-18 | Active (living document — grows with every FFM run's lessons) | The ground-truth gate: executable recon questions; Phase 0 / FFM Stage 0; the stark-recon skill's source content | APP_FACTORY_BLUEPRINT, ARCHITECT_PLAYBOOK, FFM_PLAYBOOK, STARTER_KIT_HANDBOOK |
+| RECON_QUESTIONNAIRE | 0.7 | 2026-12-25 | Active (living document — grows with every FFM run's lessons) | The ground-truth gate: executable recon questions; Phase 0 / FFM Stage 0; the stark-recon skill's source content | APP_FACTORY_BLUEPRINT, ARCHITECT_PLAYBOOK, FFM_PLAYBOOK, STARTER_KIT_HANDBOOK |
 
 ### 03_BUILD_METHODOLOGY
 

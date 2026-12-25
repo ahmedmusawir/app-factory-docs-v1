@@ -1,6 +1,6 @@
 # RECON QUESTIONNAIRE — Ground-Truth Verification Before FFM Authoring
 
-> **Version:** 0.6 · **Date:** 2026-10-18 · **Status:** Active (living document — grows with every FFM run's lessons)
+> **Version:** 0.7 · **Date:** 2026-12-25 · **Status:** Active (living document — grows with every FFM run's lessons)
 > **Tier:** 2 — Pipeline Agents · **Pairs with:** ARCHITECT_PLAYBOOK, FFM_PLAYBOOK, APP_FACTORY_BLUEPRINT, STARTER_KIT_HANDBOOK
 
 > **Purpose:** Catch repo-vs-doctrine drift BEFORE the Architect authors an FFM, not after the Engineer surfaces it at Discovery.
@@ -59,6 +59,7 @@ Conflicts that a recon pass would have caught up front (all from Cyber Pharma v1
 - **Inspection and declared reporting.** Read-only filesystem/Git inspection and declared recon/reporting writes are allowed. Git mutations belong to the Director. Build, cache or other diagnostic changes require explicit authorization naming expected writes; otherwise report the limitation.
 - **Verbatim findings.** Claudy reports what it actually found, including when reality contradicts the handbook. Doc-vs-reality drift is the single highest-value finding.
 - **One pass.** The questionnaire is answered in one shot and handed back. The Architect then authors. Don't trickle questions one at a time.
+- **Recon feeds one-shot execution.** For an ABM or an APBM phase, recon and the Engineer's Plan Mode must surface every reasonably discoverable execution blocker before the work is released, because the released work is then executed in one shot. The list of what to settle is in `ABM_PLAYBOOK.md` › Mandatory rule.
 
 ---
 
@@ -556,6 +557,7 @@ Claudy answers in this structure:
 | 0.4 | 2026-06-07 | Full Run 001 integration (34 lessons). NEW Section 0 (Day-1 Ground-Truth Sweep — the meta-lesson: handbook is aspirational, verify everything on disk first; consolidates L1/L5/L6/L7/L8/L9/L24/L32). NEW Section 11 (Nav & Auth-State Patterns — marketing-vs-portal nav L19, every-navbar-theme-toggle L20, auth-state region L22, split-hero lg: L18, controls-outside-menu L21). NEW Section 12 (Verification Rituals — grep-at-close L17, process-status check L28, SP5 seam-check L29, rm .next between batches L25, fresh test baseline L26). Section 4 gained CSS-extension match (L14) + dark-mode real-screen check (L16). Open-Ended Sweep renumbered to Section 13. |
 | 0.5 | 2026-07-07 | **Wave 2A (audit sync).** Standard header block (F-018); recon's place stated: Blueprint lifecycle Phase 0 + FFM Stage 0; mutual pointers with ARCHITECT_PLAYBOOK §2 Recon Mode and the `stark-recon` skill — this doc named as the skill's source content (F-024). Numbering repaired without renumbering (F-023): §7 and §10 marked as retired numbers with the stable-ID rule stated (numbers are IDs, not positions — external citations of Q3.4/Q8.x/Q9.1 stay valid); §13's questions relabeled Q10.x → Q13.1–Q13.4; Recon Report Format "Section 10 — Surprises" → "Section 13 — Surprises". Q3.4 gained the F-042-resolution nuance box (kit is table-based; smell = authz read from user_metadata or client-writable role write path; metadata = creation-time transport only, via protected channel). Content otherwise untouched — scars preserved. |
 | 0.6 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-001, FC-005, FC-007, FC-014, FC-033, FC-034, FC-069, MC-02, MC-04, MC-13, RUL-03, RUL-12, W17 |
+| 0.7 | 2026-12-25 | Director rulings of 2026-12-25 (DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings`, AMENDED-v3): one bullet in "How To Use This" — recon feeds one-shot execution, with the list of blockers to settle owned by ABM_PLAYBOOK. |
 
 ---
 
