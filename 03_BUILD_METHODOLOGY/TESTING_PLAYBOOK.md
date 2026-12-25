@@ -1,6 +1,6 @@
 # TESTING PLAYBOOK
 
-> **Version:** 2.3 · **Date:** 2026-12-24 · **Status:** Active
+> **Version:** 2.3 · **Date:** 2026-12-25 · **Status:** Active
 > **Tier:** 3 — Build Methodology · **Pairs with:** STARTER_KIT_HANDBOOK, SOFTWARE_FACTORY_PLAYBOOK, FFM_PLAYBOOK, FRONTEND_BUILD_PHASE_PLAYBOOK, RECON_QUESTIONNAIRE
 
 > **Author:** Architect (Claude) — synthesis of v1.0 (StarkReads, 2026-05-03) + Dockbloxx field notes (Blocks 2/3/4, May 8–11)
@@ -629,6 +629,8 @@ Three more ways a green result can mislead are ruled in other documents. Each is
 - **Expected amounts.** Any test that asserts an amount records an independently derived expected value before execution, with its inputs (`QAM_PLAYBOOK.md` §8).
 
 **Regression across modules.** The application owns its durable automated tests; they live with the code and grow with it. Each module's QAM owns the regression plan, the coverage mapping and the execution evidence, and names these suites without copying them (`QAM_PLAYBOOK.md` §8). A defect found in QA earns a durable test here whenever practical.
+
+**One-shot execution.** Tests that an approved plan already covers are run without asking again: the engineering self-verification inside the one-shot engineering execution, and QA's tests inside Q2 (`ABM_PLAYBOOK.md` › Mandatory rule; `QAM_PLAYBOOK.md` › Mandatory rule).
 
 ## 3.3 Source recon catches more than test plan mismatches
 
@@ -1639,6 +1641,7 @@ await Promise.race([
 | 2.1 | 2026-07-08 | **Wave 3 (audit sync).** Status resolved: "DRAFT" tail label dropped — the doc has operated as doctrine since May (F-036); this Version History table added (D-018). Isolation ended (F-035): "Where This Doc Sits" section added — outbound refs to STARTER_KIT_HANDBOOK (runner/config ground truth) + RECON_QUESTIONNAIRE (Q1.7), inbound executors named (SFP Phase 8, FFM verification/, FRONTEND_BUILD_PHASE §9 — their pointers to here landed in SFP v1.2 / BUILD_PHASE v1.2.1; FFM verification-guide pointer queued). §3.8 added: run-verification rituals L17/L25/L26 promoted from RECON_QUESTIONNAIRE §12 — canonical doctrine home is now here, written at principle level (RECON keeps the recon-time executable form; its pointer-back is a queued touch). Standard header block (F-018). Content otherwise untouched. |
 | 2.2 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: DEC-03, FC-020, FC-021, FC-022, FC-023, FC-024, FC-030, FC-031, FC-040, FC-063, RUL-11, RUL-12, RUL-13; QA-P4 repair: F01–F05 (AC5/6/9/15/16/18) |
 | 2.3 | 2026-12-24 | Factory DocSet sync (run SYNC_2026-12-24_cyber-pharma-field-learnings): §3.2 gains one short block, "Three related rules stated elsewhere" — one-sentence pointers for provider stand-in fidelity (QA_PLAYBOOK §8), build proof (ENGINEER_PLAYBOOK §17) and independently derived expected values (QAM_PLAYBOOK §8). Pointers only; no existing text changed. Regression across modules: who owns the durable tests and who owns the plan (Director ruling SA-2). IDs: IN-2026-12-24-016 (D-10), IN-2026-12-24-067 (QDC-05), IN-2026-12-24-087 (PDC-04; wording from IN-2026-12-24-051, QDB-11), IN-2026-12-24-111 |
+| 2.3 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: §3.2: one pointer sentence — tests an approved plan already covers are run without asking again, inside one-shot engineering execution and inside Q2. |
 
 ---
 
