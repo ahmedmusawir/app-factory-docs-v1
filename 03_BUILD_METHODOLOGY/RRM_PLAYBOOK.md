@@ -1,8 +1,8 @@
 # RRM PLAYBOOK
 ## Review Rework Modules — Adjudicated Review Findings into Bounded Repair and Independent Verification
 
-> **Version:** 1.1 · **Date:** 2026-12-24 · **Status:** Active
-> **Tier:** 3 — Build Methodology · **Pairs with:** `SOFTWARE_FACTORY_PLAYBOOK.md` › Module Identity & QA Handoff (Factory-level shared doctrine), `QAM_PLAYBOOK.md`, `QA_PLAYBOOK.md`, `BIM_PLAYBOOK.md` (module mechanics reference), `BUG_FIX_PLAYBOOK.md`, `FEAT_PLAYBOOK.md`, `FFM_PLAYBOOK.md`, `ARCHITECT_PLAYBOOK.md`, `ENGINEER_PLAYBOOK.md`, `HANDOFF_PACKAGE_PLAYBOOK.md`, `TESTING_PLAYBOOK.md`, `DEPLOYMENT_PLAYBOOK.md`
+> **Version:** 1.1 · **Date:** 2026-12-25 · **Status:** Active
+> **Tier:** 3 — Build Methodology · **Pairs with:** `SOFTWARE_FACTORY_PLAYBOOK.md` › Module Identity & QA Handoff (Factory-level shared doctrine), `QAM_PLAYBOOK.md`, `QA_PLAYBOOK.md`, `ABM_PLAYBOOK.md` (module mechanics reference), `APBM_PLAYBOOK.md`, `BUG_FIX_PLAYBOOK.md`, `FEAT_PLAYBOOK.md`, `FFM_PLAYBOOK.md`, `ARCHITECT_PLAYBOOK.md`, `ENGINEER_PLAYBOOK.md`, `HANDOFF_PACKAGE_PLAYBOOK.md`, `TESTING_PLAYBOOK.md`, `DEPLOYMENT_PLAYBOOK.md`
 > **Owner:** Stark Industries App Factory
 > **Provenance:** Authored for the Factory DocSet from the RRM pilot playbook v0.1 (17 September 2026; harvest source SRC-R01, preserved as received in INTAKE_SNAPSHOT/factory-intake/) and the RRM-001…004 field results (SRC-R03), reconciled to the Director rulings of 2026-10-14 (RUL-01 mandatory QAM, RUL-02 continuing QA branch, RUL-03 required cleanup, RUL-04 frozen contract with writable lanes, RUL-05 two review checkpoints, RUL-06 placement). The pilot playbook's persona names were replaced by seats; every departure from the pilot text is listed in the Version History. The pilot records themselves are unchanged.
 
@@ -10,11 +10,11 @@
 
 ## 1. What an RRM Does
 
-A **Review Rework Module** converts adjudicated review findings into bounded engineering work and independent verification. Its scope comes from approved dispositions, not raw report counts. It can repair completed frontend, backend, cross-cutting or release work. It does not consume the identity of the next BIM, FIX or FEAT and it does not change a product's phase numbering.
+A **Review Rework Module** converts adjudicated review findings into bounded engineering work and independent verification. Its scope comes from approved dispositions, not raw report counts. It can repair completed frontend, backend, cross-cutting or release work. It does not consume the identity of the next ABM, APBM, FIX or FEAT and it does not change a product's phase numbering.
 
 Success means: the accepted repair objectives are verified, required existing behavior remains green, unresolved items have explicit dispositions, and the certified QA branch is properly closed out and merged. No RRM automatically proves an entire phase or application production-ready.
 
-**Module identity** follows the Factory-level rule (`SOFTWARE_FACTORY_PLAYBOOK.md` › Module Identity & QA Handoff): `RRM-<NNN>-<APP-SLUG>`, uppercase canonical ID, lowercase-kebab branch. Mechanics shared with every module type — one folder, one manager file, Plan Mode, verify-first, Engineer read-only Git inspection, Director-only Git mutations, and existing context-specific cloud restrictions, baseline-first regression, per-module failure policy, Definition of Done — are documented in `BIM_PLAYBOOK.md` §4–§12 and apply by reference. **Every RRM includes a module-specific `QAM/`** (`QAM_PLAYBOOK.md`; Director ruling RUL-01 and RUL-05).
+**Module identity** follows the Factory-level rule (`SOFTWARE_FACTORY_PLAYBOOK.md` › Module Identity & QA Handoff): `RRM-<NNN>-<APP-SLUG>`, uppercase canonical ID, lowercase-kebab branch. Mechanics shared with every module type — one folder, one manager file, Plan Mode, verify-first, Engineer read-only Git inspection, Director-only Git mutations, and existing context-specific cloud restrictions, baseline-first regression, per-module failure policy, Definition of Done — are documented in `ABM_PLAYBOOK.md` (§4–§15 and Appendix A) and apply by reference. **Every RRM includes a module-specific `QAM/`** (`QAM_PLAYBOOK.md`; Director ruling RUL-01 and RUL-05).
 
 ## 2. When an RRM Is Launched — the Two Review Checkpoints
 
@@ -25,7 +25,7 @@ The Factory has two planned independent-review checkpoints (Director ruling RUL-
 
 At each checkpoint: review findings require disposition (§5); approved findings determine the bounded RRM work; **a clean review produces no RRM** — repair work is never manufactured to fill a checkpoint. Review timing follows the approved project workflow; a review "both PASS" result defines neither Gate Q, Gate D nor release authority. Module QA certification (Gate Q), review completion and deployed-system verification (Gate D) remain distinct claims.
 
-Revised workflow references: [FFM creation](_workflows/FFM_CREATION.md), [FFM execution and post-FFM review](_workflows/FFM_EXECUTION.md), [deployment and Gate D](_workflows/FFM_DEPLOYMENT.md), and [BIM through Engine 2](_workflows/BIM_WORKFLOW.md). Each includes a revised stick diagram and links its superseded original as history. The source diagrams are not current instructions.
+Revised workflow references: [FFM creation](_workflows/FFM_CREATION.md), [FFM execution and post-FFM review](_workflows/FFM_EXECUTION.md), [deployment and Gate D](_workflows/FFM_DEPLOYMENT.md), and [ABM/APBM through Engine 2](_workflows/ABM_APBM_WORKFLOW.md). Each includes a revised stick diagram and links its superseded original as history. The source diagrams are not current instructions.
 
 ## 3. Inputs and Entry Conditions
 
@@ -74,7 +74,7 @@ Raw reports stay unchanged. Corrections and rulings append in the disposition/er
 
 ## 6. Author the Engineering Contract
 
-The Architect's packet contains a front door (the module manager, `BIM_PLAYBOOK.md` §5), the brief, the disposition ledger, the acceptance specification (`ACCEPTANCE_SPEC.md`, `SOFTWARE_FACTORY_PLAYBOOK.md` §2.5), the engineering prompts and the instantiated `QAM/`. Requirements are settled before the build. The Engineer delivers the acceptance artifact with the completion handoff but may not redefine success after implementation. Separate required behavior from engineering claims and from QA verdicts.
+The Architect's packet contains a front door (the module manager, `ABM_PLAYBOOK.md` Appendix A), the brief, the disposition ledger, the acceptance specification (`ACCEPTANCE_SPEC.md`, `SOFTWARE_FACTORY_PLAYBOOK.md` §2.5), the engineering prompts and the instantiated `QAM/`. Requirements are settled before the build. The Engineer delivers the acceptance artifact with the completion handoff but may not redefine success after implementation. Separate required behavior from engineering claims and from QA verdicts.
 
 Each accepted objective maps to numbered ACs, preserved behavior, allowed surfaces, forbidden scope, verification level/environment and required evidence. **The contract is frozen at handoff; declared lanes inside the module (engineering handoff, recon, plans, evidence, findings, approved rulings) stay writable by their owners; contract changes require an attributable approved amendment in the append-only errata lane** (Director ruling RUL-04). No unresolved blocking decision enters implementation as an invented assumption.
 
@@ -137,6 +137,8 @@ Reviewer guidance belongs here under RUL-14 (2026-10-16). The reviewer guidance 
 
 ## 12. Continuous Execution Within a Released Assignment
 
+The Factory-wide rule is one-shot execution: released engineering runs continuously, and QA runs in two shots, each in one shot, on the one continuing QA branch (`ABM_PLAYBOOK.md` › Mandatory rule; `QAM_PLAYBOOK.md` › Mandatory rule). This section applies that rule to an RRM.
+
 Under RUL-15 (2026-10-16), execute continuously within a released assignment, including routine checks, reporting and packaging. Stop for concrete blockers, authority changes or required independent verdicts. This is not permission to cross a release boundary.
 
 Prepare measurable scope, prerequisites, writable lanes and enumerated stops before release. Once released, include routine checks, reporting and packaging in continuous execution. Preserve required independent verdicts and authority boundaries. Report the full lifecycle effort, interruptions, repairs and missing-package follow-ups; never omit a valid stop to claim uninterrupted success.
@@ -153,3 +155,4 @@ An RRM is complete only after actual delivery, QA and closeout evidence exists. 
 |---|---|---|
 | 1.0 | 2026-10-18 | New doc entering Hub: Review Rework Module doctrine, authored from the RRM pilot playbook v0.1 (SRC-R01) and field results (SRC-R03) under the Director rulings of 2026-10-14. Departures from the pilot text: §1 module identity per SFP §2.5 and mandatory QAM (RUL-01/05); §2 new — two review checkpoints, clean review → no RRM (RUL-05); §4 lifecycle re-seated (Engineer / QA Lead / QA Executor / Director / Architect) with Q1/approval/release/Q2 and the RUL-03 sequence; §6 frozen contract with writable lanes (RUL-04), kit reference replaced by the Hub template set and the module's `QAM/`; §7 branch flow restated from RUL-02 (no `--no-ff` project policy as Hub policy); §8 QAM interface; §10 cleanup-before-closeout sequence (RUL-03) replacing the pilot's "Gate Q then cleanup" wording; §11 reviewer guidance as a section; §12 continuous execution within released scope (RUL-15); §13 promotion via DocSet Sync. [IN-2026-10-15-13 … IN-2026-10-15-22 (RRM-01…10); WF-11; WF-07; RUL-01…RUL-06]; current correction pass: MC-01…14; RUL-05, RUL-06, RUL-14, RUL-15 |
 | 1.1 | 2026-12-24 | Field lessons from the first product repair rounds (November–December 2026), landed by DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings` after Director approval at Gate 2. Additions, no renumbering: §7 single-writer practice on the QA branch (read-only Executor, byte-copy proof) and the route to `main`; §9 contents of a bounded repair instruction (bounds by area, stop and ask at the edge, sweep for the same defect, behaviour outside the test instrument), the optional direct QA Lead routing, a field note on the repair loop, and the hold and bounded work order for customer feedback; §10 pointer to the post-certification rule. §8 pointer to the regression component (Director ruling SA-2). [IN-2026-12-24-012, -023, -044, -055, -056, -057, -074, -077, -081, IN-2026-12-24-111] |
+| 1.1 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: The module mechanics reference is now ABM_PLAYBOOK (§4–§15 and Appendix A) in the header, §1 and §6; §12 gains one pointer sentence to the Factory-wide one-shot rule; the fourth workflow reference renamed. BIM is retired. |
