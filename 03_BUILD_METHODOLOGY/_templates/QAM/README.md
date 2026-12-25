@@ -62,7 +62,7 @@ Instantiate the set with the module ZIP and resolve, in the files named:
 6. **Completion duties and handoff destinations.** Tell the Engineer exactly which fields of `QAM_MANIFEST.md` and `HANDOFFS/ENGINEERING_HANDOFF.md` are theirs — `QAM_ENTRY.md` §7.
 7. **Governing snapshot.** Versioned local snapshot of the governing bodies with source, version and hash, or an explicitly approved accessible source — `GOVERNING/README.md`.
 8. **Entry validation.** Both entry files route to `QAM_ENTRY.md`; the parent module's entry files route Engineering to the implementation assignment and QA to `QAM/`; discovery validated in each supported runtime, with the one-line fallback recorded — `CLAUDE.md`, `AGENTS.md`, `PARENT_ENTRY_ROUTING.md` (§6).
-9. **Module-type adaptation.** The §16 inputs for the module type (RRM, FFM, BIM, FIX/FEAT; TRM only once the Factory defines it) — `QAM_RISK_REQUIREMENTS.md` §2.
+9. **Module-type adaptation.** The §16 inputs for the module type (ABM/APBM, RRM, FFM, FIX/FEAT; TRM only once the Factory defines it) — `QAM_RISK_REQUIREMENTS.md` §2.
 
 The Architect does not write Q1 findings, the test plan, the approval, Q2 results, dispositions or the certificate.
 

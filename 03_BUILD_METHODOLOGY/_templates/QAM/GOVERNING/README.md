@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | QAM_PLAYBOOK | packaging and execution process | `<<GOVERNING/QAM_PLAYBOOK.md or approved source>>` | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` |
 | QA_PLAYBOOK | evidence discipline, finding severity, gate verdicts, independence | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` |
-| Module-type playbook (`<<BIM / FFM / FIX / FEAT / RRM>>_PLAYBOOK`) | module lifecycle and acceptance interface | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` |
+| Module-type playbook (`<<ABM / APBM / FFM / FIX / FEAT / RRM>>_PLAYBOOK`) | module lifecycle and acceptance interface | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` |
 | Project policies (credential policy, cleanup policy, Git policy) | local rules | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` |
 | Frozen contract and ruling lane | grading authority (module-relative link; not duplicated here) | `<<../ACCEPTANCE_SPEC.md>>` | `<<…>>` | `<<…>>` | `<<…>>` | `<<…>>` |
 

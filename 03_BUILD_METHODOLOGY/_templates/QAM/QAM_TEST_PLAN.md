@@ -10,6 +10,7 @@
 | Candidate the plan binds to | `<<CANDIDATE_SHA>>` (from recon §1) |
 | Target / environment identity | `<<…>>` |
 | Amendment record | §8 (exact edits the QA Lead supplied; diff preserved) |
+| One-shot design (mandatory) | This plan is written so that Q2 runs in one shot: every prerequisite is settled in Q1, the tests are in an order that needs no permission between groups, and a failed check is recorded while the remaining safe checks continue. The QA Lead confirms this in `QAM_APPROVAL.md` §2 |
 
 ## 1. Scope and applicability
 

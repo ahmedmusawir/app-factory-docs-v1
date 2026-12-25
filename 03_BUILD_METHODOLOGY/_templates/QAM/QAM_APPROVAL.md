@@ -24,6 +24,7 @@ Each issuer uses its own prefix: QA Lead plan amendments `QL-n`; Director ruling
 | Product candidate (full SHA) | NOT RECORDED |
 | Plan identity: `QAM_TEST_PLAN.md` SHA-256 after amendments | NOT RECORDED |
 | Regression plan identity: `REGRESSION/REGRESSION_PLAN.md` SHA-256 after amendments | NOT RECORDED |
+| Plan designed for one-shot Q2 execution, confirmed by the QA Lead (playbook §1, Mandatory rule) | NOT RECORDED |
 | Contract identity (spec version/hash) and rulings in force | NOT RECORDED |
 | Environment / target identity | NOT RECORDED |
 | Limitations accepted at approval | NOT RECORDED |

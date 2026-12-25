@@ -25,7 +25,7 @@
 | SR-4 | Browser coverage is stated as role × route/workflow × data/filter state × viewport × theme, with reductions explained; rendered behavior, effective theme, keyboard/focus, errors, loading/stale/rejection states and access denials are checked; screenshots supplement assertions | §12 | modules with UI |
 | SR-5 | Credentials: declared ignored file only; no `NEXT_PUBLIC_*` reuse for QA passwords; file proved ignored AND untracked; schema validated without emitting values; values never in build/server env, commands, logs, exceptions, screenshots, traces, JSON or ZIPs; a service-role key never substitutes for proving a user's login | §12 | modules with auth |
 | SR-6 | Privacy scanners validated with synthetic leak fixtures and clean controls; raw authenticated traces treated as sensitive; only approved sanitized evidence retained | §12 | all with browser/API traces |
-| SR-7 | Side effects: backend, commerce and agent tests may mutate state or trigger cost; permitted effects and test targets are declared before execution | §12 | BIM / FEAT / FIX touching backends |
+| SR-7 | Side effects: backend, commerce and agent tests may mutate state or trigger cost; permitted effects and test targets are declared before execution | §12 | ABM / APBM / FEAT / FIX touching backends |
 | SR-8 | Instruments: a helper that cannot fail is not an instrument; attack at least one deliberately; never weaken assertions, add hidden retries, skip tests or change product code to obtain green | §10 | all |
 | SR-9 | Result labels are observations (PASS / FAIL / BLOCKED / NOT RUN / ADJUDICATE); an unresolved discrepancy never becomes PASS by relabeling | §11 | all |
 | SR-10 | Human checks are declared beforehand, grouped near the end where independent, and counted; never fake an unattended run | §10 | all |
@@ -45,10 +45,9 @@
 |---|---|
 | RRM | finding/disposition-to-AC mapping; exact rework boundary; removed behavior and preserved paths |
 | FFM | canonical design/data contracts; frontend states; responsive/keyboard/access behavior; real auth/integrations where present |
-| BIM | actual service/schema/API contracts; environment parity; auth/RLS/tenant negatives; data fixtures; allowed writes; rollback; regression |
 | FIX / FEAT | original failure/feature contract; changed behavior; nearest regressions |
 | TRM | not yet defined in the Factory DocSet; when defined, it instantiates QAM like every other type with its explicit definition and contracts (no profile is assumed from the acronym) |
-| other tracks (ABM / APBM) | instantiate QAM under their own track's rules; their methodology is not Factory DocSet doctrine |
+| ABM / APBM | the frozen acceptance contract and protected boundaries; for backend integration work: actual service/schema/API contracts; environment parity; auth/RLS/tenant negatives; data fixtures; allowed writes; rollback; regression; for an APBM phase: the phase boundary, the seams to earlier phases and their regression |
 
 ### Browser coverage inputs (if UI)
 
