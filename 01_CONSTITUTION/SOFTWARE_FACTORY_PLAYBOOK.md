@@ -1,6 +1,6 @@
 # SOFTWARE FACTORY PLAYBOOK
 
-> **Version:** 1.5 · **Date:** 2026-12-24 · **Status:** Active
+> **Version:** 1.5 · **Date:** 2026-12-25 · **Status:** Active
 > **Tier:** 1 — Constitution · **Pairs with:** APP_FACTORY_BLUEPRINT, DESIGNER_PLAYBOOK, TESTING_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK
 
 > **Stark Industries Software Factory**
@@ -42,7 +42,7 @@ Schema-first, approved specifications, incremental verification and recorded cha
 
 ---
 
-Revised workflow documents and stick diagrams: [FFM creation](../03_BUILD_METHODOLOGY/_workflows/FFM_CREATION.md), [FFM execution and post-FFM review](../03_BUILD_METHODOLOGY/_workflows/FFM_EXECUTION.md), [deployment](../03_BUILD_METHODOLOGY/_workflows/FFM_DEPLOYMENT.md), [BIM and Engine 2](../03_BUILD_METHODOLOGY/_workflows/BIM_WORKFLOW.md). They supersede the historical August pictures when verified and published; originals are retained.
+Revised workflow documents and stick diagrams: [FFM creation](../03_BUILD_METHODOLOGY/_workflows/FFM_CREATION.md), [FFM execution and post-FFM review](../03_BUILD_METHODOLOGY/_workflows/FFM_EXECUTION.md), [deployment](../03_BUILD_METHODOLOGY/_workflows/FFM_DEPLOYMENT.md), [ABM/APBM and Engine 2](../03_BUILD_METHODOLOGY/_workflows/ABM_APBM_WORKFLOW.md). They supersede the historical August pictures when verified and published; originals are retained.
 
 ## 1.5 Doctrine Pairing Principle — Playbooks Paired With Worked Examples
 
@@ -188,11 +188,11 @@ The factory uses one canonical project-phase map: the **APP_FACTORY_BLUEPRINT li
 
 ---
 
-## 2.5 Module Identity & QA Handoff  *(Factory-wide — governs BIM, FIX, FEAT, and all future module types)*
+## 2.5 Module Identity & QA Handoff  *(Factory-wide — governs ABM, APBM, FIX, FEAT, RRM and all future module types)*
 
 ### Module Identity
 
-**Canonical ID format: `<TYPE>-<NNN>-<APP-SLUG>`** — e.g., `BIM-006-ADK-HARNESS`, `FIX-004-CYBER-PHARMA`, `FEAT-002-ADK-HARNESS`.
+**Canonical ID format: `<TYPE>-<NNN>-<APP-SLUG>`** — e.g., `ABM-001-EXAMPLE-APP`, `FIX-004-CYBER-PHARMA`, `FEAT-002-ADK-HARNESS`.
 
 1. The slug comes from the application's canonical identity in its project brief / APP_BRIEF. *(A central `APP_REGISTRY.md` is a proposed future addition, pending separate Operator approval; until it exists, no document may cite it as a source of truth.)*
 2. The ID appears on: the module folder name, every document header inside it, the `ACCEPTANCE_SPEC.md`, QA references, retrospectives, changelog entries, and cross-document links.
@@ -212,6 +212,10 @@ The factory uses one canonical project-phase map: the **APP_FACTORY_BLUEPRINT li
 Agreement between AI seats does not establish business-domain correctness; technical closure and business validation are separate statuses (full rule: `QA_PLAYBOOK.md` §11).
 
 Every newly authored module includes a complete, module-specific `QAM/` prepared by the Architect from `03_BUILD_METHODOLOGY/_templates/QAM/`. QA Lead owns the reusable playbook and standing requirements. Engineer fills factual engineering records and handoff; QA Executor performs independent Q1 recon and test planning; QA Lead approves the plan; Director releases execution; QA Executor performs Q2 and authorized retest; QA Lead adjudicates and certifies. `QAM_PLAYBOOK.md` owns this packaging and sequence. Existing modules already in flight retain their recorded sequence until an attributable amendment.
+
+**Module types (Director rulings of 2026-12-25).** ABM (Application Build Module: one bounded application or tool outcome, `ABM_PLAYBOOK.md`), APBM (Application Phase Build Module: one bounded phase of a planned application campaign, `APBM_PLAYBOOK.md`) and QAM (`QAM_PLAYBOOK.md`) are adopted components of the mainstream App Factory, not experimental methods. The defined module types are ABM, APBM, FFM, FIX, FEAT and RRM. BIM is retired as an active methodology: backend integration work is authored as an ABM, or as an APBM phase, or as another approved module type where one fits. Closed BIM modules, their evidence, their records and their names stand as history (item 5 above), and the last BIM playbook is preserved in `_ARCHIVE/`. The 10x Lab is reserved for new experimental methodologies and research.
+
+**One-shot execution is mandatory (Director ruling of 2026-12-25).** Engineering of an ABM or of an APBM phase is released once and executed continuously, through all approved stages, the self-verification and the factual QAM handoff. Independent QA is two shots, Q1 and Q2, each executed in one shot. A stop is made only for an authorized stop condition. The authoritative rules are `ABM_PLAYBOOK.md` › Mandatory rule and `QAM_PLAYBOOK.md` › Mandatory rule. Every Architect who authors an ABM or an APBM states the one-shot instruction in the module's entry files, and every QA Lead who approves Q2 confirms that the plan is designed for one-shot execution.
 
 The Director commits and pushes the completed engineering candidate on the numbered product branch, then creates `qa/<module-branch>` at that exact commit. Engineer performs approved repairs and QA Executor independently tests on that same QA branch, with separate writable lanes and one active writer during repair or measurement. The QA branch continues to final integration; do not transfer work back or abandon it as the normal workflow. After the QA Lead’s verdict and required cleanup, the Architect issues closeout instructions, Engineer performs bounded closeout, and the Director performs final commits, merge and push. Preserve product, execution, evidence and closeout identities separately.
 
@@ -944,6 +948,7 @@ The Stark Software Factory Playbook ensures:
 
 | Version | Date | Changes |
 |---|---|---|
+| 1.5 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: §2.5: module types stated (ABM, APBM and QAM adopted into the mainstream Factory; BIM retired; the 10x Lab reserved for new research) and one-shot execution stated as mandatory, with pointers to the owning rules; the §2.5 heading and its example ID no longer name BIM; the fourth workflow reference renamed. |
 | 1.5 | 2026-12-24 | Factory DocSet sync (run SYNC_2026-12-24_cyber-pharma-field-learnings): §2.5 gains one lab per module as the default operating practice, with a definition of "lab" and Director discretion, and a one-sentence pointer that agreement between AI seats does not establish business-domain correctness (full rule in QA_PLAYBOOK §11); §2 "Phase Vocabulary" gains a one-sentence note that prototypes precede the phase that consumes them and are not modules (full method in PROTOTYPING_PLAYBOOK). No existing text changed; no item or section renumbered. IDs: IN-2026-12-24-026 (D-20), IN-2026-12-24-084 (PDC-01; Operator ruling K-02), IN-2026-12-24-106 (PDC-23) |
 | 1.4 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-001, FC-002, FC-005, FC-006, FC-007, FC-009, FC-021, FC-033, FC-036, FC-063, FC-066, MC-01, MC-05, MC-06, MC-07, RUL-01, RUL-05, RUL-07, RUL-08, RUL-09, RUL-11, RUL-12, RUL-14, W01, W23 |
 | 1.3 | 2026-08-10 | Added §2.5 "Module Identity & QA Handoff" Factory-wide section (app-suffixed module IDs; mandatory ACCEPTANCE_SPEC contract; QA verdict ownership + Operator final authority; AC* numbering decision). Promoted from the ADK Harness field campaign via R1/R2 QA review and finalization pass. |
