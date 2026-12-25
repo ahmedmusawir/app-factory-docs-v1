@@ -1,6 +1,6 @@
 # 🏭 APP FACTORY BLUEPRINT
 
-> **Version:** 2.2 · **Date:** 2026-10-18 · **Status:** Active
+> **Version:** 2.3 · **Date:** 2026-12-25 · **Status:** Active
 > **Tier:** 1 — Constitution · **Pairs with:** SOFTWARE_FACTORY_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK, FFM_PLAYBOOK, ARCHITECT_PLAYBOOK, DESIGNER_PLAYBOOK, ENGINEER_PLAYBOOK, RECON_QUESTIONNAIRE
 
 > *The Stark Protocol — the factory constitution: who does what, in what order, with human approval gates.*
@@ -31,7 +31,7 @@ Phase 5 — Deployment: authorized operator deploys only within existing context
 
 Engine and review vocabulary: `SOFTWARE_FACTORY_PLAYBOOK.md` §2, “Phase Vocabulary — One Canonical Map”. Deployment requirements: `DEPLOYMENT_PLAYBOOK.md`; Gate D: `QA_PLAYBOOK.md` §13.
 
-Revised workflow documents and stick diagrams: [FFM creation](../03_BUILD_METHODOLOGY/_workflows/FFM_CREATION.md), [FFM execution and post-FFM review](../03_BUILD_METHODOLOGY/_workflows/FFM_EXECUTION.md), [deployment](../03_BUILD_METHODOLOGY/_workflows/FFM_DEPLOYMENT.md), [BIM and Engine 2](../03_BUILD_METHODOLOGY/_workflows/BIM_WORKFLOW.md). They supersede the historical August pictures when verified and published; originals are retained.
+Revised workflow documents and stick diagrams: [FFM creation](../03_BUILD_METHODOLOGY/_workflows/FFM_CREATION.md), [FFM execution and post-FFM review](../03_BUILD_METHODOLOGY/_workflows/FFM_EXECUTION.md), [deployment](../03_BUILD_METHODOLOGY/_workflows/FFM_DEPLOYMENT.md), [ABM/APBM and Engine 2](../03_BUILD_METHODOLOGY/_workflows/ABM_APBM_WORKFLOW.md). They supersede the historical August pictures when verified and published; originals are retained.
 
 ## 🔀 WHICH PIPELINE AM I IN?
 
@@ -137,6 +137,8 @@ Phase 5 — Deployment: authorized operator deploys only within existing context
 
 Engine and review vocabulary: `SOFTWARE_FACTORY_PLAYBOOK.md` §2, “Phase Vocabulary — One Canonical Map”. Deployment requirements: `DEPLOYMENT_PLAYBOOK.md`; Gate D: `QA_PLAYBOOK.md` §13.
 
+**One-shot execution is mandatory.** In Phase 4 the Engineer executes the released ABM, or the released APBM phase, in one shot, and QA runs in two shots, Q1 and Q2, each in one shot: `ABM_PLAYBOOK.md` › Mandatory rule and `QAM_PLAYBOOK.md` › Mandatory rule. Module types, the adoption of ABM, APBM and QAM, and the retirement of BIM: `SOFTWARE_FACTORY_PLAYBOOK.md` §2.5.
+
 ## 📋 ENGINEERING PACKAGE: APPROVED CONTRACT ARTIFACTS
 
 The Architect assembles the approved contract artifacts below for the Engineer to implement. DATA_CONTRACT is authored before Design; FILE_TREE is optional when implementation structure and boundaries are otherwise explicit.
@@ -227,3 +229,4 @@ The Architect may include a structure view when useful. The approved package mus
 | 2.0 | 9 Jun 2026 | **Stitch retired.** Pipeline diagram, doc structure, and Phase 2 workflow rebuilt around token-driven HTML → Playwright PNG. Designer deliverables corrected (token file primary; `_design/` HTML+PNG; UI_SPEC; component manifest). `STITCH_PROMPTS/` folder replaced by `_design/`. Stale vendor parentheticals dropped from the diagram (agents shown role-only). Engineer tool labeled Claudy (Claude Code). Pepper's Rig example retained as illustration. |
 | 2.1 | 7 Jul 2026 | **Wave 1 (audit sync).** Standard header block adopted, version/date moved to top (F-018). Title "AI App Factory" → "App Factory" (F-008). Phase 0 — Recon added to the lifecycle + workflow diagram: Engineer ground-truths per RECON_QUESTIONNAIRE / stark-recon, Architect consumes the Recon Report (F-003). "Which Pipeline Am I In?" router promoted from FFM_PLAYBOOK §4 — Conversion vs Greenfield, ownership split: HANDOFF_PACKAGE_PLAYBOOK = conversion detail, agent playbooks = greenfield detail (F-030). Per-pipeline DATA_CONTRACT ownership stated (F-029). Karpathy Protocol pointer placeholder reserved (D-011). Cross-references canonical-name only (F-011). |
 | 2.2 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-004, FC-008, FC-017, FC-027, MC-04, MC-06, MC-07, RUL-01, RUL-05, RUL-07, RUL-09, RUL-10, RUL-12, RUL-14 |
+| 2.3 | 2026-12-25 | Director rulings of 2026-12-25 (DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings`, AMENDED-v3): one pointer paragraph below the full workflow — one-shot execution is mandatory, with the owning rules in ABM_PLAYBOOK and QAM_PLAYBOOK; the fourth workflow reference is renamed for ABM and APBM, because BIM is retired. |
