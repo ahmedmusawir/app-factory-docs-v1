@@ -4,9 +4,9 @@
 
 **Active run:** `SYNC_2026-12-24_cyber-pharma-field-learnings` — December 2026, Cyber Pharma Field Learnings. Seat: Claudy (Sync Engineer). Machine: Windows clone at `C:\_MY_PROJECTS\app-factory-docs-v1`.
 
-Last action: Gate Q cycle 1 (2026-12-25) found QA-F01, QA-F02 and QA-F03 at `6ac461d`. The Director approved AMENDED-v2; three repair commits made; REPAIR_CONTENT_SHA `f67cb3959eca1e278a25f2255776489752832e06`; records committed; then one push of `docs/sync-cyber-pharma-field-learnings-2026-12-24`. If origin's branch is still at `6ac461d`, the repair push did not happen: check first. CONTENT_SHA stays `796c218f43a8fb50e386dfcd2cf77903a52d89f5`.
-Pending: the QA Executor's cycle 2 retest, then the QA Lead's Gate Q verdict. The Engineer makes no commits while QA runs.
-Next step: The Director sends Cody the cycle 2 start. After a PASS: the Director's pull request and merge, then the closing sweep on `chore/sync-closeout-…`, and the Engineer's lessons-learned write-up for Jarvis. Do not run `QA_LEAD/QA_EXECUTOR_INSTRUCTIONS.md` or the checker from the Engineer seat. Route LARGE.
+Last action: The Director's eight rulings of 2026-12-25 (ABM, APBM and QAM adopted; BIM retired; 10x Lab reset; mandatory one-shot engineering and two-shot QAM) were drafted as AMENDED-v3, approved at 13:40, and landed in one shot: approval record `26f2384`, then 20 content commits ending at V3_CONTENT_SHA `32481f486efd406113d0e69eeede1d14c8868a81`, then a records commit, then one push of `docs/sync-cyber-pharma-field-learnings-2026-12-24`. If origin's branch is still at `a42fe06`, the push did not happen: check first. Earlier identities stay as history: CONTENT_SHA `796c218`, REPAIR_CONTENT_SHA `f67cb39`.
+Pending: the QA Lead's updated acceptance package, the QA Executor's final cycle on V3_CONTENT_SHA, then the Gate Q verdict. The Engineer makes no commits while QA runs.
+Next step: The Director sends Cody the final cycle start. After a PASS: the Director's pull request and merge, then the closing sweep on `chore/sync-closeout-…` (the QA Lead's updated package is committed there), and the Engineer's lessons-learned write-up for Jarvis. Do not run `QA_LEAD/QA_EXECUTOR_INSTRUCTIONS.md` or the checker from the Engineer seat. Route LARGE.
 
 - **BASE_SHA (approved):** `bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a` (`main` = `origin/main` on 2026-12-24).
 - **Expected dirty set now:** only the ten untracked cargo files in `_INBOX/`; they leave at the closing sweep.

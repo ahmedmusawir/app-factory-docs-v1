@@ -10,7 +10,7 @@
 | Branch | `docs/sync-cyber-pharma-field-learnings-2026-12-24` (local; not pushed when this was written) |
 | BASE_SHA | `bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a` |
 | **CONTENT_SHA** | `796c218f43a8fb50e386dfcd2cf77903a52d89f5` |
-| Approved artifacts | `UPDATE_MAP.md` revision 3, APPROVED (Gate 2, 2026-12-24 17:39) + `UPDATE_MAP_AMENDED-v1.md`, APPROVED (2026-12-24 19:09) + `UPDATE_MAP_AMENDED-v2.md`, APPROVED (2026-12-25 11:37, the Gate Q cycle 1 repair, section 7); `DOCSET_SYNC_ACCEPTANCE_SPEC.md`, APPROVED (Gate 3, 2026-12-24 18:10). Times are Asia/Dhaka |
+| Approved artifacts | `UPDATE_MAP.md` revision 3, APPROVED (Gate 2, 2026-12-24 17:39) + `UPDATE_MAP_AMENDED-v1.md`, APPROVED (2026-12-24 19:09) + `UPDATE_MAP_AMENDED-v2.md`, APPROVED (2026-12-25 11:37, the Gate Q cycle 1 repair, section 7) + `UPDATE_MAP_AMENDED-v3.md`, APPROVED (2026-12-25 13:40, Director rulings 1 to 8, section 7); `DOCSET_SYNC_ACCEPTANCE_SPEC.md`, APPROVED (Gate 3, 2026-12-24 18:10). Times are Asia/Dhaka |
 | Intake snapshot | `_AUDIT/SYNC_2026-12-24_cyber-pharma-field-learnings/INTAKE_SNAPSHOT/` — ten files, committed in `21b8a05` with the received bytes; not changed since |
 | Path | LARGE |
 
@@ -244,6 +244,38 @@ Records around the repair, none of them canonical:
 - `4e338a2`, before the repair commits: the approval in `UPDATE_MAP_AMENDED-v2.md`, its one entry in map section O directly below the AMENDED-v1 entry, and `AMENDED-v2_IDENTITY.md` with the new SHA-256 values.
 - After REPAIR_CONTENT_SHA: the `QA_LEAD` folder replaced with the QA Lead's version 3, from `SYNC_2026-12-24_GATE_Q_CYCLE2_QA_LEAD_a01.zip`, SHA-256 `cb0e040ce136f1241fbe0d6bb358cf590a779a774a6b4e22ef9a945856ec875d`. Six files installed unchanged. The ZIP also held a compiled file, `__pycache__/gate_q_check.cpython-313.pyc`, not listed in its `SHA256SUMS.txt`; the Director ruled on 2026-12-25 that it stays out of the repository.
 - CONTENT_SHA in section 0 is unchanged. For cycle 2 the QA Executor uses REPAIR_CONTENT_SHA, as the QA Lead's instructions say.
+
+### AMENDED-v3 — Director rulings 1 to 8 of 2026-12-25
+
+| Field | Value |
+|---|---|
+| **V3_CONTENT_SHA** | `32481f486efd406113d0e69eeede1d14c8868a81` |
+| Built on | `a42fe0614636fc36edca09069982bb07231cca38`, the pushed tip of repair cycle 1 |
+| Approved artifact | `UPDATE_MAP_AMENDED-v3.md`, approved by the Director on 2026-12-25 at 13:40 Asia/Dhaka, as drafted; SHA-256 values in `AMENDED-v3_IDENTITY.md` |
+| Commits | `26f2384` approval record (run records only); then 20 commits, `98b3b9e` to `32481f4`, each with "AMENDED-v3" in its subject and each made after the four lints passed. The list, with the files of each commit, is in `AMENDED-v3_LANDING_LOG.txt` |
+| Pushed at | 2026-12-25, about 13:48 Asia/Dhaka, directly after the commit that holds this section |
+
+Files, between `a42fe06` and V3_CONTENT_SHA, outside the run folder:
+
+- **Moved, byte for byte (5):** `10x Lab/ABM_PLAYBOOK_v1_0.md` and `10x Lab/APBM_PLAYBOOK_v1_0.md` to `_ARCHIVE/` under the same names; `03_BUILD_METHODOLOGY/BIM_PLAYBOOK.md` to `_ARCHIVE/BIM_PLAYBOOK_v1_1.md`; `03_BUILD_METHODOLOGY/_workflows/BIM_WORKFLOW.md` to `_ARCHIVE/BIM_WORKFLOW_v1_0.md`; `03_BUILD_METHODOLOGY/_assets/workflows/BIM_WORKFLOW.svg` to `_ARCHIVE/BIM_WORKFLOW_v1_0.svg`.
+- **Archive copies of outgoing versions (5):** `_ARCHIVE/FEAT_PLAYBOOK_v1_1.md`, `_ARCHIVE/BUG_FIX_PLAYBOOK_v1_1.md`, `_ARCHIVE/FFM_PLAYBOOK_v1_3.md`, `_ARCHIVE/APP_FACTORY_BLUEPRINT_v2_2.md`, `_ARCHIVE/RECON_QUESTIONNAIRE_v0_6.md`.
+- **New (5):** `03_BUILD_METHODOLOGY/ABM_PLAYBOOK.md`, `03_BUILD_METHODOLOGY/APBM_PLAYBOOK.md`, `03_BUILD_METHODOLOGY/_workflows/ABM_APBM_WORKFLOW.md`, `03_BUILD_METHODOLOGY/_assets/workflows/ABM_APBM_WORKFLOW.svg`, `10x Lab/.gitkeep`.
+- **Changed (25):** `01_CONSTITUTION/SOFTWARE_FACTORY_PLAYBOOK.md`, `01_CONSTITUTION/APP_FACTORY_BLUEPRINT.md`; `02_PIPELINE_AGENTS/ARCHITECT_PLAYBOOK.md`, `ENGINEER_PLAYBOOK.md`, `RECON_QUESTIONNAIRE.md`; in `03_BUILD_METHODOLOGY/`: `QAM_PLAYBOOK.md`, `RRM_PLAYBOOK.md`, `DEPLOYMENT_PLAYBOOK.md`, `QA_PLAYBOOK.md`, `TESTING_PLAYBOOK.md`, `FEAT_PLAYBOOK.md`, `BUG_FIX_PLAYBOOK.md`, `FFM_PLAYBOOK.md`; in `03_BUILD_METHODOLOGY/_templates/QAM/`: `AGENTS.md`, `CLAUDE.md`, `GOVERNING/README.md`, `PARENT_ENTRY_ROUTING.md`, `QAM_APPROVAL.md`, `QAM_ENTRY.md`, `QAM_PREFLIGHT.md`, `QAM_RISK_REQUIREMENTS.md`, `QAM_TEST_PLAN.md`, `README.md`; `MANIFEST.md`; `CHANGELOG.md`.
+
+CHANGES: every operation and row of `UPDATE_MAP_AMENDED-v3.md`, nothing more. DIDN'T TOUCH: the sync skill, the lints, the CI workflow, `_INBOX/.gitkeep`, the `QA_LEAD` folder (left as it is on the branch, on the Director's instruction; the QA Lead's updated package reaches the QA Executor through the Director and is committed at the closing sweep), the frozen map files other than the one section O entry, and every tier file not listed above.
+
+Claims for the QA Executor to verify, none of them proof:
+
+- The tree at V3_CONTENT_SHA equals, path for path and byte for byte, the tree `TOOLS/amend_v3.py` builds from `a42fe06` and the approved data: 163 paths in the five tier folders, `10x Lab`, `_ARCHIVE`, `MANIFEST.md` and `CHANGELOG.md`.
+- The four built documents at V3_CONTENT_SHA have the same Git objects as the four files under `AMENDED-v3_PROPOSED/`, which equal the files in the draft ZIP sent to the QA Lead.
+- The five moves show as 100 percent renames; the five archive copies have the Git objects of their sources at `a42fe06`.
+- At V3_CONTENT_SHA the four lints pass across 38 live docs, and `TOOLS/manifest_scan.py` reports 36 documents with all derived fields equal to the scan.
+- `10x Lab` holds only `.gitkeep`. No commit carries a Co-Authored-By line. No subject holds a long dash.
+- Between the approval record `26f2384` and V3_CONTENT_SHA, no path outside the tier folders, `10x Lab`, `_ARCHIVE`, `MANIFEST.md` and `CHANGELOG.md` changed.
+
+One note on the commit layout: the moves commit `98b3b9e` holds all five moves and all five archive copies, as section 10 step 2 of the amendment says. The later subjects that end "archived" refer to those copies. Between `98b3b9e` and the commits that follow it, some links and the MANIFEST row for the BIM playbook point at files already moved; the lints do not check links and passed at every commit, and the state is whole again at V3_CONTENT_SHA.
+
+CONTENT_SHA in section 0 and REPAIR_CONTENT_SHA above are unchanged as history. The candidate for the final QA cycle is V3_CONTENT_SHA.
 
 ## 8. Gate 4 record
 
