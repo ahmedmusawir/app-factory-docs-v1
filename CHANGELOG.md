@@ -94,6 +94,7 @@
 | 2026-12-25 | QAM_PLAYBOOK v1.1 (amended) | §1 new subsection: two shots, each executed in one shot — what Q1 settles, Q2 in one shot, the QA Lead's one-shot confirmation, conditional repair and retest, the one continuing QA branch, Git authority. ABM and APBM named as mainstream module types; the BIM row folded into theirs. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | SOFTWARE_FACTORY_PLAYBOOK v1.5 (amended) | §2.5: module types stated — ABM, APBM and QAM adopted, BIM retired, the 10x Lab reserved for new research; one-shot execution stated as mandatory, with pointers. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | APP_FACTORY_BLUEPRINT v2.3 | One pointer paragraph on mandatory one-shot execution below the full workflow; fourth workflow reference renamed (previous version archived) | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
+| 2026-12-25 | ARCHITECT_PLAYBOOK v2.4 (amended) | §1: the Architect writes the one-shot instruction into every ABM and APBM module; backend integration work is an ABM or an APBM phase. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | 10x Lab reset | Emptied except `.gitkeep`: the two graduated playbooks moved to `_ARCHIVE/` as received, and their canonical versions live in `03_BUILD_METHODOLOGY/`. Reserved for new experimental methodologies and research | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 
 ---

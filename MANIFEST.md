@@ -25,7 +25,7 @@ Identify governing snapshots by canonical document name, header version and Hub 
 
 | Canonical Name | Version | Date | Status | Purpose | Pairs With → |
 |---|---|---|---|---|---|
-| ARCHITECT_PLAYBOOK | 2.4 | 2026-12-24 | Active | How to BE the Architect: recon mode, app-type router, approval flow, anti-patterns | APP_FACTORY_BLUEPRINT, ARCHITECT_QUESTIONNAIRE, DESIGNER_PLAYBOOK, RECON_QUESTIONNAIRE |
+| ARCHITECT_PLAYBOOK | 2.4 | 2026-12-25 | Active | How to BE the Architect: recon mode, app-type router, approval flow, anti-patterns | APP_FACTORY_BLUEPRINT, ARCHITECT_QUESTIONNAIRE, DESIGNER_PLAYBOOK, RECON_QUESTIONNAIRE |
 | ARCHITECT_QUESTIONNAIRE | 2.3 | 2026-10-18 | Active | The ignition instrument (single source): 12-Q core + optional Phase 4 + APP_BRIEF template | APP_FACTORY_BLUEPRINT, ARCHITECT_PLAYBOOK, RECON_QUESTIONNAIRE |
 | DESIGNER_PLAYBOOK | 2.2 | 2026-10-18 | Active | How to BE the Designer: token-driven HTML + Playwright, Canonical Page Method, deliverables | ARCHITECT_PLAYBOOK, COMPONENT_REGISTRY, ENGINEER_PLAYBOOK, GLOBAL_DESIGN_SYSTEM_HANDBOOK, THEME_LIBRARY, THEMING_MANUAL |
 | ENGINEER_PLAYBOOK | 1.4 | 2026-12-24 | Active | How to BE the Engineer: recon executor (Phase 0), Kit Track + Pipeline Track, Karpathy Protocol home | APP_FACTORY_BLUEPRINT, DESIGNER_PLAYBOOK, FFM_PLAYBOOK, FRONTEND_BUILD_PHASE_PLAYBOOK, FRONTEND_FIRST_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK, RECON_QUESTIONNAIRE, STARTER_KIT_HANDBOOK, TESTING_PLAYBOOK |

@@ -1,6 +1,6 @@
 # ARCHITECT AGENT PLAYBOOK
 
-> **Version:** 2.4 · **Date:** 2026-12-24 · **Status:** Active
+> **Version:** 2.4 · **Date:** 2026-12-25 · **Status:** Active
 > **Tier:** 2 — Pipeline Agents · **Pairs with:** ARCHITECT_QUESTIONNAIRE, RECON_QUESTIONNAIRE, DESIGNER_PLAYBOOK, APP_FACTORY_BLUEPRINT
 
 > **App Factory — Stark Industries**  
@@ -60,6 +60,8 @@ When a build decision rests on an unanswered question, the Architect runs a boun
 When a Director decision gates part of the work, the Architect asks once, with the options, a recommendation, what each option costs and what proceeds meanwhile (`QA_PLAYBOOK.md` §4).
 
 A module contract names the existing functionality that must be preserved, so the module's regression plan can map it (`QAM_PLAYBOOK.md` §8).
+
+**One-shot execution is written into every module.** An Architect who authors an ABM or an APBM phase states the one-shot execution instruction in the module's entry files, sees that recon and the Engineer's plan resolve the reasonably discoverable blockers before release, and prepares the QAM for two shots, each run in one shot (`ABM_PLAYBOOK.md` › Mandatory rule; `APBM_PLAYBOOK.md`; `QAM_PLAYBOOK.md` › Mandatory rule). Backend integration work is authored as an ABM or an APBM phase; BIM is retired (`SOFTWARE_FACTORY_PLAYBOOK.md` §2.5).
 
 ### What the Architect Does NOT Do
 
@@ -621,6 +623,7 @@ The Architect Agent's mission is to **freeze intent before code**.
 | Version | Date | Change |
 |---|---|---|
 | 2.4 | 2026-12-24 | Factory DocSet sync (run SYNC_2026-12-24_cyber-pharma-field-learnings): §1 Core Responsibilities gains two pointer paragraphs — when the Architect runs a prototype and what the Architect owns in it (full method in PROTOTYPING_PLAYBOOK), and how a gating Director decision is asked (full rule in QA_PLAYBOOK §4). Pointers only; no existing text changed. The contract names the functionality to be preserved, for the regression plan (Director ruling SA-2). IDs: IN-2026-12-24-084 (PDC-01), IN-2026-12-24-088 (PDC-05), IN-2026-12-24-104 (PDC-21), IN-2026-12-24-019 (D-13); the index clause rests on IN-2026-12-24-103 (PDC-20), IN-2026-12-24-111 |
+| 2.4 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: §1 Core Responsibilities: one pointer paragraph — the Architect writes the one-shot execution instruction into every ABM and APBM module; backend integration work is authored as an ABM or an APBM phase. |
 | 2.3 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-004, FC-005, FC-008, FC-014, FC-017, FC-027, MC-06, RUL-01, RUL-05, RUL-09, RUL-12, W18, W23 |
 | 2.2 | 2026-07-07 | **Wave 2A (audit sync).** §3 Ignition Questionnaire + §5 APP_BRIEF template relocated to ARCHITECT_QUESTIONNAIRE as the single source — summaries + pointers remain here (F-017; FRONTEND_FIRST §14 relocation pattern; Doctrine Pairing Principle, SOFTWARE_FACTORY_PLAYBOOK §1.5). §1 pipeline diagram redrawn to the Designer v2.0 model: token file primary, HTML/PNG as QC artifacts (F-002; pattern from DESIGNER_PLAYBOOK §1). De-Stitched §2 inputs table + No-Vibe-Design step + §8 handoff package (F-002). §2 Recon Mode now cross-references RECON_QUESTIONNAIRE (the skill's instrument) and Blueprint Phase 0 (F-024). Internal version aligned to 2.2; filename/version mismatch resolves at MANIFEST rename, Wave 6 (F-016). Standard header block (F-018); canonical-name refs (F-011). |
 | 2.1 | Jun 2026 | Recon Mode added as a non-negotiable precondition (§2) — the Architect's Plan Mode. No APP_BRIEF/FFM authored without a current `stark-recon` Recon Report. Ground-Truth Verification added as the first Core Responsibility (§1), the recon clause to the Mantra, the "Authoring Against Stale Docs" anti-pattern (§9, #1), and recon as Step 0 of the checklist. Promoted from the Cyber Pharma v1 Phase 1 run (six handbook bugs caught a posteriori; Recon Mode catches them a priori). |
