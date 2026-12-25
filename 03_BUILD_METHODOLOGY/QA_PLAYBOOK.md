@@ -1,11 +1,11 @@
 # QA PLAYBOOK
 
-> **Version:** 1.3 · **Date:** 2026-12-24 · **Status:** Active — field-tested (ADK Harness BIM/FIX verification)
+> **Version:** 1.3 · **Date:** 2026-12-25 · **Status:** Active — field-tested (ADK Harness BIM/FIX verification)
 > **Tier:** 3 — Build Methodology  
 > **Pairs with:** `BUG_FIX_PLAYBOOK.md`, `TESTING_PLAYBOOK.md`, `SOFTWARE_FACTORY_PLAYBOOK.md`, `ENGINEER_PLAYBOOK.md`, `FFM_PLAYBOOK.md`, `RECON_QUESTIONNAIRE.md`  
 > **Owner:** Stark Industries App Factory  
 > **QA Lead:** App Factory QA Lead  
-> **Purpose:** Define how the App Factory independently verifies BIM, FIX, FEAT, FFM, prototype, deployment, and release work before it is trusted.
+> **Purpose:** Define how the App Factory independently verifies ABM, APBM, FIX, FEAT, FFM, prototype, deployment, and release work before it is trusted.
 
 ---
 
@@ -242,7 +242,7 @@ Approved project briefs govern scope; governing documents control their respecti
 
 # 6. The Engineer Handoff Is a Claim Package
 
-Every BIM, FIX, FEAT, FFM, prototype promotion, or release should hand QA a completion package.
+Every ABM, APBM, FIX, FEAT, FFM, prototype promotion, or release should hand QA a completion package.
 
 At minimum:
 
@@ -1181,11 +1181,13 @@ Not merely larger.
 
 Every module's QAM carries a dedicated regression component — a plan, a coverage matrix and results (`QAM_PLAYBOOK.md` §8). The application owns its durable automated tests. The QAM owns the regression plan, coverage mapping, execution evidence and certification disposition. An empty regression matrix is not evidence of successful regression testing. A new project with no existing suite must still document its baseline and applicable coverage. New unresolved regressions affecting required behavior block certification.
 
+**Two shots, each in one shot.** A module's QA runs as Q1 (recon and test planning) and Q2 (execution), each executed continuously. A failed criterion is a finding to record while every remaining safe check continues; only the eight stop types interrupt; and the QA Lead who approves Q2 confirms that the plan is designed for one-shot execution (`QAM_PLAYBOOK.md` › Mandatory rule).
+
 ---
 
 # 20. QA Deliverables
 
-Every meaningful BIM, FIX, FEAT, or release should produce or reference:
+Every meaningful ABM, APBM, FIX, FEAT, or release should produce or reference:
 
 1. The module’s mandatory `ACCEPTANCE_SPEC.md`,
 2. Engineer completion report,
@@ -1363,9 +1365,9 @@ For a FIX, "the tests are green" is weaker evidence than:
 
 ---
 
-# 24. BIM / FEAT Verification Protocol
+# 24. ABM / APBM / FEAT Verification Protocol
 
-For BIM and FEAT work:
+For ABM, APBM and FEAT work:
 
 1. verify acceptance contract,
 2. verify required environment setup,
@@ -1810,6 +1812,7 @@ That is the reason the QA seat exists.
 | 1.1 | 2026-08-10 | AC* numbering synchronized with the Factory Module Identity & QA Handoff doctrine; legacy gate-ID citations labeled. |
 | 1.2 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-005, FC-025, RUL-03, RUL-12, W14, W15, W16 |
 | 1.3 | 2026-12-24 | Factory DocSet sync `SYNC_2026-12-24_cyber-pharma-field-learnings` (Director approval at Gate 2): field lessons from the first module and prototype runs on a production project. §4 a gating decision is asked once, with a recommendation; §8 evidence layers and faithful stand-ins; §11 technical closure is not business validation, and prototype dispositions are a separate set; §13 pointer to the deployment bundle and deployed-verification plan; §15 pointer to the prepared Director session; §29 secrets carried in link addresses, and the release gate for a real source file; §19 the regression component of every QAM (Director ruling SA-2). IDs: IN-2026-12-24-016, -017, -019, -048, -072, -082, -084, -094, -099, -106, -111 |
+| 1.3 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: ABM and APBM named in place of the retired BIM in the Purpose line, §5, §19 and the title and first line of §24 (number unchanged); §19 gains one pointer paragraph on two-shot QA executed in one shot. |
 
 ---
 
