@@ -1,7 +1,7 @@
 # QA Executor instructions — Gate Q verification
 
-> From: Friday, QA Lead. To: Cody, QA Executor. Run `SYNC_2026-12-24_cyber-pharma-field-learnings`, version 2, 2026-12-25, against map revision 3, AMENDED-v1 and BASE `bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a`.
-> **Not to be run yet.** Start only after the Gate 4 approval record is on the branch and the branch is pushed. The Director gives you the start message in section 7.
+> From: Friday, QA Lead. To: Cody, QA Executor. Run `SYNC_2026-12-24_cyber-pharma-field-learnings`, version 3, 2026-12-25, for the cycle 2 retest, against map revision 3, AMENDED-v1, AMENDED-v2 and BASE `bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a`.
+> **Cycle 2.** Cycle 1 at `6ac461d` found QA-F01, QA-F02 and QA-F03. The Director approved AMENDED-v2 to repair them. Start only after the repair is pushed. My ruling is in `QA_LEAD/GATE_Q_CYCLE1_ADJUDICATION.md`.
 
 ## 1. Your lane
 
@@ -14,7 +14,7 @@ You prove or disprove the 55 criteria of `DOCSET_SYNC_ACCEPTANCE_SPEC.md` at one
 
 ## 2. Setup and preconditions
 
-Replace `<SHA>` with the tip you read and `<CONTENT_SHA>` with the value in `SYNC_HANDOFF.md` section 0. Commands are for Git Bash.
+Replace `<SHA>` with the tip you read. For cycle 2, `<CONTENT_SHA>` is the REPAIR_CONTENT_SHA in `SYNC_HANDOFF.md` section 7: the last repair commit. Commands are for Git Bash. In cycle 2, reuse your clone: skip the clone command and start at `git fetch origin`.
 
 ```bash
 git clone https://github.com/ahmedmusawir/app-factory-docs-v1 app-factory-docs-v1-qa
@@ -34,9 +34,9 @@ Specification identity: the checker prints the specification's SHA-256 with the 
 
 `7fb6fd3020b63999444b08706bdafbc64b3c4f6b8132062cc84193b05dbad007`
 
-Checker identity (version 2), from `git show <SHA>:_AUDIT/SYNC_2026-12-24_cyber-pharma-field-learnings/QA_LEAD/gate_q_check.py | sha256sum`:
+Checker identity (version 3), from `git show <SHA>:_AUDIT/SYNC_2026-12-24_cyber-pharma-field-learnings/QA_LEAD/gate_q_check.py | sha256sum`:
 
-`bc21d8ed29b30bf509bdad48addd6a250a60e3eeb50a044bc98c87690de031a3`
+`5c402231f99621a22ed3342b6a5037166621f77ba41dd254cc5523ede5632aac`
 
 ## 3. Mechanical pass
 
@@ -93,7 +93,13 @@ After the criteria, spend one short pass on places that restate a changed rule: 
 4. Your recommendation in the five-word vocabulary, and the exact `QA_START_SHA` tested.
 5. One ZIP of those files with its SHA-256, for the Director to hand to me. Leave the files uncommitted; the Director decides who commits them.
 
-For a retest I send the repaired criteria. You always repeat sections 2 and 3 in full at the new tip, then reread every file that changed.
+**Cycle 2 scope.** Repeat sections 2 and 3 in full at the new tip. Then reread the three changed files and regrade AC22, AC33 and AC35 by tracing each case:
+
+- AC22: a walkthrough plan made from `QAM_TEST_PLAN.md` section 10 against `QAM_PLAYBOOK.md` section 10. Can the template still produce a plan the playbook forbids?
+- AC33: `PROTOTYPING_PLAYBOOK.md` section 7.3, steps 1 to 6 in order. Trace the scan program and a later analysis program separately. Can each run when it should, and must each refuse when it lacks its own authorization?
+- AC35: `QAM_PLAYBOOK.md` sections 9 and 10 with `QAM_PREFLIGHT.md`. Trace a commit-last run, an ordinary committed run, and a records-only successor.
+
+Every other criterion keeps its cycle 1 result only if the checker and lints pass at the new tip and the file it was read from did not change. Add a cycle 2 row to the cycle log, update the three rows, and set each finding to CLOSED or STILL OPEN with evidence. Return the same package as before.
 
 ## 7. Start message for the Director to paste, after the Gate 4 push
 
