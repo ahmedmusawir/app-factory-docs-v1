@@ -100,6 +100,7 @@
 | 2026-12-25 | RRM_PLAYBOOK v1.1 (amended) | Module mechanics reference is now ABM_PLAYBOOK; §12 pointer to the Factory-wide one-shot rule; workflow reference renamed. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | DEPLOYMENT_PLAYBOOK v1.1 (amended) | §3 project-module engineering rows name ABM and APBM and cite ABM_PLAYBOOK and the Director ruling in place of the retired BIM playbook; the authority rule is unchanged. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | QA_PLAYBOOK v1.3 (amended) | ABM and APBM named in place of the retired BIM, including the title of §24; §19 pointer on two-shot QA in one shot. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
+| 2026-12-25 | TESTING_PLAYBOOK v2.3 (amended) | §3.2 one pointer sentence on approved tests inside one-shot execution. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | 10x Lab reset | Emptied except `.gitkeep`: the two graduated playbooks moved to `_ARCHIVE/` as received, and their canonical versions live in `03_BUILD_METHODOLOGY/`. Reserved for new experimental methodologies and research | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 
 ---
