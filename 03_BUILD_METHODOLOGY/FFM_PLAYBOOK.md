@@ -1,6 +1,6 @@
 # FFM PLAYBOOK — Frontend-First Module Authoring Manual
 
-> **Version:** 1.3 · **Date:** 2026-10-18 · **Status:** Active
+> **Version:** 1.4 · **Date:** 2026-12-25 · **Status:** Active
 > **Tier:** 3 — Build Methodology · **Pairs with:** HANDOFF_PACKAGE_PLAYBOOK, APP_FACTORY_SKILLS_PLAYBOOK, SOFTWARE_FACTORY_PLAYBOOK, ARCHITECT_PLAYBOOK, ENGINEER_PLAYBOOK, DESIGNER_PLAYBOOK, RECON_QUESTIONNAIRE
 
 > **Audience:** Future Architects (human or agent) authoring a Frontend-First Module (FFM) for any project's any phase.
@@ -247,7 +247,7 @@ The Engineer cannot run until the Architect ships a complete FFM.
 
 Review checkpoints and repair routing: `RRM_PLAYBOOK.md` §2; Engine vocabulary: `SOFTWARE_FACTORY_PLAYBOOK.md` §2. The FFM completion checklist must retain the post-FFM review and any approved RRM follow-up before downstream progression.
 
-Revised workflow references: [FFM creation](_workflows/FFM_CREATION.md), [FFM execution and post-FFM review](_workflows/FFM_EXECUTION.md), [deployment and Gate D](_workflows/FFM_DEPLOYMENT.md), and [BIM through Engine 2](_workflows/BIM_WORKFLOW.md). Each includes a revised stick diagram and links its superseded original as history. The source diagrams are not current instructions.
+Revised workflow references: [FFM creation](_workflows/FFM_CREATION.md), [FFM execution and post-FFM review](_workflows/FFM_EXECUTION.md), [deployment and Gate D](_workflows/FFM_DEPLOYMENT.md), and [ABM/APBM through Engine 2](_workflows/ABM_APBM_WORKFLOW.md). Each includes a revised stick diagram and links its superseded original as history. The source diagrams are not current instructions.
 
 ## 3. FFM Anatomy — The Folder Structure
 
@@ -2519,6 +2519,7 @@ The factory compounds. Every FFM run sharpens the next. Every retrospective surf
 | 1.1 | 2026-06-18 | Added mandatory **Gate M (mobile shell)** to §13.1 + authoring checklist (Rule Zero as an enforced gate, not just spec advice; after RUN_002 missed shipping a mobile shell). |
 | 1.2 | 2026-07-07 | **Wave 3 (audit sync).** Step 0 — Recon added to §7 authoring sequence + the four-role diagram + both input checklists: current Recon Report required before authoring, per RECON_QUESTIONNAIRE / stark-recon (F-024 closure — the FFM side of the mutual pointer). Role 1 (Designer) + §4 Variant B + §10.1 `_design/` contract rewritten to the complete Designer v2.0 package: token file (PRIMARY), style tile HTML+PNG, per-screen HTML+PNG via the Canonical Page Method, component manifest (F-031); all 4 Stitch references removed (F-002). Per-pipeline DATA_CONTRACT ownership note added to §7, consistent with Blueprint/Handoff/Engineer (F-029). §4 marked as the DETAILED router source with a pointer to the Blueprint's constitution-level version (F-030 coordination). Standard header block (F-018); stale "v1.0" tail label corrected; canonical refs (F-011). Existing §7 step numbers and section numbers unchanged (D-019). |
 | 1.3 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-003, FC-004, FC-005, FC-009, FC-014, FC-016, FC-017, FC-019, FC-025, FC-026, FC-027, FC-028, FC-029, FC-071, FC-072, FC-081, MC-01, MC-06, RUL-01, RUL-02, RUL-03, RUL-05, RUL-07, RUL-09, RUL-12, RUL-14, RUL-15, W08, W09, W10, W11, W12, W13, W23 |
+| 1.4 | 2026-12-25 | Director rulings of 2026-12-25 (DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings`, AMENDED-v3): the fourth workflow reference is renamed for ABM and APBM, because BIM is retired. One link changed; no FFM rule changed. |
 
 ---
 
