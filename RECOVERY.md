@@ -4,9 +4,9 @@
 
 **Active run:** `SYNC_2026-12-24_cyber-pharma-field-learnings` — December 2026, Cyber Pharma Field Learnings. Seat: Claudy (Sync Engineer). Machine: Windows clone at `C:\_MY_PROJECTS\app-factory-docs-v1`.
 
-Last action: Gate 4 approved by the Director on 2026-12-25. Record corrections committed (`9962e44`), then the Gate 4 record commit, then the one push of `docs/sync-cyber-pharma-field-learnings-2026-12-24`. CONTENT_SHA `796c218f43a8fb50e386dfcd2cf77903a52d89f5`. If the branch is not on origin, the push did not happen: check before anything else.
-Pending: independent QA by the QA Executor (Cody), then Gate Q. The Engineer makes no commits while QA runs.
-Next step: The Director launches the QA Executor in a fresh session, with the start message in `QA_LEAD/QA_EXECUTOR_INSTRUCTIONS.md` section 7. Do not run those instructions from the Engineer seat. After QA: bounded repairs if routed, Gate Q, the Director's pull request and merge, then the closing sweep. Route LARGE.
+Last action: Gate Q cycle 1 (2026-12-25) found QA-F01, QA-F02 and QA-F03 at `6ac461d`. The Director approved AMENDED-v2; three repair commits made; REPAIR_CONTENT_SHA `f67cb3959eca1e278a25f2255776489752832e06`; records committed; then one push of `docs/sync-cyber-pharma-field-learnings-2026-12-24`. If origin's branch is still at `6ac461d`, the repair push did not happen: check first. CONTENT_SHA stays `796c218f43a8fb50e386dfcd2cf77903a52d89f5`.
+Pending: the QA Executor's cycle 2 retest, then the QA Lead's Gate Q verdict. The Engineer makes no commits while QA runs.
+Next step: The Director sends Cody the cycle 2 start. After a PASS: the Director's pull request and merge, then the closing sweep on `chore/sync-closeout-…`, and the Engineer's lessons-learned write-up for Jarvis. Do not run `QA_LEAD/QA_EXECUTOR_INSTRUCTIONS.md` or the checker from the Engineer seat. Route LARGE.
 
 - **BASE_SHA (approved):** `bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a` (`main` = `origin/main` on 2026-12-24).
 - **Expected dirty set now:** only the ten untracked cargo files in `_INBOX/`; they leave at the closing sweep.

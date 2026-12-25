@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """gate_q_check.py - read-only Gate Q checker for SYNC_2026-12-24_cyber-pharma-field-learnings.
 
-Version 2 (2026-12-25). Written by the QA Lead from the frozen UPDATE MAP (revision 3) and the
+Version 3 (2026-12-25). Written by the QA Lead from the frozen UPDATE MAP (revision 3) and the
 approved AMENDED-v1. Version 1 was written before implementation; version 2 adds the eight
-amendment rows, which are copied from the approved amendment file, not from any candidate.
+amendment rows, which are copied from the approved amendment file, not from any candidate. Version 3 adds the
+four AMENDED-v2 rows (Gate Q cycle 1 repair), copied from the Director-approved draft.
 It takes nothing from the implementation: the expected text is built by applying the approved
 rows to the BASE documents, and the candidate is compared with that.
 
@@ -92,6 +93,23 @@ AMENDED = [('AM1-a1',
   'IDs: IN-2026-12-24-016, -019, -072, -082, -094, -099, -106, -111 |',
   'IDs: IN-2026-12-24-016, -017, -019, -048, -072, -082, -084, -094, -099, -106, -111 |')]
 AM_ENTRY = "- `AMENDED-v1 — "
+# AMENDED-v2, the Gate Q cycle 1 repair: row, file, old text, new text. Each replaces its old text once.
+AMENDED2 = [('AM2-F01', '03_BUILD_METHODOLOGY/_templates/QAM/QAM_TEST_PLAN.md', 'in `<<one session / n sessions>>`, planned for', 'in one grouped session, planned for'),
+ ('AM2-F02a',
+  '03_BUILD_METHODOLOGY/PROTOTYPING_PLAYBOOK.md',
+  'If a privacy scan is required, authorize that limited read separately.',
+  'If a privacy scan is required, authorize that limited read separately. That authorization is written by the Director and bound to the file by SHA-256, and the scan program checks it and the '
+  "file's hash before it reads, and refuses otherwise."),
+ ('AM2-F02b',
+  '03_BUILD_METHODOLOGY/PROTOTYPING_PLAYBOOK.md',
+  'The refusal is demonstrated on stand-ins.',
+  'The refusal is demonstrated on stand-ins. The scan in step 3 is the one exception: it runs before the release exists and checks its own authorization instead.'),
+ ('AM2-F03',
+  '03_BUILD_METHODOLOGY/QAM_PLAYBOOK.md',
+  'Certification still waits for the commit and the check.',
+  'Certification still waits for the commit and the check. Under such a ruling, until the commit exists, "bound candidate", "bound commit" and "bound commits" in this playbook and its templates mean '
+  'the content manifest, and a check against them is a check that the files match the manifest.')]
+AM2_ENTRY = "- `AMENDED-v2 — "
 FROZEN = {'GATE1_APPROVAL_AND_RULINGS_2026-12-24.md': '02bd26ceb036b064d3c361b59b4b02acf3044b63a16edcb24aeed1244bad70d0',
  'GATE2_CONDITIONAL_APPROVAL_2026-12-24.md': '8999f8320c3b378dec5323bcc7f77122807953b5c4c16bc1af08afdf47b13997',
  'GATE2_FINAL_APPROVAL_2026-12-24.md': '9a2d896789e83baec51354e657eb4f40909404785f987b1b66d3783d53841067',
@@ -325,6 +343,9 @@ def build(base, B, run_text, date):
     for n, f, op, old, new in AMENDED:
         if E[f].count(old) != 1: bad.append('amendment row %s: old text found %d times in %s' % (n, E[f].count(old), f)); continue
         E[f] = E[f].replace(old, old + '\n' + new if op == 'insert' else new)
+    for n, f, old, new in AMENDED2:
+        if E[f].count(old) != 1: bad.append('amendment row %s: old text found %d times in %s' % (n, E[f].count(old), f)); continue
+        E[f] = E[f].replace(old, new)
     return E, bad
 
 def ids(s):
@@ -361,14 +382,22 @@ def main():
     check('(AC50)', 'Intake snapshot: ten files carry the received bytes', snap)
     other = [f for f in chg if f not in snap]
     if [f for f in other if f != 'UPDATE_MAP.md']: blocked('frozen wording changed after Gate 2: ' + ', '.join(other))
-    mp = rt('UPDATE_MAP.md').split('\n'); ent = [x for x in mp if x.startswith(AM_ENTRY)]
-    back = '\n'.join('- Amendments: none.' if x.startswith(AM_ENTRY) else x for x in mp)
-    okmap = len(ent) == 1 and hashlib.sha256(back.encode('utf-8')).hexdigest() == FROZEN['UPDATE_MAP.md'] and 'UPDATE_MAP_AMENDED-v1.md' in ent[0]
-    check('(AC49)', 'Frozen map package byte-identical (%d files); UPDATE_MAP.md differs only by the one AMENDED-v1 entry in section O' % len(FROZEN), [] if okmap else ['UPDATE_MAP.md is not the frozen file plus exactly one AMENDED-v1 entry'], ent[0][:160] if ent else '')
+    mp = rt('UPDATE_MAP.md').split('\n'); ent = [x for x in mp if x.startswith(AM_ENTRY)]; ent2 = [i for i, x in enumerate(mp) if x.startswith(AM2_ENTRY)]
+    back = '\n'.join('- Amendments: none.' if x.startswith(AM_ENTRY) else x for x in mp if not x.startswith(AM2_ENTRY))
+    okmap = len(ent) == 1 and len(ent2) == 1 and mp[ent2[0] - 1].startswith(AM_ENTRY) and hashlib.sha256(back.encode('utf-8')).hexdigest() == FROZEN['UPDATE_MAP.md'] and 'UPDATE_MAP_AMENDED-v1.md' in ent[0] and 'UPDATE_MAP_AMENDED-v2.md' in mp[ent2[0]]
+    check('(AC49)', 'Frozen map package byte-identical (%d files); UPDATE_MAP.md differs only by the AMENDED-v1 and AMENDED-v2 entries in section O' % len(FROZEN), [] if okmap else ['UPDATE_MAP.md is not the frozen file plus exactly one AMENDED-v1 entry followed by one AMENDED-v2 entry'], (mp[ent2[0]][:160] if ent2 else ''))
     af = rt('UPDATE_MAP_AMENDED-v1.md'); bad = []
     if af is None: bad.append('UPDATE_MAP_AMENDED-v1.md is not in the run folder')
     else: bad += ['amendment file does not carry row %s as approved' % n for n, f, op, old, new in AMENDED if ('~~~~\n' + old + '\n~~~~') not in af or ('<<<BEGIN\n' + new + '\nEND>>>') not in af]
     check('(AC30, AC49)', 'AMENDED-v1 file present with the eight approved rows', bad)
+    af2 = rt('UPDATE_MAP_AMENDED-v2.md'); bad = []; ws = lambda t: ' '.join(t.split())
+    if af2 is None: bad.append('UPDATE_MAP_AMENDED-v2.md is not in the run folder')
+    else:
+        olds = [ws(x) for x in re.findall(r'~~~~\n(.*?)\n~~~~', af2, re.S)]; news = [ws(x) for x in re.findall(r'<<<BEGIN\n(.*?)\nEND>>>', af2, re.S)]
+        bad += ['amendment file does not carry row %s as approved' % n for n, f, old, new in AMENDED2 if ws(old) not in olds or ws(new) not in news]
+        if len(news) != len(AMENDED2): bad.append('amendment file holds %d new-text blocks, %d approved' % (len(news), len(AMENDED2)))
+        if not re.search(r'APPROVED', af2): bad.append('amendment file does not record the Director approval')
+    check('(AC22, AC33, AC35, AC49)', 'AMENDED-v2 file present with the four approved rows and no other', bad)
     TPL_BASE = sorted(p for p in bt if p.startswith(T))
 
     # 2. ancestry
@@ -417,7 +446,7 @@ def main():
         for tag, i, j, k, l in difflib.SequenceMatcher(None, x, y, autojunk=False).get_opcodes():
             if tag == 'equal': continue
             bad += ['%s' % f] + ['  approved : ' + s for s in x[i:j]] + ['  candidate: ' + s for s in y[k:l]]
-    check('(AC5, AC7, AC30, and the wording part of AC8-AC39)', 'Every approved row and amendment row landed exactly, in place, and nothing else changed (%d files)' % len(E), bad)
+    check('(AC5, AC7, AC22, AC30, AC33, AC35, and the wording part of AC8-AC39)', 'Every approved row and amendment row (v1 and v2) landed exactly, in place, and nothing else changed (%d files)' % len(E), bad)
     if blank: rep('READ', '(AC5)', 'Same words, different blank lines or trailing spaces', blank)
     alltext = {p: g.text(cand, p) for p in ct if p.startswith(TIERS) and p.endswith(('.md', '.json', '.svg'))}
     left = ['%s: <EXECUTION-DATE>' % p for p, t in alltext.items() if '<EXECUTION-DATE>' in t] + ['%s: old template label' % p for p, t in alltext.items() if OLD_LABEL in t]

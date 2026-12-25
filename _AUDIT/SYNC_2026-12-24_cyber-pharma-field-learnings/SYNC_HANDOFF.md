@@ -10,7 +10,7 @@
 | Branch | `docs/sync-cyber-pharma-field-learnings-2026-12-24` (local; not pushed when this was written) |
 | BASE_SHA | `bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a` |
 | **CONTENT_SHA** | `796c218f43a8fb50e386dfcd2cf77903a52d89f5` |
-| Approved artifacts | `UPDATE_MAP.md` revision 3, APPROVED (Gate 2, 2026-12-24 17:39) + `UPDATE_MAP_AMENDED-v1.md`, APPROVED (2026-12-24 19:09); `DOCSET_SYNC_ACCEPTANCE_SPEC.md`, APPROVED (Gate 3, 2026-12-24 18:10). Times are Asia/Dhaka |
+| Approved artifacts | `UPDATE_MAP.md` revision 3, APPROVED (Gate 2, 2026-12-24 17:39) + `UPDATE_MAP_AMENDED-v1.md`, APPROVED (2026-12-24 19:09) + `UPDATE_MAP_AMENDED-v2.md`, APPROVED (2026-12-25 11:37, the Gate Q cycle 1 repair, section 7); `DOCSET_SYNC_ACCEPTANCE_SPEC.md`, APPROVED (Gate 3, 2026-12-24 18:10). Times are Asia/Dhaka |
 | Intake snapshot | `_AUDIT/SYNC_2026-12-24_cyber-pharma-field-learnings/INTAKE_SNAPSHOT/` — ten files, committed in `21b8a05` with the received bytes; not changed since |
 | Path | LARGE |
 
@@ -192,7 +192,7 @@ Raw output for this section: `PHASE4_SELF_CHECK.txt` and `PHASE4_MANIFEST_SCAN.t
 
 ## 4. Deviations from the approved map
 
-NONE beyond AMENDED-v1, approved 2026-12-24 19:09. It changes `QAM_ENTRY.md`, `QAM_APPROVAL.md` and one Version History row in `QA_PLAYBOOK.md`.
+NONE beyond AMENDED-v1, approved 2026-12-24 19:09, and AMENDED-v2, approved 2026-12-25 11:37. AMENDED-v1 changes `QAM_ENTRY.md`, `QAM_APPROVAL.md` and one Version History row in `QA_PLAYBOOK.md`. AMENDED-v2 is the repair of Gate Q cycle 1, in section 7.
 
 Three execution details, none of them a change to approved text:
 
@@ -209,7 +209,7 @@ Three execution details, none of them a change to approved text:
 
 - The QA Lead has not reviewed template set v0.4. The label, the README, the QAM header line and the CHANGELOG all say so.
 - `QAM_ENTRY.md` and `QAM_APPROVAL.md` each carry a "Set v0.4" note on line 3 that lists the changes of map revision 3. The notes do not mention the AMENDED-v1 changes, because that amendment did not include them.
-- `QA_LEAD/SHA256SUMS.txt`, version 2, lists the four other files of that folder. It no longer lists the specification.
+- `QA_LEAD/SHA256SUMS.txt`, version 3, lists the five other files of that folder. It no longer lists the specification.
 - Drift: -01 cleared; -03 repaired by Row DEP-02; -05 cleared by Row TPL-R1; -02 and -04 unchanged. For -02 the map counts six remote branches besides `main`; `git ls-remote` lists eight today. This run did not create or delete any.
 - Two IDs are named in a Version History row and in the wording row behind it, but map section A does not list them for that document: -087 (`TESTING_PLAYBOOK`) and -103 (`ARCHITECT_PLAYBOOK`). Commits and CHANGELOG rows follow section A, so they do not name these two there. Both IDs are named in their own documents' commits.
 - The repository holds paths up to 188 characters long, from the October run. On Windows, clone it to a short folder or set `core.longpaths` to true.
@@ -229,7 +229,7 @@ Three execution details, none of them a change to approved text:
 ## 6. Explicitly unverified
 
 - Whether older sentences in a changed document pull against the added ones, beyond the points settled in the map. The Engineer's checks prove words and places, not meaning.
-- `QA_LEAD/gate_q_check.py` was not run, in either version. It belongs to the QA Executor, after the push. The Engineer read parts of version 1, to match the expected record formats, and the differences between versions 1 and 2 when installing version 2.
+- `QA_LEAD/gate_q_check.py` was not run, in any version. It belongs to the QA Executor, after the push. The Engineer read parts of version 1, to match the expected record formats, and the differences between versions when installing versions 2 and 3.
 - Behaviour of links on a case-sensitive file system.
 - The provider facts in the field notes. They are dated notes from one project and were not tested again.
 
@@ -237,7 +237,13 @@ Three execution details, none of them a change to approved text:
 
 | Cycle | Findings addressed | REPAIR_CONTENT_SHA | Files touched | Repair summary | Pushed at |
 |---|---|---|---|---|---|
-| — | none yet | | | | |
+| 1 | QA-F01 (AC22), QA-F02 (AC33), QA-F03 (AC35), found at `6ac461d3b5cf66b9347f52db85c6e2b25f0142c1` | `f67cb3959eca1e278a25f2255776489752832e06` | `03_BUILD_METHODOLOGY/_templates/QAM/QAM_TEST_PLAN.md` (`863f275`); `03_BUILD_METHODOLOGY/PROTOTYPING_PLAYBOOK.md` (`5544f78`); `03_BUILD_METHODOLOGY/QAM_PLAYBOOK.md` (`f67cb39`). All three are on the approved touch list | CHANGES: the four rows of `UPDATE_MAP_AMENDED-v2.md`, approved by the Director on 2026-12-25 at 11:37 Asia/Dhaka. One span replaced in the plan template; one sentence added in each of steps 3 and 6 of `PROTOTYPING_PLAYBOOK.md` section 7.3; one sentence added to the commit-last paragraph of `QAM_PLAYBOOK.md` section 9. Four lines in three files. DIDN'T TOUCH: versions, dates, Version History, CHANGELOG, MANIFEST, archives, headings, map section L passages, every other file. CONCERNS: none known; the lints passed before each commit, and each committed file equals the cycle 1 file with only the approved text changed | 2026-12-25, about 11:44 Asia/Dhaka, directly after the commit that holds this row |
+
+Records around the repair, none of them canonical:
+
+- `4e338a2`, before the repair commits: the approval in `UPDATE_MAP_AMENDED-v2.md`, its one entry in map section O directly below the AMENDED-v1 entry, and `AMENDED-v2_IDENTITY.md` with the new SHA-256 values.
+- After REPAIR_CONTENT_SHA: the `QA_LEAD` folder replaced with the QA Lead's version 3, from `SYNC_2026-12-24_GATE_Q_CYCLE2_QA_LEAD_a01.zip`, SHA-256 `cb0e040ce136f1241fbe0d6bb358cf590a779a774a6b4e22ef9a945856ec875d`. Six files installed unchanged. The ZIP also held a compiled file, `__pycache__/gate_q_check.cpython-313.pyc`, not listed in its `SHA256SUMS.txt`; the Director ruled on 2026-12-25 that it stays out of the repository.
+- CONTENT_SHA in section 0 is unchanged. For cycle 2 the QA Executor uses REPAIR_CONTENT_SHA, as the QA Lead's instructions say.
 
 ## 8. Gate 4 record
 
