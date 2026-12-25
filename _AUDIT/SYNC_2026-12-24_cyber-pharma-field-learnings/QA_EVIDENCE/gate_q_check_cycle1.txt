@@ -1,0 +1,76 @@
+BASE_SHA  bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a
+CANDIDATE 6ac461d3b5cf66b9347f52db85c6e2b25f0142c1
+[PASS] Intake snapshot: ten files carry the received bytes  (AC50)
+[PASS] Frozen map package byte-identical (42 files); UPDATE_MAP.md differs only by the one AMENDED-v1 entry in section O  (AC49)
+        - `AMENDED-v1 — 2026-12-24 19:09 Asia/Dhaka — Gate 3 corrections a to d requested by the QA Lead: regression write permissions, Q2/Q4 release ownership, a field
+[PASS] AMENDED-v1 file present with the eight approved rows  (AC30, AC49)
+[PASS] BASE is an ancestor of the candidate  (AC4)
+[PASS] After CONTENT_SHA only audit and session records changed  (AC6)
+        18 record paths
+[PASS] Changed paths equal the approved list (89 paths plus run records)  (AC4, AC40)
+[PASS] 35 tier documents and 28 template files on disk  (AC43)
+LANDING DATE 2026-12-24
+[PASS] Every approved row and amendment row landed exactly, in place, and nothing else changed (42 files)  (AC5, AC7, AC30, and the wording part of AC8-AC39)
+[PASS] No date placeholder and no v0.3 label left  (AC41, AC44)
+[PASS] Preserved passages still present word for word (map section L, with the one AMENDED-v1 exception)  (AC36, AC19)
+[PASS] QAM-SR v1.0 section byte-identical  (AC38)
+[PASS] Heading list equals BASE plus the approved headings, in order  (AC37)
+[PASS] Archives: 13 documents and 25 template files have the same blob as BASE  (AC45)
+[PASS] MANIFEST rows, count, dependency map and Purpose cell  (AC46)
+[PASS] MANIFEST appendix equals a fresh scan (name in body, not declared in the row)  (AC46)
+[PASS] CHANGELOG: 15 new rows, one per document plus the template set; nothing else edited  (AC47)
+[PASS] Ledger: 111 IDs, each once  (AC1)
+[PASS] Every contributing ID is in its document's commit and CHANGELOG row  (AC2)
+[PASS] 25 searches at BASE reproduce the recorded 368 hits  (AC39)
+[PASS] No recorded unchanged hit was lost  (AC39)
+[PASS] 26 new hits are MANIFEST index lines, proven under AC46  (AC39)
+[READ] New search hits outside the approved row text: give each a disposition  (AC39)
+        S02 CHANGELOG.md:79 | 2026-12-24 | RRM_PLAYBOOK v1.1 | §7 single-writer practice and the route to `main`; §8 pointer to the regression component; §9 contents of a bounded repair instruction, optional direct QA Lead routing, customer-feedbac
+        S06 CHANGELOG.md:76 | 2026-12-24 | PROTOTYPING_PLAYBOOK v1.0 | New doc entering Hub: prototypes — one question answered with evidence before a module is built; contract, independent expectations, data release gate, dispositions, carry-forwa
+        S06 CHANGELOG.md:85 | 2026-12-24 | QA_PLAYBOOK v1.3 | §4 a gating decision is asked once, with a recommendation; §8 evidence layers and faithful stand-ins; §11 technical closure is not business validation, and prototype dispositions are a s
+        S06 CHANGELOG.md:86 | 2026-12-24 | ARCHITECT_PLAYBOOK v2.4 | §1 Core Responsibilities: pointers for prototypes, for how a gating Director decision is asked, and for the functionality a contract must name as preserved. No existing text chang
+        S06 CHANGELOG.md:88 | 2026-12-24 | SOFTWARE_FACTORY_PLAYBOOK v1.5 | §2.5 one lab per module as the default operating practice, with Director discretion, and a pointer that agreement between AI seats does not establish business-domain correc
+        S09 CHANGELOG.md:80 | 2026-12-24 | QAM_PLAYBOOK v1.1 | Field lessons from the first module runs and Director rulings of 2026-12-24: mandatory regression component; mandatory human Director walkthrough within Q2; effects envelope and plan de
+        S10 CHANGELOG.md:80 | 2026-12-24 | QAM_PLAYBOOK v1.1 | Field lessons from the first module runs and Director rulings of 2026-12-24: mandatory regression component; mandatory human Director walkthrough within Q2; effects envelope and plan de
+        S12 CHANGELOG.md:79 | 2026-12-24 | RRM_PLAYBOOK v1.1 | §7 single-writer practice and the route to `main`; §8 pointer to the regression component; §9 contents of a bounded repair instruction, optional direct QA Lead routing, customer-feedbac
+        S12 CHANGELOG.md:80 | 2026-12-24 | QAM_PLAYBOOK v1.1 | Field lessons from the first module runs and Director rulings of 2026-12-24: mandatory regression component; mandatory human Director walkthrough within Q2; effects envelope and plan de
+        S13 CHANGELOG.md:85 | 2026-12-24 | QA_PLAYBOOK v1.3 | §4 a gating decision is asked once, with a recommendation; §8 evidence layers and faithful stand-ins; §11 technical closure is not business validation, and prototype dispositions are a s
+        S13 CHANGELOG.md:89 | 2026-12-24 | TESTING_PLAYBOOK v2.3 | §3.2 pointers for provider stand-ins, build proof and independently derived expected amounts; who owns the durable tests and who owns the regression plan. No existing text changed (
+        S14 CHANGELOG.md:78 | 2026-12-24 | DEPLOYMENT_PLAYBOOK v1.1 | New §5.5 release preparation, settings and the deployment record; §3 Hub synchronization row restated: the designated Sync Engineer performs the Hub's Git operations, the Directo
+        S15 CHANGELOG.md:79 | 2026-12-24 | RRM_PLAYBOOK v1.1 | §7 single-writer practice and the route to `main`; §8 pointer to the regression component; §9 contents of a bounded repair instruction, optional direct QA Lead routing, customer-feedbac
+        S18 CHANGELOG.md:76 | 2026-12-24 | PROTOTYPING_PLAYBOOK v1.0 | New doc entering Hub: prototypes — one question answered with evidence before a module is built; contract, independent expectations, data release gate, dispositions, carry-forwa
+[PASS] Forbidden names absent from tier documents; no persona names in added text  (AC48)
+[PASS] Document and section references in added text resolve  (AC48)
+[PASS] Commit shape, order and contents  (AC51, AC52)
+
+Commits, oldest first:
+  21b8a054c chore(sync): run-state checkpoint [2026-12-24]
+  f23b99940 chore(housekeeping): remove six historical root session files [K-19]
+  b8151503b docs(PROTOTYPING_PLAYBOOK): v1.0 - new doc entering Hub [IN-2026-12-24-005, -006, -084 … -105; K-01, K-02, K-21]
+  f193a3373 docs(STRIPE_SUBSCRIPTIONS_PLAYBOOK): v1.3 - dated provider field notes and a pointer for provider events and deadlines [IN-2026-12-24-027 … -033, -050, -052, -079]
+  dae6d2c94 docs(DEPLOYMENT_PLAYBOOK): v1.1 - section 5.5 release preparation and deployment record, Hub synchronization row restated [IN-2026-12-24-071 … -073, -075, -082, -083; RUL-16 (K-14), RUL-17 (K-20)]
+  a042c7362 docs(RRM_PLAYBOOK): v1.1 - single-writer practice, bounded repair instruction, customer feedback work order [IN-2026-12-24-012, -023, -044, -055 … -057, -074, -077, -081, -111; K-04, SA-2]
+  6ab2c63d5 docs(QAM_PLAYBOOK): v1.1 - field lessons, mandatory regression component and Director walkthrough [IN-2026-12-24-007 … -011, -014, -015, -017, -018, -020 … -025, -041 … -055, -058 … -070, -074 … -076, -078 … -081, -083, -087, -091, -093, -101, -110, -111; K-03, K-04, K-05, K-13, K-15, K-18, SA-1, SA-2]
+  e3723680a docs(DATABASE_MANUAL): v1.3 - dated field note on default privileges [IN-2026-12-24-034]
+  b40f1207e docs(STATE_MANAGEMENT_MANUAL): v1.4 - dated field note on the clear-then-navigate race [IN-2026-12-24-038]
+  20d43daaf docs(UI_UX_BUILDING_MANUAL): v1.6 - dated field notes on menu highlight and password show/hide [IN-2026-12-24-039, -040]
+  b5a967feb docs(AUTH_MANUAL): v1.6 - dated field notes on emailed sign-in links [IN-2026-12-24-035 … -037, -082; K-16]
+  9cb8ff9b3 docs(QA_PLAYBOOK): v1.3 - evidence layers, business validation kept apart, regression and release pointers [IN-2026-12-24-016, -017, -019, -048, -072, -082, -084, -094, -099, -106, -111; SA-2; AMENDED-v1]
+  51f906a63 docs(ARCHITECT_PLAYBOOK): v2.4 - pointers for prototypes, gating decisions and functionality to preserve [IN-2026-12-24-019, -084, -088, -104, -111; SA-2]
+  adb8e1433 docs(ENGINEER_PLAYBOOK): v1.4 - engineering handoff evidence and the commit kit [IN-2026-12-24-011, -013, -056, -067, -071, -086, -089, -111; K-17, SA-2]
+  9f9f6de62 docs(SOFTWARE_FACTORY_PLAYBOOK): v1.5 - one lab per module as default practice, prototype and business-validation pointers [IN-2026-12-24-026, -084, -106; K-02]
+  1a011a1e9 docs(TESTING_PLAYBOOK): v2.3 - pointers for stand-ins, build proof and expected amounts, regression ownership [IN-2026-12-24-016, -051, -067, -111; SA-2]
+  8db00c1bb docs(QAM-TEMPLATES): set v0.4 - field additions and regression templates, set v0.3 archived [IN-2026-12-24-008, -009, -011, -014, -020, -022, -025, -043, -045, -046, -048, -050, -052, -059, -060, -062, -065, -067, -078, -110, -111; K-18, SA-1, SA-2; AMENDED-v1]
+  e7784280c chore(sync): add _INBOX/.gitkeep [2026-12-24]
+  796c218f4 docs(MANIFEST): recompute derived fields [2026-12-24]
+  ba573dd22 chore(sync): handoff for CONTENT_SHA 796c218 [2026-12-24]
+  9962e44bc chore(sync): pre-publication record corrections [2026-12-24]
+  6ac461d3b chore(sync): gate 4 approval record [2026-12-24]
+[READ] Gate 4 record commit: present, position 22 of 22  (AC52)
+        Compare its date with the first push of the branch.
+[READ] Specification SHA-256 with the approval line set back to PENDING  (AC49)
+        7fb6fd3020b63999444b08706bdafbc64b3c4f6b8132062cc84193b05dbad007
+        Compare with the value in QA_EXECUTOR_INSTRUCTIONS.md, step 2.
+
+RESULT: 0 FAIL
+exit 0

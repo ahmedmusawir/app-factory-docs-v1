@@ -70,11 +70,18 @@ Seat: QA Lead (Sol). Run: SYNC_2026-12-24_cyber-pharma-field-learnings. Derive t
 
 ## 7. Git publication and merge procedure
 
-(to be filled at Gate 4 and at merge)
+As it happened, 2026-12-25:
+
+1. Gate 4 was approved on a condition: three record fixes from the QA Lead's pre-publication review, in one records-only commit. Then the approval record commit, then the first push.
+2. Every later push was ordered by the Director in one written message with numbered steps and the line "If any step cannot be done exactly as written, STOP and report. Do not push." Four pushes in all: Gate 4, the cycle 1 repair, AMENDED-v3, the closing sweep.
+3. Each message named an input ZIP and its SHA-256. The Engineer checked the hash and the inner checksum list before opening anything.
+4. The Engineer reported the pushed tip and the content SHA after each push. The Director alone opens the pull request and merges.
 
 ## 8. Cleanup and recovery
 
-(to be filled at closeout)
+- The closing sweep ran before the merge, on the run branch, by the Director's instruction, so that one pull request carries the doctrine and every record. The skill puts it after the merge on a second branch.
+- Each inbox file was compared with its committed snapshot copy before it was removed. `_INBOX/.gitkeep` stays.
+- The session survived two context compactions. What made that safe: the run folder, the handoff and `RECOVERY.md` were updated at every transition, and every report was a file before it was a message.
 
 ## 9. Problems encountered and their solutions
 
@@ -181,6 +188,18 @@ Return only the completed reply form.
 - **"Governed by" counts as declared.** The MANIFEST dependency map reads it as well as "Pairs with" (`BIM_PLAYBOOK`). A scan that reads only "Pairs with" reports a false difference.
 - **CHANGELOG wording was not in the map.** The map fixed the format and the IDs, not the words. They had to be written at execution and shown at Gate 4.
 
+## 9f. Gate 4 to Gate Q (added 2026-12-25)
+
+- **A pre-publication review by the QA Lead paid for itself.** It found three record errors before the first push: a section the Engineer had added to a frozen identity file, a wrong approval time, and an out-of-date QA Lead folder.
+- **Name the ZIP exactly.** Two stops came from ZIP names: the reply had not been saved yet, and then the Engineer's own outgoing ZIP was offered in its place. The hash check caught both. Give outgoing and reply ZIPs names that cannot be confused.
+- **Write the clock time you read, not the time you expect.** Four timestamps were written a few minutes ahead of the clock and had to be corrected. Read the clock in the same command that writes the time.
+- **A chained command can commit after a failed step.** One script stopped on an assertion and the shell still ran the commit that followed. It was caught before the push. Let the script make its own commit, or test the exit code.
+- **Cycle 1 failed on wording the Director had approved.** All three findings were contradictions between two approved passages. Lints and anchor checks cannot see that; a second reader can.
+- **A late doctrine change is best handled as one amendment built by script.** The Director's eight rulings arrived after the repair. One data file held every operation and every exact text. One program applied it to a scratch copy of the pushed tip, ran the lints and the MANIFEST scan, and wrote the amendment from what it had actually done. A second program rehearsed the 20 commits on a scratch copy, then made them. The QA Lead compared the committed files with the approved text byte for byte.
+- **Retiring a document needs a search for what leans on it.** Three playbooks cited the retired one for shared rules. Those rules needed a new home before the citations could move.
+- **List the protected places an instruction overrides.** The rulings changed six things the approved map protected. Naming each one in the amendment let the Director authorize them in one line.
+- **Unlisted files in a package are a stop.** A compiled Python cache file arrived inside a QA package, absent from its checksum list. The Director ruled it out of the repository.
+
 ## 10. Opportunities to simplify future campaigns
 
 1. A pre-launch checklist the operator runs once: Python present; `_INBOX/` present; every file in `_INBOX/` named for what it is; every document the journals cite is either in the batch or deliberately left out.
@@ -220,3 +239,8 @@ Target: `_SKILLS/factory-docs-update/` (cross-boundary item XB-2026-12-24-04).
 | S-20 | Put the exact text of every CHANGELOG row and commit subject in the map. | Otherwise new wording appears at Phase 4, after the gate that approves wording. |
 | S-21 | Ship the row applier, the landing program and the MANIFEST scan as shared tools, with a rehearsal in a throwaway clone as a standing step. | Written by hand in this run. They removed hand-editing from 42 files. |
 | S-22 | Say how an approved amendment enters map section O when the line there reads "Amendments: none". | The template gives no rule; this run replaced the line. |
+| S-23 | Add a pre-publication review by the QA Lead as a standing step before the Gate 4 push. | It found three record errors that would otherwise have been published. |
+| S-24 | Say that identity files written at a freeze are themselves frozen; later identities go in a new file per amendment. | The Engineer added a section to one and had to restore it. |
+| S-25 | Describe an amendment that arrives after QA has started: built on the pushed tip, a new content SHA with its own name in the handoff, and an addendum to the acceptance specification. | The skill covers bounded repairs, not a Director amendment late in the run. |
+| S-26 | Allow the closing sweep on the run branch before the merge when the Director orders it, and say what the certificate then covers. | Done in this run by instruction; the skill only describes a second branch after the merge. |
+| S-27 | Update the skill's own text for the retired BIM playbook and the reset 10x Lab, and add `agent_docs/SESSIONS/` to the post-content allowance (Gate Q item FU-5). | The skill still describes them as they were. |
