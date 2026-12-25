@@ -1,6 +1,6 @@
 # BUG FIX PLAYBOOK
 
-> **Version:** 1.1 · **Date:** 2026-10-18 · **Status:** Active — field-validated (FIX-001/002/003, ADK Harness)
+> **Version:** 1.2 · **Date:** 2026-12-25 · **Status:** Active — field-validated (FIX-001/002/003, ADK Harness)
 > **Tier:** 3 — Build Methodology  
 > **Pairs with:** `QA_PLAYBOOK.md`, `TESTING_PLAYBOOK.md`, `ENGINEER_PLAYBOOK.md`, `RECON_QUESTIONNAIRE.md`, `FFM_PLAYBOOK.md`, `SOFTWARE_FACTORY_PLAYBOOK.md`  
 > **Owner:** Stark Industries App Factory  
@@ -29,7 +29,7 @@ A bug is closed only when the evidence supports closure.
 
 ## 2. Position in the Factory
 
-This playbook governs **FIX modules** and any defect discovered during an FFM, BIM, FEAT, deployment, prototype, or production-support run.
+This playbook governs **FIX modules** and any defect discovered during an FFM, ABM, APBM, FEAT, deployment, prototype, or production-support run.
 
 It does not replace:
 
@@ -566,7 +566,7 @@ A FIX executes as a Factory module: one folder, one `CLAUDE.md` manager, frozen 
 
 ## 17. Module Identity
 
-FIX modules follow the Factory-level ID doctrine (`SOFTWARE_FACTORY_PLAYBOOK.md` › Module Identity & QA Handoff — inherited from the Factory, never from BIM): `FIX-<NNN>-<APP-SLUG>`, slug from the application's canonical identity in its project brief (central registry: proposed, pending Operator approval), uppercase canonical / lowercase-kebab branches, applied to folders, headers, specs, QA references, retrospectives, changelogs, and links. Legacy unsuffixed FIX IDs remain legacy; cite with the app parenthetically. Rationale (state it): FIX numbers collide across apps faster than any other module type.
+FIX modules follow the Factory-level ID doctrine (`SOFTWARE_FACTORY_PLAYBOOK.md` › Module Identity & QA Handoff — inherited from the Factory, never from another module type): `FIX-<NNN>-<APP-SLUG>`, slug from the application's canonical identity in its project brief (central registry: proposed, pending Operator approval), uppercase canonical / lowercase-kebab branches, applied to folders, headers, specs, QA references, retrospectives, changelogs, and links. Legacy unsuffixed FIX IDs remain legacy; cite with the app parenthetically. Rationale (state it): FIX numbers collide across apps faster than any other module type.
 
 ---
 
@@ -738,3 +738,4 @@ Testing a URL without proving which commit or Cloud Run revision is serving it.
 | 0.1 | 2026-08-04 | Initial draft. Defines evidence-first bug lifecycle, root-cause mechanism rule, regression protection, Gate Q and Gate D, scope control, environment parity, severity, required artifacts, doctrine promotion, and closure criteria. |
 | 1.0 | 2026-08-10 | Field-validated against FIX-001/002/003 (ADK-HARNESS, legacy). Added: mandatory ACCEPTANCE_SPEC with Engineering/QA separation; app-suffixed module IDs; git-zero Engineer doctrine; QA-adjudication flow; FIX module anatomy; case studies. All v0.1 lifecycle rules confirmed by field use. Seamless merge of the v1.0 amendments kit (A1–A6, N1–N3). |
 | 1.1 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-012, FC-014, RUL-12, W21 |
+| 1.2 | 2026-12-25 | Director rulings of 2026-12-25 (DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings`, AMENDED-v3): BIM is retired. ABM and APBM named in the scope sentence; the identity rule says "never from another module type". No FIX rule changed. Historical BIM module names are kept. |
