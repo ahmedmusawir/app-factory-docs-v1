@@ -1,6 +1,6 @@
 # ENGINEER AGENT PLAYBOOK
 
-> **Version:** 1.4 · **Date:** 2026-12-24 · **Status:** Active
+> **Version:** 1.4 · **Date:** 2026-12-25 · **Status:** Active
 > **Tier:** 2 — Pipeline Agents · **Pairs with:** APP_FACTORY_BLUEPRINT, RECON_QUESTIONNAIRE, DESIGNER_PLAYBOOK, HANDOFF_PACKAGE_PLAYBOOK, FFM_PLAYBOOK, FRONTEND_FIRST_PLAYBOOK, FRONTEND_BUILD_PHASE_PLAYBOOK, STARTER_KIT_HANDBOOK, TESTING_PLAYBOOK
 
 > **App Factory — Stark Industries**
@@ -1384,6 +1384,8 @@ Every newly authored module includes a complete, module-specific `QAM/` prepared
 
 When code is complete and self-verified, the Engineer hands the candidate and factual QAM engineering handoff to independent QA on the Director-created QA branch; Operations/Deployment receives the package only after QA Lead certification and Director release (see QAM_PLAYBOOK §3 and DEPLOYMENT_PLAYBOOK §3).
 
+**One-shot execution.** For an ABM or an APBM phase, once the plan is approved and the work is released, the Engineer executes the whole approved implementation continuously: every internal stage, the complete self-verification and the factual QAM handoff. The Engineer does not stop to report that a stage passed or to ask permission for the next approved stage. A stop is made only for an authorized stop condition (`ABM_PLAYBOOK.md` › Mandatory rule and §9). In application repositories the Engineer never commits, pushes or merges; the Director does.
+
 ### Engineering Handoff Evidence and the Commit Kit
 
 Three rules add to the factual handoff described above.
@@ -1627,6 +1629,7 @@ The Engineer Agent's mission is to **build systems that remain stable** — and 
 | Version | Date | Change |
 |---|---|---|
 | 1.4 | 2026-12-24 | Factory DocSet sync (run SYNC_2026-12-24_cyber-pharma-field-learnings): §17 gains one subsection, "Engineering Handoff Evidence and the Commit Kit" — the production-build journey walk, build proof (the deployment's own build command plus the strictest builder, both exit codes with the command text) and the commit kit the Engineer prepares for the Director — followed by one paragraph of pointers to RRM_PLAYBOOK §9, DEPLOYMENT_PLAYBOOK and PROTOTYPING_PLAYBOOK. No existing text changed; no section renumbered. Regression: existing suites named at handoff; durable tests for repaired defects (Director ruling SA-2). Commit-kit rehearsal bounded to disposable, isolated clones (Director ruling K-17). IDs: IN-2026-12-24-011 (D-05), IN-2026-12-24-013 (D-07), IN-2026-12-24-067 (QDC-05); pointers: IN-2026-12-24-056 (QDB-16), IN-2026-12-24-071 (QDC-09), IN-2026-12-24-086 (PDC-03), IN-2026-12-24-089 (PDC-06), IN-2026-12-24-111 |
+| 1.4 | 2026-12-25 | Amended before merge, same version (one bump per run), under AMENDED-v3 and the Director rulings of 2026-12-25: §17: one paragraph — one-shot execution of a released ABM or APBM phase, and no Git mutation by the Engineer in application repositories; pointer to the owning rule. |
 | 1.3 | 2026-10-18 | Factory DocSet sync: approved workflow/security/reference corrections; preserved original; explicit exclusions per doctrine-part2 map. IDs: FC-004, FC-005, FC-008, FC-014, FC-015, FC-017, FC-018, FC-027, MC-06, MC-07, RUL-01, RUL-05, RUL-09, RUL-12, W19, W23; QA-P4 repair: F01–F05 (AC5/6/9/15/16/18) |
 | 1.2 | 2026-07-07 | **Wave 2B — two-track structural restructure (F-028).** Reorganized into PART I Common Doctrine / PART II Kit Track (dominant lane, described first) / PART III Pipeline Track (original Python/CLI doctrine retained verbatim) / PART IV Shared Reference / PART V Agent Conduct / Ship. NEW §2 Phase 0 Recon-Executor role — the Engineer answers RECON_QUESTIONNAIRE read-only and produces the Recon Report the Architect consumes (F-027). §3 inputs rewritten to match DESIGNER_PLAYBOOK §10 + HANDOFF_PACKAGE_PLAYBOOK: greenfield = token file (PRIMARY) + style tile/screen HTML+PNG + UI_SPEC + component manifest (screenshots removed as greenfield input — the F-026 mismatch); conversion = 4-file package + `_design/` + `_extraction/`; per-pipeline DATA_CONTRACT ownership stated in §3 and §12 (F-029). NEW §5 Kit Track: recon → kit read (aspirational, verify) → Kit Audit → FFM execution as the primary work mode, with pointers to FRONTEND_FIRST_PLAYBOOK, FRONTEND_BUILD_PHASE_PLAYBOOK, FFM_PLAYBOOK, STARTER_KIT_HANDBOOK, TESTING_PLAYBOOK (F-027; F-035 bridge). §15 Karpathy Protocol marked ALL-AGENT doctrine (D-011), Blueprint pointer connected; §15/§16 numbers PINNED as stable IDs. New anti-pattern: "Wrapping What the Kit Provides / Building on Unverified Kit Claims" (Run 001; F-039 antibody). Moves, all byte-faithful: old §4–§9 → §6–§11, §10 → §12, §11 → §13, §13 → §14, §12 → §17, §14 → Appendix A. §1 updated (Designer v2.0 diagram, recon + FFM responsibilities). Standard header (F-018); "AI App Factory" → "App Factory". |
 | 1.1 | Feb 2026 | Added Karpathy Protocol (Section 15), Session Memory Protocol (Section 16). |
