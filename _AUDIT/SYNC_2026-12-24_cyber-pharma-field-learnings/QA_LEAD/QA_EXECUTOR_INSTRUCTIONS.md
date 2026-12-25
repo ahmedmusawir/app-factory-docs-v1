@@ -1,6 +1,6 @@
 # QA Executor instructions — Gate Q verification
 
-> From: Friday, QA Lead. To: Cody, QA Executor. Run `SYNC_2026-12-24_cyber-pharma-field-learnings`, written 2026-12-24 against map revision 3 and BASE `bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a`.
+> From: Friday, QA Lead. To: Cody, QA Executor. Run `SYNC_2026-12-24_cyber-pharma-field-learnings`, version 2, 2026-12-25, against map revision 3, AMENDED-v1 and BASE `bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a`.
 > **Not to be run yet.** Start only after the Gate 4 approval record is on the branch and the branch is pushed. The Director gives you the start message in section 7.
 
 ## 1. Your lane
@@ -34,9 +34,9 @@ Specification identity: the checker prints the specification's SHA-256 with the 
 
 `7fb6fd3020b63999444b08706bdafbc64b3c4f6b8132062cc84193b05dbad007`
 
-Checker identity, from `git show <SHA>:_AUDIT/SYNC_2026-12-24_cyber-pharma-field-learnings/QA_LEAD/gate_q_check.py | sha256sum`:
+Checker identity (version 2), from `git show <SHA>:_AUDIT/SYNC_2026-12-24_cyber-pharma-field-learnings/QA_LEAD/gate_q_check.py | sha256sum`:
 
-`922b99456c93097911d9c1989e56f379fd6061134b43f2402f89c6ff7d87e808`
+`bc21d8ed29b30bf509bdad48addd6a250a60e3eeb50a044bc98c87690de031a3`
 
 ## 3. Mechanical pass
 
@@ -56,7 +56,7 @@ What the checker does: it builds the expected text from the approved map and the
 |---|---|
 | PASS | Copy as evidence for the criteria it names. If the criterion also asks for a read, it is not finished |
 | FAIL | A candidate finding. Confirm it once by hand with `git show <SHA>:<path>` or `git diff`, then log it. If you think the checker is wrong, say so and show why; do not edit it |
-| READ | Read every printed line and grade it. Expected ones: the AC30 places, the CHANGELOG lines for the new playbook, the Gate 4 record position, the specification hash |
+| READ | Read every printed line and grade it. Expected ones: new search hits in the 15 CHANGELOG rows, the Prototyping Version History note, the Gate 4 record position, the specification hash |
 | BLOCKED | A precondition failed. Stop and report |
 
 Before relying on it, spot-check the checker: pick one archive and one added row, and prove each by hand.
@@ -79,7 +79,7 @@ This is where a wrong DocSet that passes every mechanical check gets caught. Use
 
 Two sentences that disagree inside the approved scope are an Acceptance Failure, even if both are exactly what the map says. Log the contradiction; do not decide which one is right.
 
-For AC30, open the approved AMENDED-v1 rows, or the Director's written decision to decline, and grade against that.
+For AC30: the Director approved AMENDED-v1, and the checker proves its eight rows landed word for word. Your part is the read: open `QAM_ENTRY.md` section 3 and `QAM_APPROVAL.md` sections 2 to 4, and confirm that a QA Executor could now record regression results, and that nothing still gives the Q4 dispatch to the Director.
 
 ## 5. Bounded probe
 

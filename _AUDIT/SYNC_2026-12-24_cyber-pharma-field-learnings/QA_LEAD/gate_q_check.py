@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """gate_q_check.py - read-only Gate Q checker for SYNC_2026-12-24_cyber-pharma-field-learnings.
 
-Written by the QA Lead from the frozen UPDATE MAP (revision 3) BEFORE implementation.
+Version 2 (2026-12-25). Written by the QA Lead from the frozen UPDATE MAP (revision 3) and the
+approved AMENDED-v1. Version 1 was written before implementation; version 2 adds the eight
+amendment rows, which are copied from the approved amendment file, not from any candidate.
 It takes nothing from the implementation: the expected text is built by applying the approved
 rows to the BASE documents, and the candidate is compared with that.
 
@@ -45,10 +47,51 @@ SESSIONS = ['session_2026-07-07.md', 'session_2026-07-08.md', 'session_2026-07-1
 OLD_LABEL = 'TEMPLATE SET v0.3 — QA LEAD ACCEPTED WITH EXACT AMENDMENTS (Fable, 2026-10-14); AMENDMENTS ARCHITECT-VERIFIED; INSTALLATION REQUIRES THE APPROVED DOCSET SYNC.'
 MAN_ROW = '| PROTOTYPING_PLAYBOOK | 1.0 | %s | Active | Prototypes: one question answered with evidence before a module is built — contract, independent expectations, data release gate, dispositions, carry-forward | ARCHITECT_PLAYBOOK, ENGINEER_PLAYBOOK, QA_PLAYBOOK, QAM_PLAYBOOK, SOFTWARE_FACTORY_PLAYBOOK, TESTING_PLAYBOOK |'
 MAN_PURPOSE = 'Mandatory module QAM with its regression component; the _templates/QAM set (v0.4)'
-# Places the QA Lead asked the Director to correct (Gate 3 decision, criterion AC30). A difference here is
-# printed as READ, not FAIL: compare it with the approved AMENDED-v1 row, or with the ruling that declined it.
-AMEND = {T + 'QAM_ENTRY.md': r'^\| (QA Executor|QA Lead|Director) \||^> TEMPLATE SET', T + 'QAM_APPROVAL.md': r'^> TEMPLATE SET|[Rr]egression|REGRESSION',
-         BM + 'QA_PLAYBOOK.md': r'^\| \**1\.3\** \|'}
+# AMENDED-v1, approved by the Director on 2026-12-24: row, file, operation, old text, new text.
+AMENDED = [('AM1-a1',
+  '03_BUILD_METHODOLOGY/_templates/QAM/QAM_ENTRY.md',
+  'replace',
+  "`FILE_INDEX.json`, the receipts table). **Executor-recorded parts of other seats' files:**",
+  '`FILE_INDEX.json`, the receipts table), the drafts of `REGRESSION/REGRESSION_PLAN.md` and `REGRESSION/REGRESSION_MATRIX.md`, the Status and Evidence reference cells of '
+  "`REGRESSION/REGRESSION_MATRIX.md`, `REGRESSION/REGRESSION_RESULTS.md` §1–§9. **Executor-recorded parts of other seats' files:**"),
+ ('AM1-a2',
+  '03_BUILD_METHODOLOGY/_templates/QAM/QAM_ENTRY.md',
+  'replace',
+  '`QAM_CERTIFICATION.md`, §1 of `QAM_RISK_REQUIREMENTS.md`',
+  '`QAM_CERTIFICATION.md`, amendments and approval of `REGRESSION/REGRESSION_PLAN.md`, the Disposition cells of `REGRESSION/REGRESSION_MATRIX.md`, `REGRESSION/REGRESSION_RESULTS.md` §10, §1 of '
+  '`QAM_RISK_REQUIREMENTS.md`'),
+ ('AM1-b1',
+  '03_BUILD_METHODOLOGY/_templates/QAM/QAM_ENTRY.md',
+  'replace',
+  'release references in `QAM_APPROVAL.md` §3/§4;',
+  'the Q2 release reference in `QAM_APPROVAL.md` §3; the commit receipt for the repaired candidate in `QAM_APPROVAL.md` §4;'),
+ ('AM1-b2',
+  '03_BUILD_METHODOLOGY/_templates/QAM/QAM_ENTRY.md',
+  'replace',
+  '`QAM_APPROVAL.md` decisions, dispositions in `FINDINGS.md` §2,',
+  '`QAM_APPROVAL.md` decisions, including the Q4 dispatch in §4, dispositions in `FINDINGS.md` §2,'),
+ ('AM1-b3',
+  '03_BUILD_METHODOLOGY/_templates/QAM/QAM_APPROVAL.md',
+  'replace',
+  '**Owners: §1, §2 and the QA Lead columns of §4 — QA Lead only (the decision); §3 and the Director columns of §4 — Director (release references).**',
+  '**Owners: §1, §2 and the QA Lead columns of §4, including the Q4 dispatch — QA Lead only (the decision); §3 — Director (the Q2 release reference); the repaired-candidate column of §4 — Director '
+  '(the commit receipt).**'),
+ ('AM1-b4',
+  '03_BUILD_METHODOLOGY/_templates/QAM/QAM_APPROVAL.md',
+  'replace',
+  'the decision belongs to the QA Lead and the release to the Director.',
+  'the decision belongs to the QA Lead and the Q2 release to the Director.'),
+ ('AM1-c',
+  '03_BUILD_METHODOLOGY/_templates/QAM/QAM_APPROVAL.md',
+  'insert',
+  '| Plan identity: `QAM_TEST_PLAN.md` SHA-256 after amendments | NOT RECORDED |',
+  '| Regression plan identity: `REGRESSION/REGRESSION_PLAN.md` SHA-256 after amendments | NOT RECORDED |'),
+ ('AM1-d',
+  '03_BUILD_METHODOLOGY/QA_PLAYBOOK.md',
+  'replace',
+  'IDs: IN-2026-12-24-016, -019, -072, -082, -094, -099, -106, -111 |',
+  'IDs: IN-2026-12-24-016, -017, -019, -048, -072, -082, -084, -094, -099, -106, -111 |')]
+AM_ENTRY = "- `AMENDED-v1 — "
 FROZEN = {'GATE1_APPROVAL_AND_RULINGS_2026-12-24.md': '02bd26ceb036b064d3c361b59b4b02acf3044b63a16edcb24aeed1244bad70d0',
  'GATE2_CONDITIONAL_APPROVAL_2026-12-24.md': '8999f8320c3b378dec5323bcc7f77122807953b5c4c16bc1af08afdf47b13997',
  'GATE2_FINAL_APPROVAL_2026-12-24.md': '9a2d896789e83baec51354e657eb4f40909404785f987b1b66d3783d53841067',
@@ -168,7 +211,7 @@ PLACE = [('03_BUILD_METHODOLOGY/QAM_PLAYBOOK.md',
    (11, 'after0', ['TPL-05c'], 'STOP-CONTRACT'),
    (19, 'subs', ['TPL-05a'], 'F-01'),
    (42, 'sub', ['TPL-14h'], '| Q4 release — state `RELEASED FOR Q4` | Director |')]),
- ('03_BUILD_METHODOLOGY/_templates/QAM/QAM_CERTIFICATION.md', [(33, 'after0', ['TPL-06'], 'Known risk accepted'), (33, 'after', ['TPL-12d'], '')]),
+ ('03_BUILD_METHODOLOGY/_templates/QAM/QAM_CERTIFICATION.md', [(33, 'after0', ['TPL-06'], 'Known risk accepted'), (33, 'after0', ['TPL-12d'], '')]),
  ('03_BUILD_METHODOLOGY/_templates/QAM/QAM_CLEANUP_REPORT.md', [(43, 'row', ['TPL-07a', 'TPL-07b'], 'Disposable generated debris')]),
  ('03_BUILD_METHODOLOGY/_templates/QAM/QAM_MANIFEST.md', [(41, 'row', ['TPL-08'], 'CLAIM')]),
  ('03_BUILD_METHODOLOGY/_templates/QAM/QAM_EXECUTION_REPORT.md',
@@ -279,6 +322,9 @@ def build(base, B, run_text, date):
               "set v0.3 accepted by the QA Lead (ACCEPT WITH EXACT AMENDMENTS, 2026-10-14) with standing requirements QAM-SR v1.0; set v0.4 additions approved by the Director (2026-12-24) and not yet reviewed by the QA Lead; set version and review status recorded in its `README.md`.")
         r = [i for i, x in enumerate(L) if re.match(r'\| \**' + re.escape(old) + r'\** \|', x)][-1]
         L.insert(r if first else r + 1, rows[-1].replace('<EXECUTION-DATE>', date)); E[f] = '\n'.join(L)
+    for n, f, op, old, new in AMENDED:
+        if E[f].count(old) != 1: bad.append('amendment row %s: old text found %d times in %s' % (n, E[f].count(old), f)); continue
+        E[f] = E[f].replace(old, old + '\n' + new if op == 'insert' else new)
     return E, bad
 
 def ids(s):
@@ -315,9 +361,14 @@ def main():
     check('(AC50)', 'Intake snapshot: ten files carry the received bytes', snap)
     other = [f for f in chg if f not in snap]
     if [f for f in other if f != 'UPDATE_MAP.md']: blocked('frozen wording changed after Gate 2: ' + ', '.join(other))
-    if other:
-        rep('READ', '(AC49)', 'UPDATE_MAP.md differs from the frozen copy: allowed only as an approved amendment entry in section O', ['Show it: git diff <first commit of the run> <candidate> -- ' + RUN + 'UPDATE_MAP.md'])
-    else: rep('PASS', '(AC49)', 'Frozen map package present and byte-identical (%d files)' % len(FROZEN))
+    mp = rt('UPDATE_MAP.md').split('\n'); ent = [x for x in mp if x.startswith(AM_ENTRY)]
+    back = '\n'.join('- Amendments: none.' if x.startswith(AM_ENTRY) else x for x in mp)
+    okmap = len(ent) == 1 and hashlib.sha256(back.encode('utf-8')).hexdigest() == FROZEN['UPDATE_MAP.md'] and 'UPDATE_MAP_AMENDED-v1.md' in ent[0]
+    check('(AC49)', 'Frozen map package byte-identical (%d files); UPDATE_MAP.md differs only by the one AMENDED-v1 entry in section O' % len(FROZEN), [] if okmap else ['UPDATE_MAP.md is not the frozen file plus exactly one AMENDED-v1 entry'], ent[0][:160] if ent else '')
+    af = rt('UPDATE_MAP_AMENDED-v1.md'); bad = []
+    if af is None: bad.append('UPDATE_MAP_AMENDED-v1.md is not in the run folder')
+    else: bad += ['amendment file does not carry row %s as approved' % n for n, f, op, old, new in AMENDED if ('~~~~\n' + old + '\n~~~~') not in af or ('<<<BEGIN\n' + new + '\nEND>>>') not in af]
+    check('(AC30, AC49)', 'AMENDED-v1 file present with the eight approved rows', bad)
     TPL_BASE = sorted(p for p in bt if p.startswith(T))
 
     # 2. ancestry
@@ -356,7 +407,7 @@ def main():
     if anchors: blocked('approved anchors do not match BASE: ' + '; '.join(anchors))
     import difflib
     nb = lambda s: [x.rstrip() for x in s.split('\n') if x.strip()]
-    bad, read, blank = [], [], []
+    bad, blank = [], []
     for f, e in sorted(E.items()):
         c = g.text(cand, f)
         if c is None: bad.append('missing ' + f); continue
@@ -365,11 +416,8 @@ def main():
         if x == y: blank.append(f); continue
         for tag, i, j, k, l in difflib.SequenceMatcher(None, x, y, autojunk=False).get_opcodes():
             if tag == 'equal': continue
-            pat = AMEND.get(f); seg = x[i:j] + y[k:l]
-            to = read if pat and all(re.search(pat, s) for s in seg) else bad
-            to += ['%s' % f] + ['  approved : ' + s for s in x[i:j]] + ['  candidate: ' + s for s in y[k:l]]
-    check('(AC5, AC7, and the wording part of AC8-AC39)', 'Every approved row landed exactly, in place, and nothing else changed (%d files)' % len(E), bad)
-    if read: rep('READ', '(AC30)', 'Differences at the places covered by the Gate 3 correction request', read)
+            bad += ['%s' % f] + ['  approved : ' + s for s in x[i:j]] + ['  candidate: ' + s for s in y[k:l]]
+    check('(AC5, AC7, AC30, and the wording part of AC8-AC39)', 'Every approved row and amendment row landed exactly, in place, and nothing else changed (%d files)' % len(E), bad)
     if blank: rep('READ', '(AC5)', 'Same words, different blank lines or trailing spaces', blank)
     alltext = {p: g.text(cand, p) for p in ct if p.startswith(TIERS) and p.endswith(('.md', '.json', '.svg'))}
     left = ['%s: <EXECUTION-DATE>' % p for p, t in alltext.items() if '<EXECUTION-DATE>' in t] + ['%s: old template label' % p for p, t in alltext.items() if OLD_LABEL in t]
@@ -381,9 +429,11 @@ def main():
         b, c = base(f).split('\n'), g.text(cand, f).split('\n')
         for n in lines:
             if b[n - 1].strip() and not any(x.startswith(b[n - 1]) for x in c): bad.append('%s:%d %s' % (f, n, b[n - 1][:200]))
-    am = [x for x in bad if 'QAM_ENTRY.md:37' in x]; bad = [x for x in bad if x not in am]
-    check('(AC36)', 'Preserved passages still present word for word (map section L)', bad)
-    if am: rep('READ', '(AC30, AC19)', 'QAM_ENTRY Director row changed: allowed only as the approved correction, credential words untouched', am)
+    bad = [x for x in bad if 'QAM_ENTRY.md:37' not in x]
+    b37 = base(T + 'QAM_ENTRY.md').split('\n')[36]; tail = b37[b37.index('credentials file'):]
+    c37 = [x for x in g.text(cand, T + 'QAM_ENTRY.md').split('\n') if x.startswith('| Director |')]
+    if len(c37) != 1 or not c37[0].endswith(tail): bad.append('QAM_ENTRY.md:37 credential words changed (only the release words may differ, AMENDED-v1 section 2)')
+    check('(AC36, AC19)', 'Preserved passages still present word for word (map section L, with the one AMENDED-v1 exception)', bad)
     q = lambda t: t.split('\n## 1')[1].split('\n## 2')[0]
     check('(AC38)', 'QAM-SR v1.0 section byte-identical', [] if q(base(T + 'QAM_RISK_REQUIREMENTS.md')) == q(g.text(cand, T + 'QAM_RISK_REQUIREMENTS.md')) else ['section 1 changed'])
     H = lambda t: [x for x in t.split('\n') if re.match(r'#{1,6} ', x)]
@@ -473,9 +523,9 @@ def main():
         for where, txt in (('Version History row', vh), ('commit message', cm), ('CHANGELOG row', log.get(nm, ''))):
             lack = sorted(want - ids(txt))
             if lack and nm == 'PROTOTYPING_PLAYBOOK' and where == 'Version History row': gap.append('%s: the approved row names the two candidates and rulings, not the IDs' % nm)
-            elif lack: (gap if nm == 'QA_PLAYBOOK' and where == 'Version History row' and set(lack) <= {'017', '048', '084'} else bad).append('%s %s lacks -%s' % (nm, where, ', -'.join(lack)))
+            elif lack: bad.append('%s %s lacks -%s' % (nm, where, ', -'.join(lack)))
     check('(AC2)', 'Every contributing ID is in its document\'s commit and CHANGELOG row', bad)
-    if gap: rep('READ', '(AC2, AC30)', 'Known omissions in the approved Version History text', gap)
+    if gap: rep('READ', '(AC2)', 'Version History row that names its sources by ruling, as approved', gap)
 
     # 11. propagation
     qj = json.loads(rt('SEARCH_QUERIES.json')); tsv = list(csv.DictReader(io.StringIO(rt('PROPAGATION.tsv')), delimiter='\t'))
@@ -498,7 +548,7 @@ def main():
         if r['disposition'] == 'CHANGE': continue
         l = base(r['path']).split('\n')[int(r['line']) - 1] if not r['path'].startswith(('_SKILLS', '_OTHERS', '10x Lab')) else None
         if l is not None and l not in (g.text(cand, r['path']) or '').split('\n') and l in E.get(r['path'], l).split('\n'): lost.append('%s %s:%s %s' % (r['query'], r['path'], r['line'], l[:200]))
-    check('(AC39)', 'No recorded unchanged hit was lost', [x for x in lost if not x.split(' ', 1)[1].startswith(('MANIFEST', 'CHANGELOG')) and 'QAM_ENTRY.md:37' not in x])
+    check('(AC39)', 'No recorded unchanged hit was lost', [x for x in lost if not x.split(' ', 1)[1].startswith(('MANIFEST', 'CHANGELOG'))])
     idx = [x for x in new if ' MANIFEST.md:' in x and re.search(r'PROTOTYPING_PLAYBOOK|with its regression component', x)]
     new = [x for x in new if x not in idx]
     if idx: rep('PASS', '(AC39)', '%d new hits are MANIFEST index lines, proven under AC46' % len(idx))

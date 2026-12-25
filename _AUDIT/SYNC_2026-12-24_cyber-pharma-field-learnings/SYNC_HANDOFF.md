@@ -186,7 +186,7 @@ Raw output for this section: `PHASE4_SELF_CHECK.txt` and `PHASE4_MANIFEST_SCAN.t
 - **Preservation** — 101 protected lines, 8 protected folders and 29 untouched tier files checked: no change. In `QAM_ENTRY.md` line 37 only the release words changed. [EVIDENCE: part `preserve`]
 - **Propagation** — the 25 searches give 536 hits at CONTENT_SHA. 245 are new or changed lines: 205 are approved row text and 40 are MANIFEST or CHANGELOG lines. None is without a disposition. Every CHANGE hit shows its approved wording. [CLAIM — QA runs its own search]
 - **References** — every document and section named in added text exists; no forbidden name, persona name, personal path or unfilled date in added text. [CLAIM — QA verifies]
-- **Records** — the frozen map package has its recorded hashes; `UPDATE_MAP.md` differs from the frozen copy by the one approved amendment entry; the specification differs from the QA Lead's file by its approval line. [EVIDENCE: part `records`]
+- **Records** — the frozen map package has its recorded hashes, and `GATE2_FINAL_MAP_IDENTITY.md` has its frozen bytes; `UPDATE_MAP.md` differs from the frozen copy by the one approved amendment entry; the identity of the amendment is in `AMENDED-v1_IDENTITY.md`; the specification differs from the QA Lead's file by its approval line. [EVIDENCE: part `records` for the state on 2026-12-24; the corrections of 2026-12-25 are in section 4, item 4]
 - **Commits** — 19 commits from BASE to CONTENT_SHA, in the order of map section N; one per document; no Co-Authored-By trailer; no long dash in a subject. [EVIDENCE: part `commits`]
 - **Working tree** — clean at CONTENT_SHA except the ten untracked cargo files in `_INBOX/`, which map section N expects. They leave at the closing sweep. [EVIDENCE]
 
@@ -199,12 +199,17 @@ Three execution details, none of them a change to approved text:
 1. The map fixes the format and content of the 15 CHANGELOG rows but not their exact words. The Engineer condensed them from the approved Version History rows. The Director sees them at Gate 4.
 2. In map section O, the line "- Amendments: none." was replaced by the AMENDED-v1 entry, because keeping both would contradict each other.
 3. Commit subjects and CHANGELOG rows name the Director rulings after the intake IDs.
+4. Record corrections on 2026-12-25, after this handoff was first committed and before Gate 4. The QA Lead reviewed a package of the candidate before publication (`QA_LEAD/GATE4_PRE_PUBLICATION_REVIEW.md`), and the Director ordered three fixes. All are run records in one commit after CONTENT_SHA; no document, template, index or archive changed.
+   - `GATE2_FINAL_MAP_IDENTITY.md` is back at its frozen bytes. The Engineer had added a section "After AMENDED-v1" to it after the freeze. That section is now in the new file `AMENDED-v1_IDENTITY.md`.
+   - The approval time of AMENDED-v1 was written as 13:09 in `UPDATE_MAP_AMENDED-v1.md` (lines 4 and 188) and in the map section O entry. It is corrected to 19:09 Asia/Dhaka. The new SHA-256 values of both files are in `AMENDED-v1_IDENTITY.md`.
+   - The `QA_LEAD` folder was replaced, unchanged, with the QA Lead's version 2: checker and instructions updated for AMENDED-v1, and the review file added. Source: `SYNC_2026-12-24_GATE4_QA_LEAD_REPLY_a01.zip`, SHA-256 `ba74f9eb47d74ee5b4c210141ddc96a97896e134b21b692cbf652316fe6d5f65`.
+   - This handoff was edited by hand for these points. `TOOLS/build_handoff.py` was not run again and does not carry them. `PHASE4_SELF_CHECK.txt` shows the records as they were on 2026-12-24.
 
 ## 5. Known limitations
 
 - The QA Lead has not reviewed template set v0.4. The label, the README, the QAM header line and the CHANGELOG all say so.
 - `QAM_ENTRY.md` and `QAM_APPROVAL.md` each carry a "Set v0.4" note on line 3 that lists the changes of map revision 3. The notes do not mention the AMENDED-v1 changes, because that amendment did not include them.
-- `QA_LEAD/SHA256SUMS.txt` no longer matches the specification, because of its approval line.
+- `QA_LEAD/SHA256SUMS.txt`, version 2, lists the four other files of that folder. It no longer lists the specification.
 - Drift: -01 cleared; -03 repaired by Row DEP-02; -05 cleared by Row TPL-R1; -02 and -04 unchanged. For -02 the map counts six remote branches besides `main`; `git ls-remote` lists eight today. This run did not create or delete any.
 - Two IDs are named in a Version History row and in the wording row behind it, but map section A does not list them for that document: -087 (`TESTING_PLAYBOOK`) and -103 (`ARCHITECT_PLAYBOOK`). Commits and CHANGELOG rows follow section A, so they do not name these two there. Both IDs are named in their own documents' commits.
 - The repository holds paths up to 188 characters long, from the October run. On Windows, clone it to a short folder or set `core.longpaths` to true.
@@ -224,7 +229,7 @@ Three execution details, none of them a change to approved text:
 ## 6. Explicitly unverified
 
 - Whether older sentences in a changed document pull against the added ones, beyond the points settled in the map. The Engineer's checks prove words and places, not meaning.
-- `QA_LEAD/gate_q_check.py` was not run. It belongs to the QA Executor, after the push. The Engineer read parts of it, to match the expected record formats.
+- `QA_LEAD/gate_q_check.py` was not run, in either version. It belongs to the QA Executor, after the push. The Engineer read parts of version 1, to match the expected record formats, and the differences between versions 1 and 2 when installing version 2.
 - Behaviour of links on a case-sensitive file system.
 - The provider facts in the field notes. They are dated notes from one project and were not tested again.
 

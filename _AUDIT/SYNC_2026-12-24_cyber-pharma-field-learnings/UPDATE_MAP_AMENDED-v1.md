@@ -1,7 +1,7 @@
 # AMENDED-v1 — APPROVED by the Director
 
 > Run `SYNC_2026-12-24_cyber-pharma-field-learnings`. Drafted by Claudy, Sync Engineer seat, 2026-12-24 18:10 Asia/Dhaka. Amends `UPDATE_MAP.md` revision 3 (frozen 2026-12-24 17:39).
-> **Status: APPROVED by the Director, 2026-12-24 13:09 Asia/Dhaka — FROZEN.** Approved as drafted (draft SHA-256 `67142578ba992329e61eb3cd7118cd8c4db414775f7cf9f2feddd23402e7d259`). Only the title, this line and section 6 changed at approval.
+> **Status: APPROVED by the Director, 2026-12-24 19:09 Asia/Dhaka — FROZEN.** Approved as drafted (draft SHA-256 `67142578ba992329e61eb3cd7118cd8c4db414775f7cf9f2feddd23402e7d259`). Only the title, this line and section 6 changed at approval.
 > **Authority to draft:** the Director's Gate 3 decision. **Request:** `QA_LEAD/GATE3_CORRECTION_REQUEST.md`, fixes a, b, c and d. Graded by AC30.
 > Line numbers are BASE lines (`bdeaecf8bf9d13b9d18bb86f126c2fd85f08706a`). All new wording is ENGINEER-PROPOSED.
 
@@ -185,4 +185,4 @@ No policy, new DocSet file, document count, version, archive or label. All three
 
 ## 6. Approval
 
-- **Director:** "APPROVED" — 2026-12-24 13:09 Asia/Dhaka. His answer to the question: "Do you approve AMENDED-v1, all eight changes including the line 37 exception, so I can start Phase 4 and work up to Gate 4?"
+- **Director:** "APPROVED" — 2026-12-24 19:09 Asia/Dhaka. His answer to the question: "Do you approve AMENDED-v1, all eight changes including the line 37 exception, so I can start Phase 4 and work up to Gate 4?"

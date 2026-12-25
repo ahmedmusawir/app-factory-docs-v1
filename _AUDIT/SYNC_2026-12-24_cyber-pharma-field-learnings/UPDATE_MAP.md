@@ -512,7 +512,7 @@ The skill (D15; Stop Gate 2) has the Director approve every such span before the
 - [x] Chief Architect's review of the sensitive rows — completed; reply approved by the Director 2026-12-24.
 - [x] Gate 2 CONDITIONAL APPROVAL given by the Director on 2026-12-24, "subject to the exact amendments and interpretations below" — verbatim in `GATE2_CONDITIONAL_APPROVAL_2026-12-24.md`. Amendments applied in this revision.
 - [x] Gate 2 — this map (revision 3, set checksum `73e3dc15d8d555312182c77311cb8ba8e00531a04e45458008c1863c71118c7d`) APPROVED by the Director at 2026-12-24 17:39 Asia/Dhaka (route LARGE confirmed; NO-CHANGE parts approved: D-06 first paragraph, QDB-13 item 3; PDC-24 … PDC-26 split; §K.5 wording approved; verbatim in `GATE2_FINAL_APPROVAL_2026-12-24.md`) — **MAP FROZEN**
-- `AMENDED-v1 — 2026-12-24 13:09 Asia/Dhaka — Gate 3 corrections a to d requested by the QA Lead: regression write permissions, Q2/Q4 release ownership, a field for the regression plan's SHA-256, three IDs in the QA_PLAYBOOK 1.3 row; one exception to §L row 1 (QAM_ENTRY.md:37, release words only). Exact text: UPDATE_MAP_AMENDED-v1.md — re-approved at Gate 2`
+- `AMENDED-v1 — 2026-12-24 19:09 Asia/Dhaka — Gate 3 corrections a to d requested by the QA Lead: regression write permissions, Q2/Q4 release ownership, a field for the regression plan's SHA-256, three IDs in the QA_PLAYBOOK 1.3 row; one exception to §L row 1 (QAM_ENTRY.md:37, release words only). Exact text: UPDATE_MAP_AMENDED-v1.md — re-approved at Gate 2`
 - **Recorded elsewhere, by design:** Gate 3 approval → `DOCSET_SYNC_ACCEPTANCE_SPEC.md` · CONTENT_SHA, Gate 4 approval time, push time → `SYNC_HANDOFF.md` · QA_START_SHA → `QA_MATRIX.md` · final disposition stamps → `RUN_SUMMARY.md`.
 
 ## P. Route evidence
