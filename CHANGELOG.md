@@ -98,6 +98,7 @@
 | 2026-12-25 | ENGINEER_PLAYBOOK v1.4 (amended) | §17: one-shot execution of a released ABM or APBM phase; no Git mutation by the Engineer in application repositories. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | RECON_QUESTIONNAIRE v0.7 | One bullet: recon feeds one-shot execution (previous version archived) | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | RRM_PLAYBOOK v1.1 (amended) | Module mechanics reference is now ABM_PLAYBOOK; §12 pointer to the Factory-wide one-shot rule; workflow reference renamed. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
+| 2026-12-25 | DEPLOYMENT_PLAYBOOK v1.1 (amended) | §3 project-module engineering rows name ABM and APBM and cite ABM_PLAYBOOK and the Director ruling in place of the retired BIM playbook; the authority rule is unchanged. No version change | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | 10x Lab reset | Emptied except `.gitkeep`: the two graduated playbooks moved to `_ARCHIVE/` as received, and their canonical versions live in `03_BUILD_METHODOLOGY/`. Reserved for new experimental methodologies and research | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 
 ---
