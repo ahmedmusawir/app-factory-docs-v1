@@ -111,6 +111,7 @@
 | 2026-12-26 | Prototyping templates and worked example | New folder `_PROTOTYPING/`: `templates/CONTRACT.md`, `templates/CLOSURE.md`, `templates/REGISTER.csv` and `examples/WORKED_EXAMPLE.md`. As received, except one persona name replaced by its seat in the worked example | IN-2026-12-26-02; Director decisions of 2026-12-26 |
 | 2026-12-26 | BENCHMARKING_PLAYBOOK v1.0 | New doc entering Hub: model benchmarks — eleven laws, isolated runs, blind scoring, source-verified claims, two referees, cost doctrine, reporting standard. Promoted from 1.0-DRAFT: Tier 3; three runs per contestant by default with documented waivers; verifier from a different model family, independent vendor preferred; `<TASK>-BENCH-<NN>` naming; flags before the freeze ruled on by the Operator | IN-2026-12-26-03; Director decisions of 2026-12-26 |
 | 2026-12-26 | stark-bench skill v0.2 | New skill folder `_SKILLS/stark-bench/`, one unpacked master, reconciled to BENCHMARKING_PLAYBOOK: separate Verifier seat, three runs, required usage readings, run-log embargo, freeze before reveal. Installed without independent QA under the Director's one-time exception | IN-2026-12-26-04; Director decisions of 2026-12-26 |
+| 2026-12-26 | Benchmarking example CR-BENCH-03 | New folder `_BENCHMARKING/examples/CR-BENCH-03/`: sanitized campaign summary, the v0.1 config with private values redacted, and the rubric frozen on 2026-12-09. The campaign report is held privately and is not in the Hub | IN-2026-12-26-05; Director decisions of 2026-12-26 |
 
 ---
 
