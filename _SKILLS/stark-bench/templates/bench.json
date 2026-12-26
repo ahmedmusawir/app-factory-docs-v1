@@ -1,0 +1,33 @@
+{
+  "campaign": "<TASK>-BENCH-<NN>",
+  "title": "<one line: the question this campaign answers>",
+  "task_type": "report",
+  "root": "<absolute path outside every repository>/<TASK>-BENCH-<NN>",
+  "task_template": "TASK_REVIEW.md",
+  "runs_per_contestant": 3,
+  "baseline": "<id of the contestant that runs first, or delete this line and record a Law 3 waiver>",
+  "waivers": [],
+  "specimens": [
+    {
+      "name": "<specimen folder name>",
+      "tag": "<two to four capital letters>",
+      "source": "<absolute path to the source repository>",
+      "commit": "<full pinned commit>"
+    }
+  ],
+  "contestants": [
+    { "id": "<MODEL>_<SETTING>", "tool": "<the tool this model runs in>", "effort": "<effort setting shown on screen>" }
+  ],
+  "forbidden_tracked": [
+    "agent_docs/CODE_REVIEW/*",
+    "SECURITY_REVIEW.md",
+    "CODE_REVIEW.md",
+    "*_SECURITY_REVIEW.md",
+    "*_FULL_REVIEW.md"
+  ],
+  "identity_words": [
+    "Claude", "Anthropic", "Opus", "Sonnet", "Haiku", "Codex", "OpenAI", "GPT",
+    "Sol", "Zhipu", "Moonshot", "Ollama", "OpenCode", "Gemini", "DeepSeek", "Qwen"
+  ],
+  "similarity_flag": 0.30
+}
