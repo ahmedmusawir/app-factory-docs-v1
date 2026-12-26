@@ -1,0 +1,42 @@
+{
+  "campaign": "CR-BENCH-03",
+  "title": "AI Code Reviewer Championship - Round Three: full review with special focus on security",
+  "task_type": "report",
+  "root": "<redacted: local bench root>",
+  "task_template": "TASK_REVIEW.md",
+  "specimens": [
+    {
+      "name": "<redacted: private repository>",
+      "tag": "PP",
+      "source": "<redacted: local path>",
+      "commit": "<redacted: pinned commit, held in the private campaign record>"
+    },
+    {
+      "name": "<redacted: private repository>",
+      "tag": "CY",
+      "source": "<redacted: local path>",
+      "commit": "<redacted: pinned commit, held in the private campaign record>"
+    }
+  ],
+  "contestants": [
+    { "id": "ASTRA_6_HIGH",          "tool": "Cody (Codex CLI)" },
+    { "id": "FABLE_5.1_MEDIUM",      "tool": "Claudy (Claude Code)" },
+    { "id": "ERGO_1.0_MAX",          "tool": "Opy (OpenCode + Ollama Cloud)" },
+    { "id": "GLM_5.4_MAX",           "tool": "Opy (OpenCode + Ollama Cloud)" },
+    { "id": "KIMI_K2.7",             "tool": "Opy (OpenCode + Ollama Cloud)" },
+    { "id": "KIMI_K3.1_PRO_MEDIUM",  "tool": "Opy (OpenCode + Ollama Cloud)" },
+    { "id": "MINIMAX_3.1_FLASH_MAX", "tool": "Opy (OpenCode + Ollama Cloud)" }
+  ],
+  "forbidden_tracked": [
+    "agent_docs/CODE_REVIEW/*",
+    "SECURITY_REVIEW.md",
+    "CODE_REVIEW.md",
+    "*_SECURITY_REVIEW.md",
+    "*_FULL_REVIEW.md"
+  ],
+  "identity_words": [
+    "Claude", "Anthropic", "Opus", "Sonnet", "Haiku", "Codex", "OpenAI", "GPT",
+    "Sol", "Zhipu", "Moonshot", "Ollama", "OpenCode", "Gemini", "DeepSeek", "Qwen"
+  ],
+  "similarity_flag": 0.30
+}
