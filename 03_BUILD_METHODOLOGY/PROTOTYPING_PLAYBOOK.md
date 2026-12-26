@@ -1,7 +1,7 @@
 # PROTOTYPING PLAYBOOK
 ## Prototypes — Answering One Question with Evidence Before a Module Is Built
 
-> **Version:** 1.0 · **Date:** 2026-12-24 · **Status:** Active
+> **Version:** 1.1 · **Date:** 2026-12-26 · **Status:** Active
 > **Tier:** 3 — Build Methodology · **Pairs with:** `SOFTWARE_FACTORY_PLAYBOOK.md`, `ARCHITECT_PLAYBOOK.md`, `ENGINEER_PLAYBOOK.md`, `QA_PLAYBOOK.md`, `QAM_PLAYBOOK.md`, `TESTING_PLAYBOOK.md`
 > **Owner:** Stark Industries App Factory
 > **Provenance:** Merged by DocSet Sync `SYNC_2026-12-24_cyber-pharma-field-learnings` from two candidate playbooks received on 2026-12-24, both preserved as received in that run's intake snapshot. One was written by the QA Lead seat from a twelve-prototype campaign on a production project, 30 November to 24 December 2026. The other was written for the Architect seat. The six points on which they disagreed were reconciled under Director rulings K-02 and K-21 of 2026-12-24. Persona names are replaced by seats. Where a rule was ruled by the Director during the source campaign it says "(Ruled.)"; where it is practice that worked, it carries no mark.
@@ -123,7 +123,7 @@ Four rules for the author, each learned from a failure:
 - **Say it once.** Two sentences about the same rule will eventually disagree.
 - **Name the fixture.** For each rule the contract names the fixture that exercises it, or marks it "not exercised" so the reader knows it is untested.
 
-Maintain one decision register across the campaign. Combine repeated stakeholder questions and show the consequences of each answer.
+Use `_PROTOTYPING/templates/CONTRACT.md`, at the Hub root. Maintain one decision register across the campaign. Combine repeated stakeholder questions and show the consequences of each answer.
 
 ## 6. Independent Expectations
 
@@ -335,6 +335,8 @@ For each finding write a receiving module, owner, rule or open decision, regress
 
 Close the campaign review by reconciling the index with original verdicts, listing stopped work, deduplicating business decisions and recording who must supply each missing proof. Report closed counts separately from product readiness. Promote reusable process lessons through Factory sync. Keep client-specific rules in their project.
 
+See `_PROTOTYPING/examples/WORKED_EXAMPLE.md` for a trace from a report prototype to a product test. Use `_PROTOTYPING/templates/CLOSURE.md` and `_PROTOTYPING/templates/REGISTER.csv` for the return. These paths are from the Hub root.
+
 ## 17. Anti-Patterns
 
 | Do not | Because |
@@ -387,3 +389,4 @@ Close the campaign review by reconciling the index with original verdicts, listi
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-24 | New doc entering Hub. Merged from two candidate playbooks received 2026-12-24 (Director ruling K-01), with their six disagreements reconciled under Director rulings K-02 and K-21: a prototype is not a module and is verified against its contract without full QAM certification; the QA Lead drafts and the Architect freezes the contract; the permanent `PROTO-<TOPIC>` name is the identity and numbers are fixed aliases; dispositions are recorded on separate dimensions; the QA Executor is assigned only when needed; landed as 1.0, Active. Project-specific detail generalized. [IN-2026-12-24-005, -006, -084 … -105] |
+| 1.1 | 2026-12-26 | Two pointer sentences, in sections 5 and 16, to the contract, closure and register templates and the worked example, now installed at the Hub root under `_PROTOTYPING/templates/` and `_PROTOTYPING/examples/`. The four files were missing on 2026-12-24 (GAP-2026-12-24-05). No rule changed. [IN-2026-12-26-02] |
