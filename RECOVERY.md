@@ -4,14 +4,16 @@
 
 **Active run:** `SYNC_2026-12-26_factory-support-assets` — factory support asset integration (doc-sync recipe, prototyping support assets, benchmarking playbook with the `stark-bench` skill). Seat: Claudy (Sync Engineer). Machine: Windows clone at `C:\_MY_PROJECTS\app-factory-docs-v1`.
 
-Last action: recon done and one consolidated approval request presented on 2026-12-26 at 12:49 (+06:00). The request is `agent_docs/RESPONSES/response_2026-12-26_124900_support-assets-plan.md`. The exact proposed content is in the run folder under `PROPOSED/`, with `ADOPTION_ROWS.md`, `CONFLICT_REGISTER.md` and `PROPOSED_SHA256SUMS.txt`.
-Pending: the Director's reply on rulings R-1 to R-9. Nothing is approved. Nothing is committed. No branch exists for this run.
-Next step: on approval, record the rulings verbatim in the run folder, take the intake snapshot, freeze the map, then hand the package to the QA Lead for Gate 3. Route is LARGE.
+Last action: content landed and the run branch `docs/sync-factory-support-assets-2026-12-26` pushed once, on 2026-12-26 (+06:00), under the Director's one-time exception to the approval and independent QA cycle (`_AUDIT/SYNC_2026-12-26_factory-support-assets/DIRECTOR_RULING_2026-12-26.md`). CONTENT_SHA `9050748ed24240af8408c45ba7478f934c373985`. One records commit follows it. If origin has no such branch, the push did not happen: check first.
+Pending: NONE for the Engineer. The Director opens the pull request and merges (rebase-and-merge). This run has no independent QA certification and claims none.
+Next step: after the merge, refresh local `main` by pull, compare trees (a rebase changes commit ids), delete the run branch, close the records.
 
-- **BASE_SHA (proposed, not yet approved):** `baae6c97d9217d79070974ea5c57655600d4afeb` (`main` = `origin/main` on 2026-12-26).
-- **Expected dirty set now:** `_AUDIT/SYNC_2026-12-26_factory-support-assets/` (untracked), `session_2026-12-26.md` (untracked), `RECOVERY.md` (modified), `agent_docs/RESPONSES/response_2026-12-26_*` and `agent_docs/SESSIONS/response_2026-12-26_*` (untracked). `_INBOX/` holds only `.gitkeep` and is not used by this run.
-- **Intake (outside the repo, never committed as packages):** `C:\_MY_PROJECTS\FACTORY_SYNC_REFERENCE\2026-12-26_SUPPORT_ASSETS\` — three files. The benchmark report PDF inside the benchmarking package must not enter this repository: the Hub is public.
-- **Git authority (ruling K-14):** the Sync Engineer prepares the branch, stages, commits and publishes the approved branch after Gate 4. The Director alone opens the pull request and merges. Never push to `main`.
+- **BASE_SHA:** `baae6c97d9217d79070974ea5c57655600d4afeb` (`main` = `origin/main` on 2026-12-26).
+- **Expected dirty set now:** none.
+- **Intake (outside the repo, never committed):** `C:\_MY_PROJECTS\FACTORY_SYNC_REFERENCE\2026-12-26_SUPPORT_ASSETS\`. The benchmark report PDF there must not enter this repository: the Hub is public. `_ENGINEER_PRIVATE\` there holds the unsanitized skill diff and the private-string list for the scan.
+- **Git authority (ruling K-14):** the Sync Engineer prepares the branch, stages, commits and publishes the approved branch. The Director alone opens the pull request and merges. Never push to `main`.
 - **Python:** `%LOCALAPPDATA%\Programs\Python\Python312\python.exe` (3.12.10). Call it by full path; set `PYTHONDONTWRITEBYTECODE=1`. Clone with `core.longpaths=true` for rehearsals.
-- **Previous run:** `SYNC_2026-12-24_cyber-pharma-field-learnings` is merged as PR #14 by rebase. `main` is `baae6c9`; its tree equals the run branch tree (`973898a`). The run branch `docs/sync-cyber-pharma-field-learnings-2026-12-24` (`789a4d5`) still exists locally and on origin; its deletion is ruling R-9 of the pending request.
-- **Carried forward, untouched by this run:** QA-F04, QA-F05, FU-1 to FU-5; XB-2026-12-24-01 … -07; DRIFT-2026-12-24-01 … -05; GAP-02 … -04. GAP-2026-12-24-05 is closed by this run if approved.
+- **Standing request (2026-12-26):** every report and package zip is also copied to the Windows Downloads folder.
+- **Open after this run:** XB-2026-12-26-01 (skill v0.1 still installed in the Director's Claude account); FU-2026-12-26-01 … -04 (`RUN_SUMMARY.md` section 8). The merged December branch still exists on origin; the local copy is deleted.
+- **Carried forward, untouched:** QA-F04, QA-F05, FU-1 to FU-5; XB-2026-12-24-01 … -07; DRIFT-2026-12-24-01 … -05; GAP-02 … -04. GAP-2026-12-24-05 is closed by this run.
+- **Previous run:** `SYNC_2026-12-24_cyber-pharma-field-learnings`, merged as PR #14 by rebase.
