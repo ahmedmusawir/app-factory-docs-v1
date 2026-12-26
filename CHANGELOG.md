@@ -1,6 +1,6 @@
 # CHANGELOG — App Factory Doctrine
 
-> **Version:** 1.0 · **Date:** 2026-12-25 · **Status:** Active
+> **Version:** 1.0 · **Date:** 2026-12-26 · **Status:** Active
 > **Tier:** none — repository infrastructure · **Pairs with:** MANIFEST, _ARCHIVE/README
 
 > Gate-ledger style change feed (D-007 pattern): one line per campaign wave / doc bump, newest last. Every entry cites finding IDs from the 2026-07 Grand Audit (`_AUDIT/FINDINGS_LOG.md`).
@@ -107,6 +107,8 @@
 | 2026-12-25 | QAM template set v0.4 (amended) | One-shot rule in both QA entry files, `QAM_ENTRY.md`, `QAM_PREFLIGHT.md`, `QAM_TEST_PLAN.md` and `PARENT_ENTRY_ROUTING.md`; a one-shot confirmation field for the QA Lead in `QAM_APPROVAL.md`; ABM and APBM in place of BIM in the module-type lists. Set version unchanged; QA Lead review pending | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | ABM_APBM_WORKFLOW workflow v1.1 | Renamed from the BIM workflow reference; ABM and APBM named; one-shot steps marked; diagram relabelled. The v1.0 reference and diagram moved to `_ARCHIVE/` | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-25 | 10x Lab reset | Emptied except `.gitkeep`: the two graduated playbooks moved to `_ARCHIVE/` as received, and their canonical versions live in `03_BUILD_METHODOLOGY/`. Reserved for new experimental methodologies and research | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
+| 2026-12-26 | PROTOTYPING_PLAYBOOK v1.1 | Two pointer sentences to the contract, closure and register templates and the worked example. No rule changed (previous version archived) | IN-2026-12-26-02; GAP-2026-12-24-05 closed |
+| 2026-12-26 | Prototyping templates and worked example | New folder `_PROTOTYPING/`: `templates/CONTRACT.md`, `templates/CLOSURE.md`, `templates/REGISTER.csv` and `examples/WORKED_EXAMPLE.md`. As received, except one persona name replaced by its seat in the worked example | IN-2026-12-26-02; Director decisions of 2026-12-26 |
 
 ---
 
