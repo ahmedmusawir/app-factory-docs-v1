@@ -109,6 +109,7 @@
 | 2026-12-25 | 10x Lab reset | Emptied except `.gitkeep`: the two graduated playbooks moved to `_ARCHIVE/` as received, and their canonical versions live in `03_BUILD_METHODOLOGY/`. Reserved for new experimental methodologies and research | Director rulings 1 to 8 of 2026-12-25; AMENDED-v3 |
 | 2026-12-26 | PROTOTYPING_PLAYBOOK v1.1 | Two pointer sentences to the contract, closure and register templates and the worked example. No rule changed (previous version archived) | IN-2026-12-26-02; GAP-2026-12-24-05 closed |
 | 2026-12-26 | Prototyping templates and worked example | New folder `_PROTOTYPING/`: `templates/CONTRACT.md`, `templates/CLOSURE.md`, `templates/REGISTER.csv` and `examples/WORKED_EXAMPLE.md`. As received, except one persona name replaced by its seat in the worked example | IN-2026-12-26-02; Director decisions of 2026-12-26 |
+| 2026-12-26 | BENCHMARKING_PLAYBOOK v1.0 | New doc entering Hub: model benchmarks — eleven laws, isolated runs, blind scoring, source-verified claims, two referees, cost doctrine, reporting standard. Promoted from 1.0-DRAFT: Tier 3; three runs per contestant by default with documented waivers; verifier from a different model family, independent vendor preferred; `<TASK>-BENCH-<NN>` naming; flags before the freeze ruled on by the Operator | IN-2026-12-26-03; Director decisions of 2026-12-26 |
 
 ---
 
