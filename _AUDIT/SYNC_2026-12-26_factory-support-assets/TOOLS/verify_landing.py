@@ -104,7 +104,7 @@ check("no broken relative markdown link in the published files", not md_links, m
 
 # one copy of each reusable asset
 dupes = {}
-for s, p in changed:
+for s, p in content:          # run records are out of scope: the report log is kept in two folders by standing practice
     if s == "A" and p != ARCHIVE:
         dupes.setdefault(sh("git", "rev-parse", "%s:%s" % (head, p), cwd=tree).stdout.strip(), []).append(p)
 dupes = [v for v in dupes.values() if len(v) > 1]

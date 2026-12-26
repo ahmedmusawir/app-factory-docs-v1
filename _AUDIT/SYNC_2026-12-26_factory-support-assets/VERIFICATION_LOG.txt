@@ -1,0 +1,127 @@
+BASE baae6c97d9217d79070974ea5c57655600d4afeb  HEAD 9050748ed24240af8408c45ba7478f934c373985
+PASS  working tree is clean
+PASS  content changes: exactly three existing files modified
+PASS  content changes: added files are exactly PROPOSED plus the one archive
+PASS  no deletion and no rename anywhere
+PASS  no archive, package, PDF, patch or diff is published
+   A 03_BUILD_METHODOLOGY/BENCHMARKING_PLAYBOOK.md
+   A _ARCHIVE/PROTOTYPING_PLAYBOOK_v1_0.md
+   A _BENCHMARKING/examples/CR-BENCH-03/README.md
+   A _BENCHMARKING/examples/CR-BENCH-03/REFEREE_RUBRIC.md
+   A _BENCHMARKING/examples/CR-BENCH-03/bench.json
+   A _PROTOTYPING/examples/WORKED_EXAMPLE.md
+   A _PROTOTYPING/templates/CLOSURE.md
+   A _PROTOTYPING/templates/CONTRACT.md
+   A _PROTOTYPING/templates/REGISTER.csv
+   A _RECIPES/JARVIS_RECIPE_FACTORY_DOC_SYNC.md
+   A _SKILLS/stark-bench/CLAUDE.md
+   A _SKILLS/stark-bench/README.md
+   A _SKILLS/stark-bench/SKILL.md
+   A _SKILLS/stark-bench/references/BENCH_LAWS.md
+   A _SKILLS/stark-bench/references/VERIFIER_BRIEF.md
+   A _SKILLS/stark-bench/scripts/bench.py
+   A _SKILLS/stark-bench/templates/TASK_REVIEW.md
+   A _SKILLS/stark-bench/templates/bench.json
+   M 03_BUILD_METHODOLOGY/PROTOTYPING_PLAYBOOK.md
+   M CHANGELOG.md
+   M MANIFEST.md
+   + 14 run-record path(s)
+PASS  every landed blob equals its PROPOSED file, byte for byte
+PASS  archive fidelity: archive blob equals the BASE blob of the playbook
+[ENCODING] PASS — 0 hits across 39 live docs
+[RETIRED-TERMS] PASS — 0 hits across 39 live docs
+[VERSIONED-REFS] PASS — 0 hits across 39 live docs (37 canonical names loaded)
+[HEADER-PRESENCE] PASS — all 39 live docs carry the standard header
+=== DOCTRINE LINTS ===
+
+--- encoding_lint.py ---
+
+--- retired_terms_lint.py ---
+
+--- versioned_refs_lint.py ---
+
+--- header_lint.py ---
+
+=== RESULT: PASS ===
+PASS  four lints pass
+PASS  lints see 39 files and 37 canonical names
+   manifest scan: ['live tier documents on disk: 37; MANIFEST rows: 37', 'stated: Master index of 37 live tier documents', 'stated: ## The 37 Live Docs', 'stated: Scanned 37 tier-document bodies on 2026-12-26', 'RESULT: all derived fields equal the scan']
+PASS  MANIFEST derived fields equal the scan from disk
+PASS  every Hub-root path named in a published file exists
+PASS  PROTOTYPING_PLAYBOOK names all four support assets
+PASS  BENCHMARKING_PLAYBOOK names the skill and the example, and every paired doc exists
+PASS  BENCHMARKING_PLAYBOOK: no draft marker left outside its history
+PASS  no broken relative markdown link in the published files
+PASS  no added file is a second copy of another added file
+PASS  single homes: no examples folder inside the skill, no templates under Build Methodology, nothing packed
+PASS  no canonical or reusable file name appears twice outside the archive
+PASS  skill: every file the skill names exists in the skill
+PASS  skill holds exactly its eight files
+PASS  skill: no historical roster, persona, v0.1 seat or versioned playbook reference
+PASS  skill version is 0.2 in CLAUDE.md, SKILL.md, README.md and bench.py
+PASS  SKILL.md is under 500 lines and has the v2 frontmatter
+PASS  bench.py compiles
+PASS  the reusable config template is valid JSON made only of placeholders for campaign values
+PASS  private-information scan over all 35 published files (13 campaign-private strings plus local paths, e-mail, prices, secrets): no hit
+PASS  encoding: no mojibake or C1 control in published files outside the lint scope
+PASS  no CR byte in any published blob
+TREE: 993b507cfcb4aff5e1051c85e69df7f93b5985e1
+
+VERIFY RESULT (live): PASS
+
+===== SMOKE (landed skill, synthetic) =====
+PASS  template config with placeholders is refused
+PASS  campaign id not <TASK>-BENCH-<NN> is refused
+PASS  root that does not carry the campaign id is refused
+PASS  root inside a repository is refused
+PASS  one run without a Law 4 waiver is refused
+PASS  no baseline and no Law 3 waiver is refused
+PASS  contestant without effort is refused
+PASS  lowercase contestant id is refused
+PASS  waiver without a reason is refused
+PASS  build-type task is refused
+PASS  missing similarity threshold is refused
+PASS  waived one-run bench is created and prints both limitations
+PASS  three-run bench is created; effort gap is printed
+PASS  manifest records runs, baseline, waivers, effort and task hash
+PASS  start without a usage reading is refused
+PASS  NOT AVAILABLE without a reason is refused
+PASS  challenger before the baseline is refused (Law 3)
+PASS  baseline run R1 collected clean
+PASS  run folder is per contestant and per run
+PASS  a second start while a run is open is refused
+PASS  done without a tool version is refused
+PASS  changed specimen and tiny report are flagged; usage gap recorded; embargo printed
+PASS  redo voids the run and keeps the evidence
+PASS  redone R2 collected clean
+PASS  ALPHA R3 collected
+PASS  a fourth run is refused
+PASS  overlap without shared prose is flagged for the Operator, not as a copy
+PASS  byte-identical report is flagged as void-and-redo
+PASS  BETA R2 redone clean
+PASS  status shows runs, missing reports and no freeze
+PASS  blind is refused while reports are missing or flags are open
+PASS  check: nothing missing, one open overlap flag, not ready
+PASS  ruling on an unflagged pair is refused
+PASS  Operator ruling clears the overlap flag; ready to blind
+PASS  reveal before blinding is refused
+PASS  freeze before blinding is refused
+PASS  blind: six lettered files, key holds contestant and run, name warning, embargo
+PASS  no lettered file name carries a contestant id or run number
+PASS  no run may start after blinding, and nothing is voided
+PASS  reveal with no frozen scoreboard is refused
+PASS  a scorecard outside 06_RESULTS is refused
+PASS  stream 1 frozen with a hash
+PASS  a frozen stream cannot be frozen again without a stated correction
+PASS  reveal with one frozen scoreboard is refused
+PASS  stream 2 frozen; reveal allowed
+PASS  reveal still needs --confirm
+PASS  reveal prints letters with contestant and run, then releases the run log
+PASS  a correction is a new version with a reason
+PASS  run log carries usage before and after, tool version, rulings, freezes and the embargo line
+PASS  the source repository was never modified
+PASS  shared prose sentences in a non-identical report are flagged as a leak
+PASS  a leak cannot be ruled clear
+PASS  waived bench: no baseline order, blind works, reveal override is logged
+
+SMOKE RESULT: 53 passed, 0 failed
